@@ -72,4 +72,208 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/terms/"/>
   </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/diy-builder-vs-built-for-you/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/diy-builder-vs-built-for-you/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/diy-builder-vs-built-for-you/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/diy-builder-vs-built-for-you/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/diy-builder-vs-built-for-you/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/diy-builder-vs-built-for-you/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/build-vs-build-plus/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/build-vs-build-plus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/build-vs-build-plus/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/build-vs-build-plus/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/build-vs-build-plus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/build-vs-build-plus/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/facebook-page-vs-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/facebook-page-vs-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/facebook-page-vs-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/facebook-page-vs-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/facebook-page-vs-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/facebook-page-vs-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/website-pricing-plain/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/website-pricing-plain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/website-pricing-plain/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/website-pricing-plain/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/website-pricing-plain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/website-pricing-plain/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/not-right-now-timing/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/not-right-now-timing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/not-right-now-timing/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/not-right-now-timing/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/not-right-now-timing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/not-right-now-timing/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/meet-in-person-local/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/meet-in-person-local/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/meet-in-person-local/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/meet-in-person-local/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/meet-in-person-local/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/meet-in-person-local/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/what-if-you-disappear/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/what-if-you-disappear/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/what-if-you-disappear/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/what-if-you-disappear/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/what-if-you-disappear/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/what-if-you-disappear/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/why-yearly-care-fee/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/why-yearly-care-fee/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/why-yearly-care-fee/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/why-yearly-care-fee/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/why-yearly-care-fee/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/why-yearly-care-fee/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/already-have-a-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/already-have-a-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/already-have-a-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/already-have-a-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/already-have-a-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/already-have-a-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/word-of-mouth-and-google/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/word-of-mouth-and-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/word-of-mouth-and-google/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/word-of-mouth-and-google/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/word-of-mouth-and-google/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/word-of-mouth-and-google/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/moving-off-wix-or-a-builder/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/moving-off-wix-or-a-builder/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/moving-off-wix-or-a-builder/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/moving-off-wix-or-a-builder/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/moving-off-wix-or-a-builder/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/moving-off-wix-or-a-builder/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/keep-your-booking-system/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/keep-your-booking-system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/keep-your-booking-system/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/keep-your-booking-system/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/keep-your-booking-system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/keep-your-booking-system/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/do-you-need-a-french-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/do-you-need-a-french-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/do-you-need-a-french-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/do-you-need-a-french-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/do-you-need-a-french-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/do-you-need-a-french-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/found-on-google-and-ai-search/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/found-on-google-and-ai-search/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/found-on-google-and-ai-search/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/found-on-google-and-ai-search/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/found-on-google-and-ai-search/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/found-on-google-and-ai-search/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/photos-for-your-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/photos-for-your-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/photos-for-your-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/photos-for-your-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/photos-for-your-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/photos-for-your-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/guides/too-busy-for-a-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/too-busy-for-a-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/too-busy-for-a-website/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/guides/too-busy-for-a-website/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://web.danbenoit.com/guides/too-busy-for-a-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://web.danbenoit.com/fr/guides/too-busy-for-a-website/"/>
+  </url>
 </urlset>

@@ -1,0 +1,132 @@
+/* Dan Benoit Web: AI front desk widget.
+   Palette and font lifted from the site design system (assets/style.css):
+   dark premium theme, gold accent. All classes are dbw-aibot prefixed,
+   so nothing here touches the site's own styles. */
+.dbw-aibot{
+  --dbw-bg:#07090f; --dbw-panel:#10141f; --dbw-panel2:#141a29;
+  --dbw-ink:#f4f1ea; --dbw-mut:#9aa4b2; --dbw-line:#232a3a;
+  --dbw-gold:#c9a24b; --dbw-gold2:#e8c877;
+  --dbw-gold-grad:linear-gradient(120deg,#a97f2c,#e8c877 55%,#c9a24b);
+  --dbw-font:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-family:var(--dbw-font);
+}
+.dbw-aibot *{box-sizing:border-box}
+
+/* Floating button */
+.dbw-aibot-btn{
+  position:fixed; right:20px; bottom:20px; z-index:200;
+  width:60px; height:60px; border-radius:50%; border:0; cursor:pointer;
+  background:var(--dbw-gold-grad); color:#191204;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 10px 28px rgba(201,162,75,.35), 0 4px 12px rgba(0,0,0,.5);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.dbw-aibot-btn:hover{transform:translateY(-2px); box-shadow:0 16px 34px rgba(201,162,75,.45), 0 4px 12px rgba(0,0,0,.5)}
+.dbw-aibot-btn:focus-visible{outline:2px solid var(--dbw-gold2); outline-offset:3px}
+.dbw-aibot.open .dbw-aibot-btn{display:none}
+
+/* Panel */
+.dbw-aibot-panel{
+  position:fixed; right:20px; bottom:20px; z-index:201;
+  width:min(380px, calc(100vw - 24px)); height:min(560px, calc(100dvh - 40px));
+  display:flex; flex-direction:column; overflow:hidden;
+  background:var(--dbw-panel); color:var(--dbw-ink);
+  border:1px solid var(--dbw-line); border-radius:16px;
+  box-shadow:0 30px 60px rgba(0,0,0,.55);
+}
+.dbw-aibot-panel[hidden]{display:none}
+
+.dbw-aibot-head{
+  flex:none; display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:14px 16px; background:var(--dbw-panel2); border-bottom:1px solid var(--dbw-line);
+}
+.dbw-aibot-head strong{display:block; font-size:1rem; letter-spacing:.01em}
+.dbw-aibot-head span{display:block; font-size:.78rem; color:var(--dbw-gold2); font-weight:600}
+.dbw-aibot-close{
+  flex:none; width:36px; height:36px; border-radius:50%; cursor:pointer;
+  background:transparent; border:1px solid var(--dbw-line); color:var(--dbw-ink);
+  font-size:1.25rem; line-height:1;
+}
+.dbw-aibot-close:hover{border-color:var(--dbw-gold); color:var(--dbw-gold2)}
+.dbw-aibot-close:focus-visible{outline:2px solid var(--dbw-gold); outline-offset:2px}
+
+/* Message log */
+.dbw-aibot-log{flex:1; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:12px}
+.dbw-aibot-msg{max-width:88%; padding:10px 13px; border-radius:14px; font-size:.94rem; line-height:1.5}
+.dbw-aibot-msg p{margin:0}
+.dbw-aibot-msg .dbw-aibot-who{
+  display:block; font-size:.66rem; font-weight:800; letter-spacing:.14em;
+  text-transform:uppercase; margin-bottom:4px; color:var(--dbw-gold);
+}
+.dbw-aibot-msg.bot{align-self:flex-start; background:var(--dbw-panel2); border:1px solid var(--dbw-line); border-bottom-left-radius:4px}
+.dbw-aibot-msg.me{align-self:flex-end; background:var(--dbw-gold-grad); color:#191204; border-bottom-right-radius:4px}
+.dbw-aibot-msg.me .dbw-aibot-who{color:#191204}
+
+/* Quick-question chips */
+.dbw-aibot-chips{flex:none; display:flex; flex-wrap:wrap; gap:8px; padding:0 16px 10px}
+.dbw-aibot-chip{
+  cursor:pointer; border-radius:999px; padding:.38em .9em; font:inherit; font-size:.82rem; font-weight:600;
+  background:transparent; color:#d7dce4; border:1px solid #3a4358;
+}
+.dbw-aibot-chip:hover{border-color:var(--dbw-gold); color:var(--dbw-gold2)}
+.dbw-aibot-chip:focus-visible{outline:2px solid var(--dbw-gold); outline-offset:2px}
+
+/* Leave-a-message button */
+.dbw-aibot-leave{
+  flex:none; margin:0 16px 12px; padding:.6em 1em; cursor:pointer;
+  background:transparent; color:var(--dbw-gold2); border:1px solid var(--dbw-gold);
+  border-radius:999px; font:inherit; font-weight:700; font-size:.9rem;
+}
+.dbw-aibot-leave:hover{background:rgba(201,162,75,.12)}
+.dbw-aibot-leave:focus-visible{outline:2px solid var(--dbw-gold); outline-offset:2px}
+
+/* Message form */
+.dbw-aibot-form{flex:none; padding:4px 16px 14px; border-top:1px solid var(--dbw-line); background:var(--dbw-panel2)}
+.dbw-aibot-formtitle{font-weight:800; margin:10px 0 4px; font-size:.95rem}
+.dbw-aibot-form label{display:block; font-weight:700; font-size:.85rem; margin:10px 0 4px}
+.dbw-aibot-form input, .dbw-aibot-form textarea{
+  width:100%; margin-top:4px; background:#0a0d15; border:1px solid #2c3549; border-radius:10px;
+  color:var(--dbw-ink); padding:.6em .8em; font:inherit; font-size:.94rem; resize:vertical;
+}
+.dbw-aibot-form input:focus, .dbw-aibot-form textarea:focus{outline:2px solid var(--dbw-gold); border-color:transparent}
+.dbw-aibot-status{margin:8px 0 0; font-size:.88rem; font-weight:600; color:var(--dbw-gold2)}
+.dbw-aibot-formrow{display:flex; gap:10px; margin-top:12px}
+.dbw-aibot-cancel{
+  flex:1; cursor:pointer; background:transparent; color:var(--dbw-ink);
+  border:1px solid #3a4358; border-radius:999px; padding:.6em 1em; font:inherit; font-weight:700; font-size:.9rem;
+}
+.dbw-aibot-submit{
+  flex:1; cursor:pointer; background:var(--dbw-gold-grad); color:#191204; border:0;
+  border-radius:999px; padding:.6em 1em; font:inherit; font-weight:800; font-size:.9rem;
+}
+.dbw-aibot-submit:disabled{opacity:.6; cursor:wait}
+.dbw-aibot-cancel:focus-visible, .dbw-aibot-submit:focus-visible{outline:2px solid var(--dbw-gold2); outline-offset:2px}
+
+/* Input row */
+.dbw-aibot-inputrow{
+  flex:none; display:flex; gap:8px; padding:12px 16px 16px;
+  border-top:1px solid var(--dbw-line); background:var(--dbw-panel);
+}
+.dbw-aibot-inputrow input{
+  flex:1; min-width:0; background:#0a0d15; border:1px solid #2c3549; border-radius:999px;
+  color:var(--dbw-ink); padding:.62em 1em; font:inherit; font-size:.94rem;
+}
+.dbw-aibot-inputrow input:focus{outline:2px solid var(--dbw-gold); border-color:transparent}
+.dbw-aibot-send{
+  flex:none; cursor:pointer; background:var(--dbw-gold-grad); color:#191204; border:0;
+  border-radius:999px; padding:.62em 1.2em; font:inherit; font-weight:800; font-size:.94rem;
+}
+.dbw-aibot-send:focus-visible{outline:2px solid var(--dbw-gold2); outline-offset:2px}
+
+.dbw-aibot-sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* On phones the panel sits above the site's sticky call bar */
+@media (max-width:760px){
+  .dbw-aibot-btn{bottom:84px}
+  .dbw-aibot-panel{right:12px; bottom:84px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .dbw-aibot-btn{transition:none}
+  .dbw-aibot-btn:hover{transform:none}
+}
