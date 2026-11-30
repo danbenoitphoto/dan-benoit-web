@@ -134,6 +134,8 @@ section.hero .wrap{position:relative;z-index:3}
 .pop-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold-grad);color:#191204;font-weight:900;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.3em 1em;white-space:nowrap}
 .tier h3{font-size:1.5rem;letter-spacing:.02em}
 .tier .tag{color:var(--mut);font-size:.98rem}
+.tier .price{font-size:1.8rem;font-weight:900;color:#fff;margin:.1em 0 .2em}
+.tier .price small{font-size:.8rem;font-weight:600;color:var(--mut);letter-spacing:.04em}
 .tier ul{list-style:none;padding:0;margin:.6em 0 0}
 .tier li{padding:.34em 0 .34em 1.6em;position:relative;color:#d7dce4}
 .tier li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:900}
