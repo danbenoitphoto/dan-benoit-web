@@ -288,4 +288,16 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/guides/too-busy-for-a-website/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/guides/too-busy-for-a-website/"/>
   </url>
+  <url>
+    <loc>https://web.danbenoit.com/website-audits-seo/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/website-audits-seo/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/evaluations-seo/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/evaluations-seo/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/website-audits-seo/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/evaluations-seo/"/>
+  </url>
 </urlset>
