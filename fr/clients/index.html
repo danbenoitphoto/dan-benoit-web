@@ -22,6 +22,7 @@
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
 <link rel="stylesheet" href="../../assets/style.css">
 <link rel="stylesheet" href="../../assets/anim.css">
+<link rel="stylesheet" href="../../assets/showcase.css">
 <style>
 .frame{border-bottom:1px solid var(--line)}
 .frame .bar{display:flex;align-items:center;gap:6px;background:#141b30;padding:8px 12px}
@@ -90,6 +91,28 @@
     </div>
   </div>
 </section>
+<!-- ============ SHOWCASE (moving rows, added Dec 5, 2026) ============ -->
+<section>
+  <div class="wrap">
+    <div class="scx" data-imgbase="../../assets/img/showcase/">
+      <h2 class="scx-title">Le travail, en mouvement.</h2>
+      <p class="scx-sub">Rangée du milieu : de vrais sites clients, vers la gauche. Haut et bas : des sites échantillons à vendre, vers la droite. Touchez une carte pour la voir de près.</p>
+      <p class="scx-label">Échantillons · À vendre</p>
+      <div class="scx-row right top"><div class="scx-track"></div></div>
+      <p class="scx-label clients">Vrais clients</p>
+      <div class="scx-row left mid"><div class="scx-track"></div></div>
+      <p class="scx-label">Échantillons · À vendre</p>
+      <div class="scx-row right bot"><div class="scx-track"></div></div>
+      <div class="scx-panel">
+        <p class="scx-tag"></p>
+        <h3 class="scx-name"></h3>
+        <p class="scx-blurb"></p>
+        <a class="scx-visit" href="#" target="_blank" rel="noopener">Voir le site &#8599;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <!-- ============ CLIENTS ============ -->
 <section>
@@ -157,6 +180,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="../../assets/site.js"></script>
 <script src="../../assets/anim.js"></script>
+<script src="../../assets/showcase.js"></script>
 <script src="../../assets/aibot.js" defer></script>
 </body>
 </html>

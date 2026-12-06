@@ -1,0 +1,38 @@
+/* Clients & samples moving-rows showcase (added Dec 5, 2026). Scoped under .scx. */
+.scx{background:#101014;color:#f4f1ea;border-radius:20px;padding:30px 0 26px;margin:10px 0 6px;overflow:hidden}
+.scx h2.scx-title{font-size:clamp(26px,4.4vw,40px);font-weight:400;text-align:center;padding:0 20px;color:#f4f1ea}
+.scx .scx-sub{color:#a9a49a;text-align:center;font-style:italic;max-width:700px;margin:10px auto 4px;padding:0 20px;line-height:1.5}
+.scx .scx-label{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#a9a49a;margin:20px 0 2px;padding:0 24px}
+.scx .scx-label.clients{color:#e6c65c}
+.scx-row{overflow:hidden;padding:10px 0 14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.scx-track{display:flex;width:max-content;animation:scxLeft 48s linear infinite}
+.scx-row.right .scx-track{animation-name:scxRight}
+.scx-row.mid .scx-track{animation-duration:40s}
+.scx-row:hover .scx-track,.scx-row.paused .scx-track{animation-play-state:paused}
+@keyframes scxLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes scxRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.scx-card{flex:0 0 auto;width:212px;margin-right:18px;background:#17171d;border:1px solid #2a2a33;border-radius:14px;overflow:hidden;text-align:left;cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.45);padding:0;font:inherit;color:#f4f1ea}
+.scx-row.mid .scx-card{width:238px;border-color:#c9a227;box-shadow:0 14px 34px rgba(201,162,39,.16)}
+.scx-card img{display:block;width:100%;height:132px;object-fit:cover}
+.scx-row.mid .scx-card img{height:150px}
+.scx-card .scx-body{display:block;padding:11px 13px 13px}
+.scx-card h3{font-size:17.5px;font-weight:400;line-height:1.2;color:#f4f1ea}
+.scx-row.mid .scx-card h3{font-size:19px}
+.scx-card p{color:#a9a49a;font-size:12.5px;margin-top:4px;font-family:Arial,Helvetica,sans-serif;letter-spacing:.04em}
+.scx-card p.sale{color:#e6c65c}
+.scx-panel{max-width:560px;margin:22px auto 4px;background:#17171d;border:1px solid #2a2a33;border-radius:16px;padding:22px 24px;text-align:center}
+.scx-panel .scx-tag{color:#e6c65c;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.scx-panel h3{font-size:27px;font-weight:400;margin-top:6px;color:#f4f1ea}
+.scx-panel .scx-blurb{color:#a9a49a;margin-top:8px;line-height:1.5;font-size:16.5px}
+.scx-visit{display:inline-block;margin-top:16px;background:#c9a227;color:#141310;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px}
+@media (max-width:640px){
+  .scx-card{width:178px}
+  .scx-row.mid .scx-card{width:198px}
+  .scx-card img{height:110px}
+  .scx-row.mid .scx-card img{height:124px}
+  .scx-card h3{font-size:15.5px}
+  .scx-row.mid .scx-card h3{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  .scx-track{animation:none}
+}
