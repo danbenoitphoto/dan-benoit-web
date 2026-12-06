@@ -30,23 +30,6 @@ var CLIENTS = [
           fr:"Sciage, forage et balayage de béton à Saint-Germain-de-Grantham : site en français d'abord."} }
 ];
 
-var SAMPLES_TOP = [
- { name:"APEX", img:"apex.jpg", url:SHOWROOM,
-   blurb:{en:"Home services showpiece: bold, fast, built to make the phone ring.",
-          fr:"Vitrine pour services à domicile : audacieuse, rapide, conçue pour faire sonner le téléphone."} },
- { name:"AURA", img:"aura.jpg", url:SHOWROOM,
-   blurb:{en:"Hair salon and spa design, soft and elegant.",
-          fr:"Design pour salon de coiffure et spa, doux et élégant."} },
- { name:"Boréal Baths", img:"boreal.jpg", url:SHOWROOM,
-   blurb:{en:"Nordic spa showpiece with a cinematic scroll-driven story and an interactive 3D scene.",
-          fr:"Vitrine pour spa nordique, avec un récit défilant cinématographique et une scène 3D interactive."} },
- { name:"Clairmont", img:"clairmont.jpg", url:SHOWROOM,
-   blurb:{en:"Dental clinic design, calm and trustworthy.",
-          fr:"Design pour clinique dentaire, calme et rassurant."} },
- { name:"Lumière", img:"lumiere.jpg", url:SHOWROOM,
-   blurb:{en:"Hair studio and spa design with a warm glow.",
-          fr:"Design pour studio de coiffure et spa, à la lueur chaleureuse."} }
-];
 
 var SAMPLES_BOT = [
  { name:"Meridian", img:"meridian.jpg", url:SHOWROOM,
@@ -65,7 +48,6 @@ var SAMPLES_BOT = [
    blurb:{en:"Fictional roofer sample with a scroll-driven story, roof options with price ranges and an interactive roof anatomy.",
           fr:"Échantillon fictif de toiture : histoire défilante, options de toits avec prix et anatomie interactive d'un toit."} }
 ];
-SAMPLES_TOP.forEach(function(s){ s.tag = SALE; });
 SAMPLES_BOT.forEach(function(s){ s.tag = SALE; });
 
 var panelTag = root.querySelector(".scx-tag");
@@ -99,7 +81,6 @@ function buildRow(rowEl, sites){
     });
   });
 }
-buildRow(root.querySelector(".scx-row.top"), SAMPLES_TOP);
 buildRow(root.querySelector(".scx-row.mid"), CLIENTS);
 buildRow(root.querySelector(".scx-row.bot"), SAMPLES_BOT);
 show(CLIENTS[0]);
