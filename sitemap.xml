@@ -300,4 +300,28 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/website-audits-seo/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/evaluations-seo/"/>
   </url>
+  <url>
+    <loc>https://web.danbenoit.com/seo-services/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/seo-services/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/services-seo/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/services-seo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/seo-services/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/services-seo/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/our-standard/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/our-standard/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/notre-standard/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/notre-standard/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/our-standard/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/notre-standard/"/>
+  </url>
 </urlset>
