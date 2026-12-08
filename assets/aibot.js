@@ -1,7 +1,7 @@
 /* Dan Benoit Web: bilingual AI front desk widget.
    Self-contained front-end assistant. No external APIs, no keys.
    The only network request it ever makes is the leave-a-message form,
-   posted to FormSubmit AJAX for dan@danbenoit.com. */
+   posted to the FormSubmit AJAX alias endpoint. */
 (function () {
   "use strict";
   if (window.__dbwAibotLoaded) return;
@@ -309,7 +309,7 @@
     var submitBtn = form.querySelector(".dbw-aibot-submit");
     submitBtn.disabled = true;
     status.textContent = T.fSending;
-    fetch("https://formsubmit.co/ajax/dan@danbenoit.com", {
+    fetch("https://formsubmit.co/ajax/5083292d6a91648eb50c2e8e8cf5a904", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({

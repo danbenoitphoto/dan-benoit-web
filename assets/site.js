@@ -93,7 +93,7 @@
   }
 
   /* ---------- Contact form ---------- */
-  var FORM_ENDPOINT = "https://formsubmit.co/ajax/dan@danbenoit.com";
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/5083292d6a91648eb50c2e8e8cf5a904";
   var f = document.querySelector(".studio-form");
   if (f) {
     var s = f.querySelector(".form-status");
