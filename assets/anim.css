@@ -111,4 +111,7 @@ html.anim main{will-change:transform}
   .btn::after{display:none}
   .step .num.pulse{animation:none}
   html.anim main{will-change:auto}
+  /* hard reset: under reduced motion no reveal state may hide content,
+     whatever any script left inline */
+  .rv,.rv-hero,.ba,.lm-inner,.slice-half{opacity:1 !important;transform:none !important;clip-path:none !important}
 }

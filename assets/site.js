@@ -73,13 +73,13 @@
         gsap.from(el, {
           y: 64, scale: 0.93, rotation: idx % 2 ? 1.1 : -1.1, opacity: 0,
           duration: 1.05, ease: "back.out(1.35)", delay: Math.min(idx, 5) * 0.09,
-          scrollTrigger: { trigger: el, start: "top 90%" }
+          scrollTrigger: { trigger: el, start: "top 90%", once: true }
         });
       });
       gsap.utils.toArray(".ba").forEach(function (el) {
         gsap.from(el, {
           y: 30, scale: 0.94, opacity: 0, duration: 1.0, ease: "back.out(1.2)",
-          scrollTrigger: { trigger: el, start: "top 85%" }
+          scrollTrigger: { trigger: el, start: "top 85%", once: true }
         });
       });
     }

@@ -338,3 +338,117 @@
     }
   }
 })();
+
+/* ============ REVEAL GUARD — fail-safe for every reveal-gated element ====
+   GSAP from() tweens (here and in site.js) pre-hide their targets and
+   trust ScrollTrigger to play them. If a trigger never fires or never
+   finishes — fast or jump scrolling, trigger positions gone stale after
+   layout shifts, a stalled ticker, a bfcache restore — the target would
+   sit invisible as a black void. This guard is the safety net: it watches
+   every gated element, and any element that has been inside — or already
+   past — the viewport for a full grace period while still hidden is
+   force-revealed (its tween and ScrollTrigger are killed and the inline
+   hidden state is cleared). A healthy reveal finishes well inside the
+   grace period, so normal scrolling, slow or fast, looks exactly as
+   before. Under prefers-reduced-motion nothing is ever hidden and the
+   guard stands down. Self-contained: it does not depend on GSAP running. */
+(function () {
+  "use strict";
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var GRACE = 1600; /* ms an element may stay hidden in view before rescue */
+  var SEL = "section .rv, .rv-hero, .ba, .lm-inner, .slice-half";
+
+  function isHidden(el) {
+    if (el.classList.contains("lm-inner")) {
+      var mask = el.parentElement;
+      if (!mask) return false;
+      var ir = el.getBoundingClientRect(), mr = mask.getBoundingClientRect();
+      return ir.height > 0 && ir.top >= mr.bottom - 2; /* slid fully below its mask */
+    }
+    return parseFloat(window.getComputedStyle(el).opacity) < 0.6;
+  }
+
+  function forceReveal(el) {
+    if (window.gsap) {
+      try {
+        if (window.ScrollTrigger) {
+          window.ScrollTrigger.getAll().forEach(function (st) {
+            var anim = st.animation;
+            if (!anim || !anim.targets) return;
+            if (anim.targets().indexOf(el) !== -1 || st.trigger === el) st.kill();
+          });
+        }
+        gsap.killTweensOf(el);
+      } catch (e) { /* fall through to the style clear below */ }
+    }
+    el.style.removeProperty("opacity");
+    el.style.removeProperty("transform");
+    el.style.removeProperty("clip-path");
+  }
+
+  function inOrPastView(el) {
+    var r = el.getBoundingClientRect();
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    return r.top < vh; /* intersecting the viewport, or already scrolled past it */
+  }
+
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) { if (en.isIntersecting) schedule(en.target); });
+  }, { threshold: 0.01 }) : null;
+
+  function unwatch(el) {
+    el._rgDone = true;
+    if (el._rgTimer) { window.clearTimeout(el._rgTimer); el._rgTimer = null; }
+    if (io) io.unobserve(el);
+  }
+
+  function check(el) {
+    el._rgTimer = null;
+    if (!isHidden(el)) { unwatch(el); return; }
+    if (inOrPastView(el)) { forceReveal(el); unwatch(el); }
+    /* still hidden but below the fold: stay watched — the observer
+       schedules a fresh check the next time the element enters. */
+  }
+
+  function schedule(el) {
+    if (el._rgTimer || el._rgDone) return;
+    el._rgTimer = window.setTimeout(function () { check(el); }, GRACE);
+  }
+
+  function sweep() {
+    var remaining = 0;
+    document.querySelectorAll(SEL).forEach(function (el) {
+      if (el._rgDone) return;
+      remaining++;
+      if (io) io.observe(el);
+      if (inOrPastView(el)) schedule(el);
+    });
+    return remaining;
+  }
+
+  sweep();
+  /* The observer alone is not enough: under very fast or jump scrolling
+     its callbacks can be delivered late or coalesced, which is exactly
+     the failure this guard exists for. A slow heartbeat re-sweeps from
+     plain geometry instead, so any element that has entered — or already
+     passed — the viewport is picked up within a beat and rescued one
+     grace period later, whatever the observer did. The heartbeat stops
+     once every gated element has been seen visible or rescued. */
+  var heartbeat = window.setInterval(function () {
+    if (sweep() === 0) window.clearInterval(heartbeat);
+  }, 600);
+  var scrollQueued = false;
+  window.addEventListener("scroll", function () {
+    if (scrollQueued) return;
+    scrollQueued = true;
+    window.requestAnimationFrame(function () { scrollQueued = false; sweep(); });
+  }, { passive: true });
+  window.addEventListener("load", function () {
+    /* trigger positions go stale as late images and fonts settle —
+       recompute them, then re-sweep so anything still missed is rescued */
+    if (window.ScrollTrigger) { try { window.ScrollTrigger.refresh(); } catch (e) {} }
+    sweep();
+    window.setTimeout(sweep, 1200);
+  });
+  window.addEventListener("pageshow", sweep); /* bfcache restores */
+})();
