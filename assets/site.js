@@ -62,6 +62,10 @@
       /* section blocks: long travel, scale from .93, slight rotate-settle,
          and siblings cascade with an index-based stagger */
       gsap.utils.toArray("section .rv").forEach(function (el) {
+        /* The closing contact/CTA block is never reveal-gated: its heading,
+           phone number and buttons must stay visible even when a scroll
+           trigger never fires (no-scroll captures, interrupted JS, bfcache). */
+        if (el.closest && el.closest("#contact")) return;
         var sibs = Array.prototype.filter.call(el.parentNode.children, function (c) {
           return c.classList && c.classList.contains("rv");
         });

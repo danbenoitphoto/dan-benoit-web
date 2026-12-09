@@ -156,6 +156,7 @@
   if (ST) {
     document.querySelectorAll("main section h2").forEach(function (h) {
       if (h.closest(".callout")) return; /* the callout gets the slice reveal */
+      if (h.closest("#contact")) return; /* the closing CTA heading is never masked or reveal-gated */
       lineReveal(h, { trigger: h });
     });
   }

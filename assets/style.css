@@ -23,7 +23,7 @@ section.navy{background:linear-gradient(160deg,#0a0f1e,#0d1526 60%,#0a0f1e)}
 .gold-text{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* header */
-.site-header{position:sticky;top:0;z-index:60;background:rgba(7,9,15,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-header{position:sticky;top:0;z-index:60;background:var(--bg);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.38)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:13px;padding-bottom:13px}
 .brand{color:var(--ink);text-decoration:none;font-weight:800;font-size:1.18rem;letter-spacing:.01em}
 .brand small{display:block;font-size:.6rem;letter-spacing:.28em;color:var(--gold);font-weight:700}

@@ -76,6 +76,10 @@ html.anim .sample:hover{transform:none;box-shadow:0 26px 52px rgba(0,0,0,.55),0 
   background:radial-gradient(560px 380px at 18% 30%,rgba(201,162,75,.11),rgba(201,162,75,0) 62%),
              radial-gradient(640px 420px at 84% 74%,rgba(110,130,255,.07),rgba(110,130,255,0) 60%)}
 
+/* --- phones: the parallax glow is desktop dressing; on small screens its
+   gold radial reads as a stray disc floating over the section, so it is off --- */
+@media(max-width:760px){.px-glow{display:none}}
+
 /* --- second marquee row: counter-scrolling, slower, quieter --- */
 .marquee.mq2{background:transparent;border-top:0;padding:10px 0 12px}
 .mq2-track{animation:scrollXr 46s linear infinite}
