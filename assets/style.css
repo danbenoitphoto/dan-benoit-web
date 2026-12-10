@@ -208,3 +208,13 @@ details.faq p{color:var(--mut);margin:.6em 0 0}
 
 /* DB logo home button (Dec 10, 2026 rebrand) */
 .brand{display:flex;align-items:center;gap:10px}.brand .db-logo{flex:0 0 auto;border-radius:9px}
+
+/* client logo strip */
+.logo-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px}
+.logo-chip{background:#f4f6fa;border-radius:16px;padding:20px 14px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-decoration:none;min-height:118px;transition:transform .2s ease,box-shadow .2s ease}
+.logo-chip:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.logo-chip img{max-height:52px;max-width:88%;object-fit:contain}
+.logo-chip .lname{color:#0b1e3a;font-weight:800;font-size:.92rem;text-align:center;line-height:1.25}
+.logo-chip .lsub{color:#5a6a82;font-weight:600;font-size:.74rem;text-align:center;margin-top:-6px}
+.logo-chip .lword{color:#0b1e3a;font-weight:900;font-size:1.28rem;letter-spacing:.01em;text-align:center;line-height:1.15}
+@media(max-width:900px){.logo-strip{grid-template-columns:repeat(2,1fr)}.logo-chip:last-child{grid-column:1/-1}}
