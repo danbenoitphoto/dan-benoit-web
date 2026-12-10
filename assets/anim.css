@@ -53,7 +53,7 @@ html.anim .sample:hover{transform:none;box-shadow:0 26px 52px rgba(0,0,0,.55),0 
 .hero-visual{position:relative}
 .hv-float,.hv-tilt{will-change:transform}
 .hero-chip{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:.5em;
-  background:rgba(13,17,28,.8);border:1px solid rgba(232,200,119,.45);color:var(--gold2);
+  background:rgba(7,20,38,.8);border:1px solid rgba(255,154,125,.45);color:var(--gold2);
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
   font-size:.8rem;font-weight:800;letter-spacing:.05em;padding:.5em 1em;border-radius:999px;
   box-shadow:0 14px 34px rgba(0,0,0,.5);white-space:nowrap;pointer-events:none;will-change:transform}

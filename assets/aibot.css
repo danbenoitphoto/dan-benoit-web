@@ -1,12 +1,12 @@
 /* Dan Benoit Web: AI front desk widget.
    Palette and font lifted from the site design system (assets/style.css):
-   dark premium theme, gold accent. All classes are dbw-aibot prefixed,
+   navy theme, coral accent. All classes are dbw-aibot prefixed,
    so nothing here touches the site's own styles. */
 .dbw-aibot{
-  --dbw-bg:#07090f; --dbw-panel:#10141f; --dbw-panel2:#141a29;
+  --dbw-bg:#071426; --dbw-panel:#0e2440; --dbw-panel2:#122c4d;
   --dbw-ink:#f4f1ea; --dbw-mut:#9aa4b2; --dbw-line:#232a3a;
-  --dbw-gold:#c9a24b; --dbw-gold2:#e8c877;
-  --dbw-gold-grad:linear-gradient(120deg,#a97f2c,#e8c877 55%,#c9a24b);
+  --dbw-gold:#ff7a59; --dbw-gold2:#ff9a7d;
+  --dbw-gold-grad:linear-gradient(120deg,#f2603c,#ff9a7d 55%,#ff7a59);
   --dbw-font:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
   font-family:var(--dbw-font);
 }
@@ -16,7 +16,7 @@
 .dbw-aibot-btn{
   position:fixed; right:20px; bottom:20px; z-index:200;
   width:60px; height:60px; border-radius:50%; border:0; cursor:pointer;
-  background:var(--dbw-gold-grad); color:#191204;
+  background:var(--dbw-gold-grad); color:#071426;
   display:flex; align-items:center; justify-content:center;
   box-shadow:0 10px 28px rgba(201,162,75,.35), 0 4px 12px rgba(0,0,0,.5);
   transition:transform .18s ease, box-shadow .18s ease;
@@ -59,8 +59,8 @@
   text-transform:uppercase; margin-bottom:4px; color:var(--dbw-gold);
 }
 .dbw-aibot-msg.bot{align-self:flex-start; background:var(--dbw-panel2); border:1px solid var(--dbw-line); border-bottom-left-radius:4px}
-.dbw-aibot-msg.me{align-self:flex-end; background:var(--dbw-gold-grad); color:#191204; border-bottom-right-radius:4px}
-.dbw-aibot-msg.me .dbw-aibot-who{color:#191204}
+.dbw-aibot-msg.me{align-self:flex-end; background:var(--dbw-gold-grad); color:#071426; border-bottom-right-radius:4px}
+.dbw-aibot-msg.me .dbw-aibot-who{color:#071426}
 
 /* Quick-question chips */
 .dbw-aibot-chips{flex:none; display:flex; flex-wrap:wrap; gap:8px; padding:0 16px 10px}
@@ -96,7 +96,7 @@
   border:1px solid #3a4358; border-radius:999px; padding:.6em 1em; font:inherit; font-weight:700; font-size:.9rem;
 }
 .dbw-aibot-submit{
-  flex:1; cursor:pointer; background:var(--dbw-gold-grad); color:#191204; border:0;
+  flex:1; cursor:pointer; background:var(--dbw-gold-grad); color:#071426; border:0;
   border-radius:999px; padding:.6em 1em; font:inherit; font-weight:800; font-size:.9rem;
 }
 .dbw-aibot-submit:disabled{opacity:.6; cursor:wait}
@@ -113,7 +113,7 @@
 }
 .dbw-aibot-inputrow input:focus{outline:2px solid var(--dbw-gold); border-color:transparent}
 .dbw-aibot-send{
-  flex:none; cursor:pointer; background:var(--dbw-gold-grad); color:#191204; border:0;
+  flex:none; cursor:pointer; background:var(--dbw-gold-grad); color:#071426; border:0;
   border-radius:999px; padding:.62em 1.2em; font:inherit; font-weight:800; font-size:.94rem;
 }
 .dbw-aibot-send:focus-visible{outline:2px solid var(--dbw-gold2); outline-offset:2px}
