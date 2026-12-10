@@ -8,22 +8,26 @@ var SHOWROOM = lang === "fr" ? "/fr/#samples" : "/#samples";
 var SALE = {en:"For sale · Sample", fr:"À vendre · Échantillon"};
 
 var CLIENTS = [
- { name:"Lapensée Moving", img:"lapensee.jpg", url:"https://lapenseemoving.ca/",
-   tag:{en:"Live client · Rockland", fr:"Cliente en ligne · Rockland"},
-   blurb:{en:"Bilingual moving company site, live since November 2026, with a page for every town they serve.",
-          fr:"Site bilingue d'une entreprise de déménagement, en ligne depuis novembre 2026, avec une page pour chaque ville desservie."} },
  { name:"Chantal Benoit", img:"chantal.jpg", url:"https://www.chantalbenoit.ca/",
    tag:{en:"Live client · RE/MAX, Rockland", fr:"Cliente en ligne · RE/MAX, Rockland"},
    blurb:{en:"Realtor site with live listings, 32 community guides and a relocation kit, in English and French.",
           fr:"Site de courtière avec inscriptions en direct, 32 guides de quartiers et une trousse de déménagement, en français et en anglais."} },
- { name:"Baseline Dental", img:"baseline.jpg", url:"https://baseline-dental-preview.pages.dev/",
+
+ { name:"Lapensée Moving", img:"lapensee.jpg", url:"https://lapenseemoving.ca/",
+   tag:{en:"Live client · Rockland", fr:"Cliente en ligne · Rockland"},
+   blurb:{en:"Bilingual moving company site, live since November 2026, with a page for every town they serve.",
+          fr:"Site bilingue d'une entreprise de déménagement, en ligne depuis novembre 2026, avec une page pour chaque ville desservie."} },
+
+ { name:"Baseline Dental", img:"baseline.jpg", url:"https://web.danbenoit.com/clients/baseline-dental/",
    tag:{en:"Client · In build · Ottawa", fr:"Cliente · En construction · Ottawa"},
    blurb:{en:"Dental clinic site now in build: a page per treatment, online booking and CDCP information.",
           fr:"Site de clinique dentaire en construction : une page par traitement et la prise de rendez-vous en ligne."} },
+
  { name:"Construction Signé Asselin", img:"signeasselin.jpg", url:"https://signeasselin.ca/",
    tag:{en:"Client · French-first · Québec", fr:"Client · Français d'abord · Québec"},
    blurb:{en:"Door hardware specialist in Québec: French-first site with products, installation and service.",
           fr:"Spécialiste en quincaillerie de portes au Québec : site en français d'abord, produits, installation et service."} },
+
  { name:"Galvaco", img:"galvaco.jpg", url:"https://danbenoit-previews-hub.pages.dev/galvaco/",
    tag:{en:"Client · French-first · Québec", fr:"Client · Français d'abord · Québec"},
    blurb:{en:"Concrete sawing, drilling and scanning in Saint-Germain-de-Grantham: French-first site.",

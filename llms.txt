@@ -56,5 +56,6 @@ Plain answers for business owners, in English and French. / Des réponses simple
 - SEO services / Services SEO: https://web.danbenoit.com/seo-services/ (FR: https://web.danbenoit.com/fr/services-seo/)
 - Our standard / Notre standard: https://web.danbenoit.com/our-standard/ (FR: https://web.danbenoit.com/fr/notre-standard/)
 - Clients / Clients: https://web.danbenoit.com/clients/
+- Client case studies / Études de cas clients: Chantal Benoit, REALTOR® in Rockland (live) https://web.danbenoit.com/clients/chantal-benoit/ (FR: https://web.danbenoit.com/fr/clients/chantal-benoit/) · Lapensée Moving, Rockland (live) https://web.danbenoit.com/clients/lapensee-moving/ (FR: https://web.danbenoit.com/fr/clients/lapensee-moving/) · Baseline Dental Centre, Ottawa (in build) https://web.danbenoit.com/clients/baseline-dental/ · Max Athletics, Embrun (in build) https://web.danbenoit.com/clients/max-athletics/
 - Liability & Terms / Responsabilité et conditions: https://web.danbenoit.com/terms/
 - Photography / Photographie: https://danbenoit.com

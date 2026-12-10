@@ -62,13 +62,13 @@
   </url>
   <url>
     <loc>https://web.danbenoit.com/clients/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/"/>
   </url>
   <url>
     <loc>https://web.danbenoit.com/fr/clients/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/"/>
   </url>
@@ -323,5 +323,53 @@
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/our-standard/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/notre-standard/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/clients/chantal-benoit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/chantal-benoit/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/chantal-benoit/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/clients/chantal-benoit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/chantal-benoit/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/chantal-benoit/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/clients/lapensee-moving/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/lapensee-moving/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/lapensee-moving/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/clients/lapensee-moving/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/lapensee-moving/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/lapensee-moving/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/clients/baseline-dental/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/baseline-dental/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/baseline-dental/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/clients/baseline-dental/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/baseline-dental/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/baseline-dental/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/clients/max-athletics/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/max-athletics/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/max-athletics/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/clients/max-athletics/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/max-athletics/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/max-athletics/"/>
   </url>
 </urlset>
