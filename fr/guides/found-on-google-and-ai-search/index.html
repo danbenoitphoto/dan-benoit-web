@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script>(function(){try{var t=localStorage.getItem('dbw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+
 <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; media-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://www.googletagmanager.com; form-action 'self' https://formsubmit.co; base-uri 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -78,7 +80,8 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/fr/"><svg class="db-logo" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a7d"/><stop offset="1" stop-color="#f2603c"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#dbg)"/><text x="32" y="43" font-family="Arial" font-size="27" font-weight="800" fill="#071426" text-anchor="middle">DB</text></svg><span>Dan Benoit Web <small>SITES WEB · EMBRUN, ONTARIO</small></span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Ouvrir le menu">&#9776;</button>
+    <button class="theme-switch" type="button" aria-label="Toggle light and dark mode" title="Light / dark"><span class="stars"><i style="left:38px;top:7px"></i><i style="left:48px;top:16px"></i><i style="left:55px;top:6px"></i><i style="left:42px;top:22px"></i></span><span class="clouds"><i style="left:6px;top:16px;width:18px;height:8px"></i><i style="left:16px;top:20px;width:14px;height:7px"></i></span><span class="knob">☾</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Ouvrir le menu">&#9776;</button>
     <nav class="main-nav" id="mainnav" aria-label="Menu principal">
       <a href="/fr/#upgrades">Sites web</a>
       <a href="/fr/rendez-vous/">Rendez-vous</a>
@@ -161,5 +164,6 @@
 <script src="../../../assets/site.js"></script>
 <script src="../../../assets/anim.js"></script>
 <script src="../../../assets/aibot.js" defer></script>
+<script>(function(){var b=document.querySelector('.theme-switch');if(!b)return;function paint(){b.querySelector('.knob').textContent=document.documentElement.getAttribute('data-theme')==='light'?'\u2600':'\u263e';}paint();b.addEventListener('click',function(){var h=document.documentElement;var next=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',next);try{localStorage.setItem('dbw-theme',next);}catch(e){}paint();});})();</script>
 </body>
 </html>
