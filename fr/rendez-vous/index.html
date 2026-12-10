@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rendez-vous | Vos anciens clients sont vos prochains clients</title>
+<meta name="description" content="Un courriel amical par mois à vos propres anciens clients. Vous approuvez les mots. Les réponses vont directement chez vous. 199 $ CAD par mois, mois par mois.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:#0d1b26;background:#f7f3ee}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:absolute;inset:0 0 auto;z-index:5;color:#fff}.bar{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:900;letter-spacing:-.03em;font-size:22px}.logo span{color:#ff7a59}.lang{border:1px solid #ffffff55;border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700}
+.hero{position:relative;overflow:hidden;background:radial-gradient(700px 420px at 85% 15%,#315f8f 0,transparent 60%),linear-gradient(135deg,#071426,#0b1f3a 58%,#14365e);color:#fff;padding:118px 0 72px}
+.hero:before{content:"";position:absolute;inset:auto -10% -55% 35%;height:520px;background:repeating-radial-gradient(circle at center,transparent 0 46px,#ff7a5918 47px 48px);border-radius:50%}
+.grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{color:#ff7a59;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(44px,7vw,82px);line-height:.94;letter-spacing:-.055em;margin:14px 0 20px}h1 em{color:#ff7a59;font-style:normal}
+.lede{font-size:21px;line-height:1.45;color:#dbe6f2;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{background:#ff7a59;color:#071426;font-weight:900;padding:16px 22px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px #0006}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #ffffff66;box-shadow:none}
+.proof{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.proof span{border:1px solid #ffffff33;background:#ffffff12;border-radius:999px;padding:8px 12px;font-size:14px}
+.phone{justify-self:center;width:min(370px,92vw);background:#0a0f14;border:10px solid #05080b;border-radius:44px;padding:18px;box-shadow:0 34px 80px #0009;transform:rotate(2deg)}
+.screen{background:#f7faf7;border-radius:32px;overflow:hidden;color:#10202c}.notch{width:110px;height:24px;background:#05080b;border-radius:0 0 16px 16px;margin:auto}
+.mail{padding:20px}.from{display:flex;gap:12px;align-items:center}.avatar{width:44px;height:44px;border-radius:14px;background:#173a63;color:#ff7a59;display:grid;place-items:center;font-weight:900}
+.from b{display:block}.from small{color:#667}.subject{font-size:24px;line-height:1.12;letter-spacing:-.03em;margin:18px 0 10px}.mail p{color:#40525f;line-height:1.45}
+.reply{margin:12px 16px;background:#fff;border:1px solid #eadfd2;border-radius:18px;padding:14px;box-shadow:0 8px 22px #1232;animation:pop .7s both}
+.reply:nth-child(3){animation-delay:.25s}.reply:nth-child(4){animation-delay:.5s}.reply b{color:#173a63}.reply span{float:right;background:#ffe7de;color:#b83f26;border-radius:999px;padding:3px 8px;font-size:12px;font-weight:800}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.booked{margin:16px;background:#0b1f3a;color:#fff;border-radius:18px;padding:16px;display:flex;justify-content:space-between;align-items:center}.booked strong{color:#ff7a59;font-size:22px}
+.strip{background:#ff7a59;color:#071426;font-weight:900;overflow:hidden;white-space:nowrap;padding:13px 0}.strip div{display:inline-block;animation:slide 24s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:72px 0}.kicker{color:#c74a2e;font-weight:900;text-transform:uppercase;letter-spacing:.13em;font-size:13px}h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.045em;line-height:1;margin:10px 0 18px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}.card{background:#fff;border-radius:24px;padding:24px;box-shadow:0 14px 36px #1c2f4a14;border:1px solid #e8ded2}
+.icon{width:52px;height:52px;border-radius:16px;background:#ffe7de;display:grid;place-items:center;font-size:26px;margin-bottom:16px}.card h3{margin:0 0 8px;font-size:20px}.card p{margin:0;color:#53656f;line-height:1.45}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.dark{background:#0b1f3a;color:#fff;border-radius:30px;padding:34px}.dark h2{color:#fff}.dark p{color:#d3e0ee;font-size:18px;line-height:1.55}
+.checks{list-style:none;padding:0;margin:24px 0 0}.checks li{padding:12px 0;border-top:1px solid #ffffff24;font-weight:700}.checks li:before{content:"✓";color:#ff7a59;margin-right:10px}
+.pricecard{background:#fff;border-radius:30px;padding:34px;box-shadow:0 20px 50px #1c2f4a1c;border:2px solid #ff7a59}.price{font-size:76px;font-weight:950;letter-spacing:-.06em;line-height:.9}.price small{font-size:20px;letter-spacing:0;color:#53656f}
+.pricecard ul{line-height:1.9;padding-left:20px;color:#40525f}.fine{font-size:14px;color:#71808a}
+.final{background:linear-gradient(135deg,#071426,#14365e);color:#fff;text-align:center;border-radius:36px;padding:54px 24px}.final h2{margin-top:0}.final p{color:#dbe6f2;font-size:19px}
+footer{padding:28px 0 96px;color:#667780;font-size:14px}.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;background:#071426;color:#fff;border-radius:999px;padding:10px 10px 10px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 18px 44px #0007;max-width:720px;margin:auto}
+.sticky a{background:#ff7a59;color:#071426;border-radius:999px;padding:12px 18px;font-weight:900;text-decoration:none}
+.plain{background:#fff;border-bottom:1px solid #e8ded2}.plain .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}.plain h2{font-size:clamp(30px,4vw,44px)}.plain p{font-size:19px;line-height:1.55;color:#40525f;margin:0 0 14px}.plain b{color:#0b1f3a}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.tags span{background:#f7f3ee;border:1px solid #e8ded2;border-radius:999px;padding:8px 12px;font-weight:700;font-size:14px}@media(max-width:820px){.plain .wrap{grid-template-columns:1fr}}
+@media(max-width:820px){.grid,.split{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.hero{padding-top:104px}.phone{transform:none}h1{font-size:52px}.sticky span{display:none}.sticky{justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="wrap bar"><div class="logo">Rendez<span>-vous</span></div><a class="lang" href="../../rendez-vous/">EN</a></div></header>
+<main>
+<div class="hero"><div class="wrap grid">
+<div><div class="eyebrow">Embrun, Ontario · Dirigé par Dan Benoit</div>
+<h1>Vos anciens clients sont vos <em>prochains clients.</em></h1>
+<p class="lede"><b>On réserve le prochain rendez-vous avec les clients que vous avez déjà.</b> Un courriel amical par mois aux gens qui ont déjà acheté chez vous. Vous approuvez les mots. Les réponses arrivent dans votre boîte. Vous réservez le travail.</p>
+<div class="cta"><a class="btn" href="tel:+16138892215">Parlez à Dan · 613-889-2215</a><a class="btn ghost" href="#price">Voir le prix</a></div>
+<div class="proof"><span>Aucune connexion, aucun logiciel</span><span>Votre liste seulement</span><span>Vous approuvez d’abord</span><span>Désabonnement chaque fois</span><span>EN / FR</span></div></div>
+<div class="phone" aria-label="Exemple de campagne et de réponses"><div class="screen"><div class="notch"></div>
+<div class="mail"><div class="from"><div class="avatar">FT</div><div><b>Votre garage, Embrun</b><small>à vos anciens clients</small></div></div>
+<div class="subject">Le temps de votre vérification d’hiver?</div><p>Bonjour Marc, l’automne dernier on a installé vos pneus d’hiver. On vérifie la batterie et les freins avant le grand froid? Répondez ici et on vous trouve une place.</p></div>
+<div class="reply"><span>Réponse</span><b>Sarah L.</b><br>Oui svp. Jeudi matin?</div>
+<div class="reply"><span>Réponse</span><b>Marc D.</b><br>Samedi, c’est possible?</div>
+<div class="booked"><div>Réponses transmises<br>directement chez vous</div><strong>Réservé ✓</strong></div>
+</div></div>
+</div></div>
+<div class="strip"><div>GARAGES ✦ CVAC ✦ SALONS ✦ MÉNAGE ✦ PLOMBERIE ✦ PNEUS ✦ ENTREPRISES DE SERVICES D’ICI ✦&nbsp; GARAGES ✦ CVAC ✦ SALONS ✦ MÉNAGE ✦ PLOMBERIE ✦ PNEUS ✦ ENTREPRISES DE SERVICES D’ICI ✦&nbsp;</div></div>
+<section class="plain" style="padding:52px 0"><div class="wrap"><div><div class="kicker">En mots simples</div><h2>Ce qu’on fait, concrètement.</h2></div><div><p><b>Vous nous donnez votre liste d’anciens clients.</b> On écrit un courriel amical par mois au nom de votre entreprise, avec une vraie raison de revenir : une vérification de saison, une place libre, un service qui est dû.</p><p><b>Vous approuvez les mots d’abord.</b> Ensuite, ça part à vos clients seulement. Chaque réponse va directement chez vous, et vous recevez un rapport simple chaque mois.</p><p><b>Aucune connexion, aucun logiciel. Vous approuvez les mots, on fait le reste, les réponses arrivent chez vous.</b></p><div class="tags"><span>Fait pour vous</span><span>Aucun nouveau logiciel à apprendre</span><span>Aucun inconnu</span><span>Annulez en tout temps</span></div></div></div></section>
+<section><div class="wrap"><div class="kicker">Comment ça marche</div><h2>D’une liste silencieuse<br>à des travaux réservés.</h2>
+<div class="flow">
+<div class="card"><div class="icon">▦</div><h3>Votre liste</h3><p>Les clients déjà dans votre système, votre chiffrier ou vos factures.</p></div>
+<div class="card"><div class="icon">✉</div><h3>Un courriel</h3><p>Écrit dans votre ton. Rien ne part avant votre approbation.</p></div>
+<div class="card"><div class="icon">↩</div><h3>De vraies réponses</h3><p>Chaque réponse va directement chez vous. On ne répond jamais à votre place.</p></div>
+<div class="card"><div class="icon">✓</div><h3>Vous réservez</h3><p>Le travail, le client et la relation restent à vous.</p></div>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap split">
+<div class="dark"><div class="kicker">Aucun inconnu. Aucun pourriel.</div><h2>Seulement des gens qui vous connaissent déjà.</h2><p>Ce n’est pas de la publicité sur Internet. C’est cogner poliment à des portes où vous êtes déjà passé.</p>
+<ul class="checks"><li>Vos propres anciens clients seulement</li><li>Jamais une liste achetée</li><li>Le propriétaire approuve chaque message</li><li>Désabonnement clair, respecté tout de suite</li></ul></div>
+<div class="pricecard" id="price"><div class="kicker">Prix simple</div><div class="price">199 $<small> CAD / mois</small></div>
+<ul><li>Une campagne par mois, jusqu’à environ 2 500 contacts</li><li>Transmission des réponses + rapport mensuel simple</li><li>Mois par mois. Annulez en tout temps. Aucuns frais d’installation.</li><li>Premier mois payé d’avance par virement Interac</li></ul>
+<p class="fine">Un dépôt de 75 $ réserve une place de fondateur pour 14 jours et compte sur le premier mois. Courriel seulement au départ.</p>
+<a class="btn" href="mailto:dan@danbenoit.com">Réserver une place de fondateur</a></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="final"><h2>Le groupe de fondateurs recrute maintenant.</h2><p>Petit groupe, local, en français ou en anglais. Voyez exactement ce que vos clients recevraient avant de payer un sou.</p>
+<a class="btn" href="tel:+16138892215">Appelez Dan · 613-889-2215</a></div></div></section>
+</main>
+<footer><div class="wrap">© <span data-year>2026</span> Rendez-vous. Tous droits réservés. · <a href="https://web.danbenoit.com/fr/">Site web créé et hébergé par Dan Benoit Web</a><br>Entreprise et réponses montrées à titre d’exemple seulement. Aucun client n’est nommé ni sous-entendu.</div></footer>
+<div class="sticky"><span><b>Rendez-vous</b> · 199 $/mois</span><a href="tel:+16138892215">Parlez à Dan</a></div>
+<script>document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear())</script>
+</body></html>

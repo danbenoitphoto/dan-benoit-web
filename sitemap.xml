@@ -372,4 +372,16 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/clients/max-athletics/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/clients/max-athletics/"/>
   </url>
+  <url>
+    <loc>https://web.danbenoit.com/rendez-vous/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/rendez-vous/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/rendez-vous/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/rendez-vous/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/rendez-vous/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/rendez-vous/"/>
+  </url>
 </urlset>
