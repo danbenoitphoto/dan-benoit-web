@@ -19,6 +19,11 @@ var CLIENTS = [
           fr:"Site bilingue d'une entreprise de déménagement, en ligne depuis novembre 2026, avec une page pour chaque ville desservie."} },
 
 
+ { name:"Baseline Dental", img:"baseline.jpg", url:"https://web.danbenoit.com/clients/baseline-dental/",
+   tag:{en:"Client · Coming soon · Ottawa", fr:"Cliente · Bientôt · Ottawa"},
+   blurb:{en:"Dental clinic site coming soon: a page per treatment, online booking and CDCP information.",
+          fr:"Site de clinique dentaire bientôt en ligne : une page par traitement et la prise de rendez-vous en ligne."} },
+
  { name:"Max Athletics", img:"max-athletics.jpg", url:"https://max-athletics-embrun.pages.dev/",
    tag:{en:"Sponsored client · Embrun", fr:"Client commandité · Embrun"},
    blurb:{en:"Private training gym site, sponsored by Dan Benoit Web: programs, coaches and booking.",
