@@ -265,3 +265,12 @@ html[data-theme="light"] .theme-switch .clouds{opacity:.95}
  .menu-btn{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){.theme-switch .knob,body,section,.site-header{transition:none}}
+
+/* Calm mode (Dan, Dec 11, 2026): initial bounce, then still. No looping motion. */
+.hero-bg img{animation:none}
+.hero-bg .hb-1{opacity:1}
+.hero-bg .hb-2,.hero-bg .hb-3{display:none}
+.marquee-track{animation:none}
+.mq2-track{animation:none}
+.scx-track{animation:none}
+.scx-row{overflow-x:auto}

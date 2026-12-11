@@ -57,7 +57,6 @@
     if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
     /* hero entrance — bigger travel + settle */
     gsap.from(".hero .rv-hero", { y: 60, scale: 0.95, opacity: 0, duration: 1.1, ease: "power3.out", stagger: 0.1, delay: 0.1 });
-    gsap.to(".hero-bg", { scale: 1.14, duration: 14, ease: "none", repeat: -1, yoyo: true });
     if (window.ScrollTrigger) {
       /* section blocks: long travel, scale from .93, slight rotate-settle,
          and siblings cascade with an index-based stagger */
