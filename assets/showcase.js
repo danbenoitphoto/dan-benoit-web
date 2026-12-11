@@ -18,17 +18,18 @@ var CLIENTS = [
    blurb:{en:"Bilingual moving company site, live since November 2026, with a page for every town they serve.",
           fr:"Site bilingue d'une entreprise de déménagement, en ligne depuis novembre 2026, avec une page pour chaque ville desservie."} },
 
- { name:"Baseline Dental", img:"baseline.jpg", url:"https://web.danbenoit.com/clients/baseline-dental/",
-   tag:{en:"Client · In build · Ottawa", fr:"Cliente · En construction · Ottawa"},
-   blurb:{en:"Dental clinic site now in build: a page per treatment, online booking and CDCP information.",
-          fr:"Site de clinique dentaire en construction : une page par traitement et la prise de rendez-vous en ligne."} },
+
+ { name:"Max Athletics", img:"max-athletics.jpg", url:"https://max-athletics-embrun.pages.dev/",
+   tag:{en:"Sponsored client · Embrun", fr:"Client commandité · Embrun"},
+   blurb:{en:"Private training gym site, sponsored by Dan Benoit Web: programs, coaches and booking.",
+          fr:"Site de gym d'entraînement privé, commandité par Dan Benoit Web : programmes, entraîneurs et réservations."} },
 
  { name:"Construction Signé Asselin", img:"signeasselin.jpg", url:"https://signeasselin.ca/",
    tag:{en:"Client · French-first · Québec", fr:"Client · Français d'abord · Québec"},
    blurb:{en:"Door hardware specialist in Québec: French-first site with products, installation and service.",
           fr:"Spécialiste en quincaillerie de portes au Québec : site en français d'abord, produits, installation et service."} },
 
- { name:"Galvaco", img:"galvaco.jpg", url:"https://danbenoit-previews-hub.pages.dev/galvaco/",
+ { name:"Galvaco", img:"galvaco.jpg", url:"https://www.galvaco.ca/",
    tag:{en:"Client · French-first · Québec", fr:"Client · Français d'abord · Québec"},
    blurb:{en:"Concrete sawing, drilling and scanning in Saint-Germain-de-Grantham: French-first site.",
           fr:"Sciage, forage et balayage de béton à Saint-Germain-de-Grantham : site en français d'abord."} }
