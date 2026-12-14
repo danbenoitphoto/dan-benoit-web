@@ -1,7 +1,7 @@
 /* Dan Benoit Web: bilingual AI front desk widget.
    Self-contained front-end assistant. No external APIs, no keys.
    The only network request it ever makes is the leave-a-message form,
-   posted to the FormSubmit AJAX alias endpoint. */
+   posted to Dan's central form endpoint (dbw-forms Worker). */
 (function () {
   "use strict";
   if (window.__dbwAibotLoaded) return;
@@ -207,6 +207,7 @@
         '<label>' + T.fName + '<input type="text" name="name" autocomplete="name" required></label>' +
         '<label>' + T.fContact + '<input type="text" name="contact" autocomplete="email" required></label>' +
         '<label>' + T.fMessage + '<textarea name="message" rows="3" required></textarea></label>' +
+        '<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>' +
         '<p class="dbw-aibot-status" role="status"></p>' +
         '<div class="dbw-aibot-formrow">' +
           '<button type="button" class="dbw-aibot-cancel">' + T.fCancel + '</button>' +
@@ -250,7 +251,7 @@
     inputRow.style.display = show ? "none" : "";
     chipsBox.style.display = show ? "none" : "";
     leaveBtn.style.display = show ? "none" : "";
-    if (show) { var f = form.querySelector("input[name=name]"); if (f) f.focus(); }
+    if (show) { formShownAt = Date.now(); var f = form.querySelector("input[name=name]"); if (f) f.focus(); }
     else { input.focus(); }
   }
 
@@ -309,21 +310,24 @@
     var submitBtn = form.querySelector(".dbw-aibot-submit");
     submitBtn.disabled = true;
     status.textContent = T.fSending;
-    fetch("https://formsubmit.co/ajax/5083292d6a91648eb50c2e8e8cf5a904", {
+    fetch("https://dbw-forms.dan-273.workers.dev/v1/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({
         name: name,
         contact: contact,
         message: message,
-        _subject: "AI front desk message from web.danbenoit.com",
-        _template: "table",
-        language: LANG,
+        site: "dbw-main",
+        subject: "AI front desk message from web.danbenoit.com",
+        company_website: form.querySelector("input[name=company_website]").value,
+        rendered_at: formShownAt || Date.now(),
+        lang: LANG,
         page: location.pathname
       })
     }).then(function (r) {
-      if (!r.ok) throw new Error("send failed");
-      return r.json();
+      return r.json().then(function (j) {
+        if (!r.ok || !j.ok) throw new Error("send failed");
+      });
     }).then(function () {
       status.textContent = "";
       form.reset();

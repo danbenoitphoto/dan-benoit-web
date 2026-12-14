@@ -4,7 +4,7 @@
 <script>(function(){try{var t=localStorage.getItem('dbw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
 <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; media-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://www.googletagmanager.com; form-action 'self' https://formsubmit.co; base-uri 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; media-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com; connect-src 'self' https://dbw-forms.dan-273.workers.dev https://www.google-analytics.com https://www.googletagmanager.com; form-action 'self' https://dbw-forms.dan-273.workers.dev; base-uri 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Concepteur de site web à Embrun et Ottawa | Dan Benoit Web</title>
 <meta name="description" content="Concepteur de site web à Embrun et Ottawa. Dan Benoit Web crée des sites web bilingues sur mesure pour les petites entreprises, avec photographie professionnelle, vidéo par drone, hébergement et entretien pris en charge. Prescott-Russell et l'est d'Ottawa.">
@@ -536,8 +536,12 @@
         <p>Dan Benoit · Embrun, Ontario<br>Au service de Prescott-Russell et de l'est d'Ottawa<br>Français et anglais</p>
         <p>Vous préférez écrire? Utilisez le formulaire — il arrive directement chez moi, pas dans un centre d'appels.</p>
       </div>
-      <form class="studio-form rv" name="dan-benoit-web-contact-fr" method="POST" action="https://formsubmit.co/5083292d6a91648eb50c2e8e8cf5a904">
+      <form class="studio-form rv" name="dan-benoit-web-contact-fr" method="POST" action="https://dbw-forms.dan-273.workers.dev/v1/submit">
         <input type="hidden" name="subject" value="Demande de site web - Dan Benoit Web">
+        <input type="hidden" name="site" value="dbw-main">
+        <input type="hidden" name="lang" value="fr">
+        <input type="hidden" name="rendered_at" value="">
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
         <label for="f-name">Votre nom</label>
         <input id="f-name" name="name" type="text" autocomplete="name" required>
         <label for="f-email">Courriel</label>
@@ -550,7 +554,7 @@
         <textarea id="f-message" name="message" rows="5" required></textarea>
         <button class="btn" type="submit">Envoyer mon message</button>
         <p class="form-status" role="status" hidden></p>
-        <p class="fine">Confidentialité : vos coordonnées vont seulement à Dan Benoit Web pour répondre à votre demande. Jamais vendues, jamais partagées.</p>
+        <p class="fine">Confidentialité : vos coordonnées vont seulement à Dan Benoit Web pour répondre à votre demande. Jamais vendues, jamais partagées. Le formulaire ne s'envoie pas? Appelez ou textez le 613-889-2215 ou écrivez à dan@danbenoit.com.</p>
       </form>
     </div>
   </div>

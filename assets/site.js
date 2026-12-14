@@ -96,10 +96,12 @@
   }
 
   /* ---------- Contact form ---------- */
-  var FORM_ENDPOINT = "https://formsubmit.co/ajax/5083292d6a91648eb50c2e8e8cf5a904";
+  var FORM_ENDPOINT = "https://dbw-forms.dan-273.workers.dev/v1/submit";
   var f = document.querySelector(".studio-form");
   if (f) {
     var s = f.querySelector(".form-status");
+    var rendered = f.querySelector('input[name="rendered_at"]');
+    if (rendered) rendered.value = String(Date.now());
     var L = document.documentElement.lang === "fr"
       ? { sending: "Envoi en cours…", ok: "Merci — votre message est en route. Si vous n'avez pas de réponse d'ici un jour, appelez ou textez le 613-889-2215.", err: "Le formulaire ne s'envoie pas? Appelez le 613-889-2215 ou écrivez à dan@danbenoit.com." }
       : { sending: "Sending…", ok: "Thanks — your message is on its way. If you have not heard back within a day, please call or text 613-889-2215.", err: "Form not sending? Call 613-889-2215 or email dan@danbenoit.com." };
@@ -109,8 +111,12 @@
       b.disabled = true; s.hidden = false; s.textContent = L.sending;
       var data = {};
       new FormData(f).forEach(function (v, k) { if (k.charAt(0) !== "_") data[k] = v; });
+      data.site = "dbw-main";
+      data.lang = document.documentElement.lang === "fr" ? "fr" : "en";
+      data.page = location.pathname;
       fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
-        .then(function (r) { if (!r.ok) throw 0; f.reset(); s.textContent = L.ok; })
+        .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; }); })
+        .then(function () { f.reset(); s.textContent = L.ok; })
         .catch(function () { b.disabled = false; s.textContent = L.err; });
     });
   }
