@@ -30,7 +30,7 @@
       fCancel: "Back to chat",
       fSending: "Sending...",
       fOk: "Got it, your message is on its way to Dan. He replies personally, usually the same day. Anything else I can help with?",
-      fErr: "Something went wrong sending that. Please try again, or call Dan directly at 613-889-2215.",
+      fErr: "Form not sending? Call 613-889-2215 or email dan@danbenoit.com.",
       fRequired: "Please fill in your name, a phone or email, and a short message so Dan can reply.",
       youLabel: "You",
       botLabel: "Front desk"
@@ -55,7 +55,7 @@
       fCancel: "Retour au clavardage",
       fSending: "Envoi en cours...",
       fOk: "C’est noté, votre message est en route vers Dan. Il répond personnellement, habituellement le jour même. Autre chose que je peux faire pour vous?",
-      fErr: "Un problème est survenu pendant l’envoi. Veuillez réessayer, ou appeler Dan directement au 613-889-2215.",
+      fErr: "Le formulaire ne s’envoie pas? Appelez le 613-889-2215 ou écrivez à dan@danbenoit.com.",
       fRequired: "Veuillez indiquer votre nom, un téléphone ou un courriel, et un court message pour que Dan puisse vous répondre.",
       youLabel: "Vous",
       botLabel: "Réception"

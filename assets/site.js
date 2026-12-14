@@ -101,8 +101,8 @@
   if (f) {
     var s = f.querySelector(".form-status");
     var L = document.documentElement.lang === "fr"
-      ? { sending: "Envoi en cours…", ok: "Merci — votre message est en route. Si vous n'avez pas de réponse d'ici un jour, appelez ou textez le 613-889-2215.", err: "L'envoi n'a pas fonctionné — appelez ou textez le 613-889-2215, ou réessayez." }
-      : { sending: "Sending…", ok: "Thanks — your message is on its way. If you have not heard back within a day, please call or text 613-889-2215.", err: "That did not go through — please call or text 613-889-2215, or try again." };
+      ? { sending: "Envoi en cours…", ok: "Merci — votre message est en route. Si vous n'avez pas de réponse d'ici un jour, appelez ou textez le 613-889-2215.", err: "Le formulaire ne s'envoie pas? Appelez le 613-889-2215 ou écrivez à dan@danbenoit.com." }
+      : { sending: "Sending…", ok: "Thanks — your message is on its way. If you have not heard back within a day, please call or text 613-889-2215.", err: "Form not sending? Call 613-889-2215 or email dan@danbenoit.com." };
     f.addEventListener("submit", function (e) {
       e.preventDefault();
       var b = f.querySelector('button[type="submit"]');
