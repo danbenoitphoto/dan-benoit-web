@@ -116,7 +116,7 @@
       data.page = location.pathname;
       fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
         .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; }); })
-        .then(function () { f.reset(); s.textContent = L.ok; })
+        .then(function () { if(window.gtag)gtag("event","generate_lead",{method:"form",page_path:location.pathname,language:document.documentElement.lang||"en"}); f.reset(); s.textContent = L.ok; })
         .catch(function () { b.disabled = false; s.textContent = L.err; });
     });
   }
@@ -145,3 +145,10 @@
 })();
 
 document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+/* GA4 conversion events, privacy safe: no names, emails, phones or message text. */
+(function(){function track(n){if(window.gtag)gtag("event",n,{page_path:location.pathname,language:document.documentElement.lang||"en"});}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";
+if(h.indexOf("tel:")===0)track("phone_click");
+else if(h.indexOf("mailto:")===0||/#(contact|rdv-form)$/.test(h))track("email_click");
+else if(/#(pricing|price|offer|upgrades)$/.test(h)||/\$1,495|\$199|pricing|prix/i.test(a.textContent||""))track("pricing_click");});})();
