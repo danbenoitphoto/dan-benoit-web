@@ -122,7 +122,7 @@
 
 /* On phones the panel sits above the site's sticky call bar */
 @media (max-width:760px){
-  .dbw-aibot-btn{bottom:84px}
+  .dbw-aibot-btn{bottom:82px;right:14px;width:52px;height:52px}
   .dbw-aibot-panel{right:12px; bottom:84px}
 }
 

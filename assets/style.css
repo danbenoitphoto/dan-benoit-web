@@ -274,3 +274,26 @@ html[data-theme="light"] .theme-switch .clouds{opacity:.95}
 .mq2-track{animation:none}
 .scx-track{animation:none}
 .scx-row{overflow-x:auto}
+
+/* conversion pass Dec 18 2026: phone first screen, thumb targets, form choice */
+.hero-price{margin:14px 0 0;font-weight:700;color:#f2e8d5}
+.hero-price b{color:var(--gold2)}
+html[data-theme="light"] .hero-price{color:#f5f7fa}
+.tier-cta{margin-top:18px}
+.studio-form fieldset{border:0;padding:0;margin:16px 0 0}
+.studio-form legend{font-weight:700;font-size:.95rem;margin-bottom:8px}
+.respond-row{display:flex;gap:10px}
+.respond-row label{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;margin:0;padding:.72em .6em;border:1px solid #2c3549;border-radius:999px;cursor:pointer;min-height:48px}
+.respond-row input{width:auto;accent-color:var(--gold)}
+.respond-row label:has(input:checked){border-color:var(--gold);color:var(--gold2)}
+@media(max-width:760px){
+ .hero{padding:44px 0 56px}
+ .hero h1{font-size:2.35rem}
+ .cta-row .btn{flex:1 1 auto;text-align:center;white-space:nowrap;padding:.78em 1em}
+ .cta-row .btn:first-child{flex:2 1 auto}
+ .hero-price{max-width:calc(100% - 58px)}
+ .cta-row .btn.ghost{font-size:.94rem}
+ .callbar .btn{white-space:nowrap;padding:.78em .5em;font-size:.95rem}
+ .studio-form input,.studio-form textarea{font-size:16px;min-height:48px}
+ .studio-form button{width:100%;min-height:52px}
+}
