@@ -1,4 +1,4 @@
-# Dan Benoit Web — robots.txt
+# Dan Benoit Web robots.txt
 # Search engines AND AI assistants are explicitly welcome here.
 
 User-agent: *
