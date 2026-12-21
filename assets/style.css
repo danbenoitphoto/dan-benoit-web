@@ -335,3 +335,7 @@ img.img-settling{opacity:.35;transition:opacity .45s ease}
  .studio-form button[type="submit"].is-sending .btn-fill{animation:none;width:88%}
  img.img-settling{opacity:1;transition:none}
 }
+/* accessibility: visible keyboard focus + skip link */
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #f2603c;outline-offset:3px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:0;background:#071426;color:#fff;padding:14px 20px;z-index:999;font-weight:700}
+.skip-link:focus{left:12px;top:12px}
