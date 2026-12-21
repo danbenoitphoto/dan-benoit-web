@@ -108,6 +108,14 @@
     f.addEventListener("submit", function (e) {
       e.preventDefault();
       var b = f.querySelector('button[type="submit"]');
+      /* button becomes its own progress bar: instant feedback on tap */
+      if (!b.querySelector(".btn-fill")) {
+        var fill = document.createElement("span");
+        fill.className = "btn-fill"; fill.setAttribute("aria-hidden", "true");
+        b.insertBefore(fill, b.firstChild);
+      }
+      var label = b.textContent;
+      b.classList.remove("is-done"); b.classList.add("is-sending");
       b.disabled = true; s.hidden = false; s.textContent = L.sending;
       var data = {};
       new FormData(f).forEach(function (v, k) { if (k.charAt(0) !== "_") data[k] = v; });
@@ -116,8 +124,12 @@
       data.page = location.pathname;
       fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
         .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw 0; }); })
-        .then(function () { if(window.gtag)gtag("event","generate_lead",{method:"form",page_path:location.pathname,language:document.documentElement.lang||"en"}); f.reset(); s.textContent = L.ok; })
-        .catch(function () { b.disabled = false; s.textContent = L.err; });
+        .then(function () { if(window.gtag)gtag("event","generate_lead",{method:"form",page_path:location.pathname,language:document.documentElement.lang||"en"}); f.reset(); s.textContent = L.ok;
+          b.classList.remove("is-sending"); b.classList.add("is-done");
+          b.childNodes.forEach(function (n) { if (n.nodeType === 3) n.textContent = document.documentElement.lang === "fr" ? "Envoyé ✓" : "Sent ✓"; });
+          setTimeout(function () { b.classList.remove("is-done"); b.disabled = false;
+            b.childNodes.forEach(function (n) { if (n.nodeType === 3) n.textContent = label; }); }, 2600); })
+        .catch(function () { b.classList.remove("is-sending"); b.disabled = false; s.textContent = L.err; });
     });
   }
 })();
@@ -152,3 +164,17 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 if(h.indexOf("tel:")===0)track("phone_click");
 else if(h.indexOf("mailto:")===0||/#(contact|rdv-form)$/.test(h))track("email_click");
 else if(/#(pricing|price|offer|upgrades)$/.test(h)||/\$1,495|\$199|pricing|prix/i.test(a.textContent||""))track("pricing_click");});})();
+
+/* Lazy images settle in on load instead of popping. Failsafe: any image
+   still settling after 1.4s is force-shown, whatever happened. */
+(function () {
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+    if (img.complete) return;
+    img.classList.add("img-settling");
+    function done() { img.classList.remove("img-settling"); }
+    img.addEventListener("load", done, { once: true });
+    img.addEventListener("error", done, { once: true });
+    setTimeout(done, 1400);
+  });
+})();
