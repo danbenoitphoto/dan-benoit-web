@@ -339,3 +339,11 @@ img.img-settling{opacity:.35;transition:opacity .45s ease}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #f2603c;outline-offset:3px;border-radius:4px}
 .skip-link{position:absolute;left:-9999px;top:0;background:#071426;color:#fff;padding:14px 20px;z-index:999;font-weight:700}
 .skip-link:focus{left:12px;top:12px}
+
+/* Photo | Web switcher (Dan, Dec 21 2026) */
+.site-switch{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-weight:800;font-size:.9rem;white-space:nowrap;background:rgba(127,127,127,.08)}
+.site-switch a{color:var(--ink);text-decoration:none;opacity:.72}
+.site-switch a:hover,.site-switch a:focus-visible{opacity:1;text-decoration:underline}
+.site-switch a.active{color:var(--gold2,#f2603c);opacity:1}
+.site-switch span{opacity:.45}
+@media(max-width:640px){.site-header .wrap{gap:8px}.site-switch{padding:4px 8px;font-size:.82rem;gap:5px}.brand{font-size:.98rem;gap:7px}.brand small{display:none}.brand .db-logo{width:32px;height:32px}}
