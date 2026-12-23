@@ -178,3 +178,17 @@ else if(/#(pricing|price|offer|upgrades)$/.test(h)||/\$1,495|\$199|pricing|prix/
     setTimeout(done, 1400);
   });
 })();
+
+/* Error shake (Dec 23 micro-interactions): native validation still speaks;
+   the field just points at itself. Off under reduced motion. */
+(function () {
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll(".studio-form input,.studio-form textarea").forEach(function (el) {
+    el.addEventListener("invalid", function () {
+      el.classList.remove("field-shake");
+      void el.offsetWidth;
+      el.classList.add("field-shake");
+    });
+    el.addEventListener("animationend", function () { el.classList.remove("field-shake"); });
+  });
+})();

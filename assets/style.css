@@ -361,3 +361,31 @@ img{height:auto}
 .price,.hero-price{font-variant-numeric:tabular-nums slashed-zero}
 ::selection{background:#ff7a59;color:#071426}
 .btn{text-wrap:balance}
+
+/* Micro-interactions pass (Dec 23, 2026 reel: 20 named effects, premium subset).
+   Adopted: success-check pop, error shake, selection hop, FAQ plus-to-cross,
+   input focus lift, hero price pop. Rejected as cartoony/desktop-only for
+   client sites: confetti, gooey, tilt, shimmer text, like button, card stack.
+   Skeleton shimmer stays rejected; lazy images already settle honestly. */
+@keyframes microPop{0%{transform:scale(.96)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes microShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}55%{transform:translateX(5px)}80%{transform:translateX(-3px)}}
+@keyframes microToastIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero-price{animation:microPop .55s cubic-bezier(.2,.9,.25,1) .35s both}
+.studio-form button[type="submit"].is-done{animation:microPop .45s cubic-bezier(.2,.9,.25,1)}
+.studio-form .field-shake{animation:microShake .32s ease;border-color:#f2603c!important}
+.studio-form input,.studio-form textarea{transition:border-color .18s ease,box-shadow .18s ease}
+.studio-form input:focus,.studio-form textarea:focus{box-shadow:0 0 0 4px rgba(242,96,60,.14)}
+.respond-row label{transition:border-color .18s ease,color .18s ease,transform .18s ease}
+.respond-row label:has(input:checked){transform:translateY(-1px)}
+.respond-row input{transition:transform .18s ease}
+.respond-row input:checked{transform:scale(1.18)}
+.form-status:not([hidden]){animation:microToastIn .3s ease both;border-left:3px solid #f2603c;padding-left:12px}
+details.faq summary{list-style:none;position:relative;padding-right:34px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:1.35rem;line-height:1;font-weight:400;color:#f2603c;transition:transform .22s ease}
+details.faq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+@media(prefers-reduced-motion:reduce){
+ .hero-price,.studio-form button[type="submit"].is-done,.studio-form .field-shake,.form-status:not([hidden]){animation:none}
+ .respond-row label,.respond-row input,details.faq summary::after,.studio-form input,.studio-form textarea{transition:none}
+ .respond-row label:has(input:checked),.respond-row input:checked{transform:none}
+}
