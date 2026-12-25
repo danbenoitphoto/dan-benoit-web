@@ -75,3 +75,8 @@ Plain answers for business owners, in English and French. / Des réponses simple
 
 ## Markdown versions for AI agents
 Every page also has a plain Markdown version for AI agents: add index.md to any page URL, for example https://web.danbenoit.com/index.md and https://web.danbenoit.com/fr/index.md
+
+## Verified profiles
+- Google Business Profile (Dan Benoit Photography and Web Solutions, reviews): https://g.page/r/CY8lailx5H6vEAE
+- GoodFirms: https://www.goodfirms.co/company/dan-benoit-photography-and-web-solutions
+- Dan Benoit Web is the website side of Dan Benoit Photography and Web Solutions. Dan Benoit Photo is the photography side. Same owner, same phone 613-889-2215, based in Embrun, Ontario, service area only, no public street address.
