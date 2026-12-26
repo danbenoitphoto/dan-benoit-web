@@ -77,3 +77,9 @@ Dan Benoit · Embrun, Ontario Serving the county & east Ottawa English & French
 More questions first? The other guides answer the ones local owners ask most, in plain language and with the real prices.
 [Read more guides](/guides/)
 [How much does a website cost?](how-much-does-a-website-cost/)
+
+## Free Visibility Score and niche pages
+- [Free Visibility Score](../free-visibility-score/): how visible is your business, really? Free score out of 100, delivered by email within one business day.
+- [Websites for trades and home services](../websites-for-trades/)
+- [Websites for dental and health clinics](../websites-for-dental-clinics/)
+- [Websites for movers and storage](../websites-for-movers-and-storage/)

@@ -281,3 +281,10 @@ The easiest first step is a free 15-minute call. We'll look at what you have, de
 [613-889-2215](tel:+16138892215)
 Dan Benoit · Embrun, Ontario Serving Prescott-Russell & east Ottawa English & French
 Prefer writing? Use the form, it comes straight to me, not a call centre. Calls and meetings are by appointment, evenings and weekends. Dan personally replies to every message within one business day, by email or phone, your choice on the form.
+
+## Free Visibility Score and niche pages
+If you are struggling to be found online, seeing your free sample first is the right decision. No charge, no obligation, and you decide with your own eyes.
+- [Free Visibility Score](https://web.danbenoit.com/free-visibility-score/): free score out of 100 for Google and AI search, checked by Dan, delivered by email within one business day. We ask AI the questions your customers ask.
+- [Websites for trades and home services](https://web.danbenoit.com/websites-for-trades/)
+- [Websites for dental and health clinics](https://web.danbenoit.com/websites-for-dental-clinics/)
+- [Websites for movers and storage](https://web.danbenoit.com/websites-for-movers-and-storage/)

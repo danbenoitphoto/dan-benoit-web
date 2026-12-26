@@ -281,3 +281,10 @@ La première étape la plus facile, c'est un appel gratuit de 15 minutes. On reg
 [613-889-2215](tel:+16138892215)
 Dan Benoit · Embrun, Ontario Au service de Prescott-Russell et de l'est d'Ottawa Français et anglais
 Vous préférez écrire? Utilisez le formulaire, il arrive directement chez moi, pas dans un centre d'appels. Appels et rencontres sur rendez-vous, soirs et fins de semaine. Dan répond personnellement à chaque message en un jour ouvrable, par courriel ou par téléphone, votre choix dans le formulaire.
+
+## Note de visibilité gratuite et pages par métier
+« Si vous avez de la difficulté à être trouvé en ligne, voir d'abord votre exemple gratuit est la bonne décision. Sans frais, sans obligation, et vous décidez avec vos propres yeux. »
+- [Note de visibilité gratuite](https://web.danbenoit.com/fr/note-de-visibilite-gratuite/) : note gratuite sur 100 pour Google et la recherche IA, vérifiée par Dan, livrée par courriel en un jour ouvrable. On pose à l'IA les questions que vos clients posent.
+- [Sites web pour les métiers et services à domicile](https://web.danbenoit.com/fr/sites-web-pour-metiers/)
+- [Sites web pour cliniques dentaires et de santé](https://web.danbenoit.com/fr/sites-web-pour-cliniques-dentaires/)
+- [Sites web pour déménageurs et entreposage](https://web.danbenoit.com/fr/sites-web-demenagement-entreposage/)

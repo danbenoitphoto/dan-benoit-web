@@ -77,3 +77,9 @@ Dan Benoit · Embrun, Ontario Au service du comté et de l'est d'Ottawa Françai
 D'autres questions d'abord? Les autres guides répondent à celles que les propriétaires d'ici posent le plus souvent, en langage simple et avec les vrais prix.
 [Lire d'autres guides](/fr/guides/)
 [Combien coûte un site web?](combien-coute-un-site-web/)
+
+## Note de visibilité gratuite et pages par métier
+- [Note de visibilité gratuite](../note-de-visibilite-gratuite/) : à quel point votre entreprise est-elle visible, pour vrai? Note gratuite sur 100, livrée par courriel en un jour ouvrable.
+- [Sites web pour les métiers et services à domicile](../sites-web-pour-metiers/)
+- [Sites web pour cliniques dentaires et de santé](../sites-web-pour-cliniques-dentaires/)
+- [Sites web pour déménageurs et entreposage](../sites-web-demenagement-entreposage/)
