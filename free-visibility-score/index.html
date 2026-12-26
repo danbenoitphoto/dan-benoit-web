@@ -135,12 +135,12 @@ html[data-theme="light"] .score-form input,html[data-theme="light"] .score-form 
 <input type="hidden" name="subject" value="Free Visibility Score request - Dan Benoit Web Solutions">
 <input type="hidden" name="site" value="dbw-main"><input type="hidden" name="lang" value="en">
 <input type="hidden" name="context" value="Free Visibility Score"><input type="hidden" name="rendered_at" value="">
-<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
-<label for="s-name">Your name</label><input id="s-name" name="name" type="text" autocomplete="name" required>
-<label for="s-email">Email, where your score will be delivered</label><input id="s-email" name="email" type="email" autocomplete="email" required>
-<label for="s-phone">Phone (optional)</label><input id="s-phone" name="phone" type="tel" autocomplete="tel">
-<label for="s-business">Business name and town</label><input id="s-business" name="business" type="text" autocomplete="organization" required>
-<label for="s-message">Your website or Google profile link, if you have one. No website? Write "no website yet" and what you do.</label><textarea id="s-message" name="message" rows="3" required></textarea>
+<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off" maxlength="300"></label></div>
+<label for="s-name">Your name</label><input id="s-name" name="name" type="text" autocomplete="name" required maxlength="120">
+<label for="s-email">Email, where your score will be delivered</label><input id="s-email" name="email" type="email" autocomplete="email" required maxlength="254">
+<label for="s-phone">Phone (optional)</label><input id="s-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+<label for="s-business">Business name and town</label><input id="s-business" name="business" type="text" autocomplete="organization" required maxlength="120">
+<label for="s-message">Your website or Google profile link, if you have one. No website? Write "no website yet" and what you do.</label><textarea id="s-message" name="message" rows="3" required maxlength="4000"></textarea>
 <fieldset><legend>How would you like Dan to respond?</legend><div class="respond-row">
 <label><input type="radio" name="respond_by" value="email" checked> By email</label>
 <label><input type="radio" name="respond_by" value="phone"> By phone</label></div></fieldset>
