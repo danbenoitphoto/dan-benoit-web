@@ -5,7 +5,7 @@
 Canonical page: https://web.danbenoit.com/fr/
 
 Conception web · Photographie · Vidéo, une seule personne, à Embrun
-# Un site web qui vous donne l'air des meilleurs dans votre domaine.
+# Un site web à la hauteur de votre travail.
 Vous avez bâti l'entreprise. Je vous aide à être trouvé. Des sites web bilingues pour les entreprises d'ici, faits par une seule personne à Embrun. Aucun modèle générique, aucune agence. Vous appelez, Dan répond.
 [Démarrer votre projet](#contact)
 [Voir les sites prêts](#samples)

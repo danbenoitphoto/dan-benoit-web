@@ -5,7 +5,7 @@
 Canonical page: https://web.danbenoit.com/
 
 Web design · Photography · Video, one person, in Embrun
-# A website that makes you look like the best in the business.
+# A website worthy of your work.
 You built the business. I help customers find it. Bilingual websites for local businesses, built by one person in Embrun. No templates, no agency. You call, Dan answers.
 [Start your project](#contact)
 [See ready-made sites](#samples)
