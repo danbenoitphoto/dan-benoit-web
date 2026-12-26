@@ -4,7 +4,8 @@
 <script>(function(){try{var t=localStorage.getItem('dbw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
 <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; media-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com; connect-src 'self' https://dbw-forms.dan-273.workers.dev https://www.google-analytics.com https://www.googletagmanager.com; form-action 'self' https://dbw-forms.dan-273.workers.dev; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; media-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://www.googletagmanager.com; connect-src 'self' https://dbw-forms.dan-273.workers.dev https://www.google-analytics.com https://www.googletagmanager.com; form-action 'self' https://dbw-forms.dan-273.workers.dev; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1f3a">
 <title>Web Designer in Embrun and Ottawa | Dan Benoit Web Solutions</title>
@@ -32,8 +33,33 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/anim.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WXXFNQGC8L"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WXXFNQGC8L');</script>
+<script>/* Analytics consent: Google Analytics loads only after Accept. Default is denied. */
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+(function(){var KEY='db-consent',choice=null;try{choice=localStorage.getItem(KEY);}catch(e){}
+function loadGA(){gtag('consent','update',{'analytics_storage':'granted','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-WXXFNQGC8L';document.head.appendChild(s);
+gtag('js',new Date());gtag('config','G-WXXFNQGC8L');}
+if(choice==='granted'){loadGA();return;}
+if(choice==='denied'){return;}
+function show(){if(document.getElementById('db-consent-banner'))return;
+var fr=(document.documentElement.lang||'en').toLowerCase().indexOf('fr')===0;
+var bar=document.createElement('div');bar.id='db-consent-banner';bar.setAttribute('role','region');
+bar.setAttribute('aria-label',fr?'Choix de confidentialite':'Privacy choice');
+bar.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#0b1f3a;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:16px 18px;font:15px/1.5 system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.45)';
+var p=document.createElement('p');p.style.cssText='margin:0 0 12px';
+p.innerHTML=fr?'Nous utilisons Google Analytics seulement si vous acceptez. Aucune publicite, rien n\'est vendu. <a style="color:#ffd9a8" href="/fr/confidentialite/">Confidentialite</a>'
+:'We use Google Analytics only if you accept. No ads, nothing sold. <a style="color:#ffd9a8" href="/privacy/">Privacy</a>';
+var row=document.createElement('div');row.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+function btn(label,primary,fn){var b=document.createElement('button');b.type='button';b.textContent=label;
+b.style.cssText='flex:1;min-height:44px;border-radius:10px;border:1px solid #fff;cursor:pointer;font:600 15px system-ui,sans-serif;'+(primary?'background:#fff;color:#0b1f3a':'background:transparent;color:#fff');
+b.addEventListener('click',fn);return b;}
+row.appendChild(btn(fr?'Accepter':'Accept',true,function(){try{localStorage.setItem(KEY,'granted');}catch(e){}bar.remove();loadGA();}));
+row.appendChild(btn(fr?'Refuser':'Decline',false,function(){try{localStorage.setItem(KEY,'denied');}catch(e){}bar.remove();}));
+bar.appendChild(p);bar.appendChild(row);document.body.appendChild(bar);}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',show);}else{show();}
+})();
+</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://web.danbenoit.com/#business", "name": "Dan Benoit Web Solutions", "slogan": "You built the business. I help customers find it.", "alternateName": ["Dan Benoit Web", "Dan Benoit Photography and Web Solutions", "Dan Benoit Photo"], "parentOrganization": {"@type": "Organization", "@id": "https://danbenoit.com/#business", "name": "Dan Benoit Photography and Web Solutions", "url": "https://danbenoit.com/", "sameAs": ["https://g.page/r/CY8lailx5H6vEAE", "https://www.goodfirms.co/company/dan-benoit-photography-and-web-solutions"]}, "hasMap": "https://g.page/r/CY8lailx5H6vEAE", "url": "https://web.danbenoit.com/", "description": "Website designer in Embrun and Ottawa: custom bilingual EN/FR websites built to be found on Google and in AI search. Build $1,495 flat, Care $495/year.", "telephone": "+1-613-889-2215", "founder": {"@type": "Person", "name": "Dan Benoit"}, "address": {"@type": "PostalAddress", "addressLocality": "Embrun", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 45.2736, "longitude": -75.2816}, "areaServed": ["Ottawa", "Gatineau", "Embrun", "Russell", "Rockland", "Casselman", "Limoges", "Hawkesbury", "Cornwall", "Prescott-Russell", "Eastern Ontario", "Ontario", "Quebec", "Montreal", "Laval", "Toronto", "Kingston", "Brockville", "Smiths Falls", "Carleton Place", "Arnprior", "Renfrew", "Pembroke", "Kemptville", "Alexandria", "Vankleek Hill", "Lachute", "Saint-Jérôme", "Drummondville", "Sherbrooke", "Trois-Rivières", "Quebec City"], "knowsLanguage": ["English", "French"], "sameAs": ["https://danbenoit.com/", "https://web.danbenoit.com/", "https://www.facebook.com/danbenoitphoto", "https://www.instagram.com/danbenoitphotoandweb", "https://www.linkedin.com/in/daniel-benoit-23234746", "https://www.youtube.com/@danbeaner", "https://www.pinterest.com/danbenoitphoto/", "https://clutch.co/profile/dan-benoit-photography-web-solutions", "https://www.behance.net/danbenoit2", "https://www.alignable.com/russell-on/dan-benoit-photography-and-web-solutions", "https://www.hotfrog.ca/company/AaJNmTgScFeE73iAqglwyg/dan-benoit-photography-and-web-solutions/embrun/web-design", "https://m.yelp.com/biz/dan-benoit-photography-and-web-solutions-embrun", "https://g.page/r/CY8lailx5H6vEAE", "https://www.goodfirms.co/company/dan-benoit-photography-and-web-solutions"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Web services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bilingual website design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Professional photography"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Drone video"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Virtual renovation previews"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website Care package", "description": "Hosting, domain, security and backups handled; monthly Google and AI-search check-up; Google Business Profile upkeep with one Google post a month; review monitoring and a monthly review ask; plain-language monthly report; occasional small updates included."}, "price": "495", "priceCurrency": "CAD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "495", "priceCurrency": "CAD", "unitText": "year"}}, {"@type": "Offer", "price": "199", "priceCurrency": "CAD", "url": "https://web.danbenoit.com/rendez-vous/", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "199", "priceCurrency": "CAD", "unitText": "month"}, "itemOffered": {"@type": "Service", "name": "Rendez-vous, past-customer reactivation", "description": "One friendly email a month to your own past customers. You approve the words, replies land in your inbox.", "url": "https://web.danbenoit.com/rendez-vous/"}}]}}</script>
 <script type="application/ld+json">
 {
@@ -137,11 +163,7 @@
 <main id="main">
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true">
-    <img class="hb-1" src="assets/img/cabin-night.jpg" alt="Cabin at night under the stars" fetchpriority="high" width="1280" height="853">
-    <img class="hb-2" src="assets/img/client-lapensee.jpg" alt="Lapensée Moving truck" loading="lazy" width="1280" height="918">
-    <img class="hb-3" src="assets/img/kitchen.jpg" alt="Bright renovated kitchen" loading="lazy" width="720" height="484">
-  </div>
+  <div class="hero-bg" aria-hidden="true"><span class="tech-grid"></span><span class="tech-aurora aurora-a"></span><span class="tech-aurora aurora-b"></span><span class="tech-ring ring-a"></span><span class="tech-ring ring-b"></span><span class="tech-line line-a"></span><span class="tech-line line-b"></span><i class="tech-node node-a"></i><i class="tech-node node-b"></i><i class="tech-node node-c"></i><i class="tech-node node-d"></i></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="kicker rv-hero">Web design · Photography · Video, one person, in Embrun</p>
@@ -604,17 +626,17 @@
         <input type="hidden" name="site" value="dbw-main">
         <input type="hidden" name="lang" value="en">
         <input type="hidden" name="rendered_at" value="">
-        <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden"><label>Leave this field empty<input type="text" name="company_website" tabindex="-1" autocomplete="off" maxlength="300"></label></div>
         <label for="f-name">Your name</label>
-        <input id="f-name" name="name" type="text" autocomplete="name" required>
+        <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120">
         <label for="f-email">Email</label>
-        <input id="f-email" name="email" type="email" autocomplete="email" required>
+        <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254">
         <label for="f-phone">Phone (optional)</label>
-        <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
         <label for="f-business">Business name &amp; what you do (optional)</label>
-        <input id="f-business" name="business" type="text" autocomplete="organization">
+        <input id="f-business" name="business" type="text" autocomplete="organization" maxlength="120">
         <label for="f-message">What do you need? A new site, a rebuild, photos, a property to sell…</label>
-        <textarea id="f-message" name="message" rows="4" required></textarea>
+        <textarea id="f-message" name="message" rows="4" required maxlength="4000"></textarea>
         <fieldset>
           <legend>How would you like Dan to respond?</legend>
           <div class="respond-row">
@@ -644,7 +666,7 @@
     <span>You built the business. I help customers find it.</span>
     <span><a href="tel:+16138892215">613-889-2215</a></span>
     <span><a href="https://danbenoit.com/">Dan Benoit Photo</a> · <a href="fr/" hreflang="fr-CA">Version française</a></span>
-    <span><a href="web-design-embrun/">Website Designer in Embrun</a> · <a href="web-design-russell/">Website Designer in Russell</a> · <a href="web-design-rockland/">Website Designer in Rockland</a> · <a href="web-design-casselman/">Website Designer in Casselman</a> · <a href="web-design-limoges/">Website Designer in Limoges</a> · <a href="web-design-hawkesbury/">Website Designer in Hawkesbury</a> · <a href="web-design-cornwall/">Website Designer in Cornwall</a> · <a href="bilingual-websites/">Bilingual Website Design</a> · <a href="clients/">Our Clients</a> · <a href="terms/">Liability &amp; Terms</a> · <a href="/rendez-vous/">Rendez-vous</a></span>
+    <span><a href="web-design-embrun/">Website Designer in Embrun</a> · <a href="web-design-russell/">Website Designer in Russell</a> · <a href="web-design-rockland/">Website Designer in Rockland</a> · <a href="web-design-casselman/">Website Designer in Casselman</a> · <a href="web-design-limoges/">Website Designer in Limoges</a> · <a href="web-design-hawkesbury/">Website Designer in Hawkesbury</a> · <a href="web-design-cornwall/">Website Designer in Cornwall</a> · <a href="bilingual-websites/">Bilingual Website Design</a> · <a href="clients/">Our Clients</a> · <a href="terms/">Liability &amp; Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/rendez-vous/">Rendez-vous</a></span>
     <span>Bilingual websites · Photos · Video</span>
     <span><a href="/service-areas/">Service areas: Ontario and Quebec</a> · <a href="/web-design-ottawa/">Web design in Ottawa</a></span>
 <span>Website created and hosted by <a href="https://web.danbenoit.com/">Dan Benoit Web Solutions</a></span>
@@ -657,8 +679,8 @@
   <a class="btn" href="#contact">Start a project</a>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="assets/site.js"></script>
 <script src="assets/anim.js"></script>
 <script>document.getElementById('marqueeTrack').innerHTML += document.getElementById('marqueeTrack').innerHTML;var mq2=document.getElementById('marquee2Track');if(mq2){mq2.innerHTML+=mq2.innerHTML;}</script>

@@ -508,4 +508,16 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/service-areas/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/zones-desservies/"/>
   <image:image><image:loc>https://web.danbenoit.com/assets/img/realtor-hero.jpg</image:loc><image:title>Zones desservies : Ontario et Québec | Dan Benoit Web Solutions</image:title></image:image></url>
+  <url>
+    <loc>https://web.danbenoit.com/privacy/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/confidentialite/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/confidentialite/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/confidentialite/"/>
+  </url>
 </urlset>
