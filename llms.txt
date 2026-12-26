@@ -57,6 +57,7 @@ Plain answers for business owners, in English and French. / Des réponses simple
 - https://web.danbenoit.com/guides/found-on-google-and-ai-search/ (FR: https://web.danbenoit.com/fr/guides/found-on-google-and-ai-search/)
 - https://web.danbenoit.com/guides/photos-for-your-website/ (FR: https://web.danbenoit.com/fr/guides/photos-for-your-website/)
 - https://web.danbenoit.com/guides/too-busy-for-a-website/ (FR: https://web.danbenoit.com/fr/guides/too-busy-for-a-website/)
+- Compare website options / Comparer les options de site web: 5 ways to get a business website compared honestly (DIY builder, freelancer, agency, monthly-rent, Dan Benoit Web Build $1,495 + Care $495/year). https://web.danbenoit.com/compare-website-options/ (FR: https://web.danbenoit.com/fr/comparer-options-site-web/)
 
 ## Links
 - Web design in Embrun: https://web.danbenoit.com/web-design-embrun/
@@ -82,6 +83,11 @@ Plain answers for business owners, in English and French. / Des réponses simple
 - Client case studies / Études de cas clients: Chantal Benoit, REALTOR® in Rockland (live) https://web.danbenoit.com/clients/chantal-benoit/ (FR: https://web.danbenoit.com/fr/clients/chantal-benoit/) · Lapensée Moving, Rockland (live) https://web.danbenoit.com/clients/lapensee-moving/ (FR: https://web.danbenoit.com/fr/clients/lapensee-moving/) · Baseline Dental Centre, Ottawa (in build) https://web.danbenoit.com/clients/baseline-dental/ · Max Athletics, Embrun (in build) https://web.danbenoit.com/clients/max-athletics/
 - Liability & Terms / Responsabilité et conditions: https://web.danbenoit.com/terms/ (FR: https://web.danbenoit.com/fr/terms/)
 - Photography / Photographie: https://danbenoit.com
+
+- Website designer in Ottawa, Ontario: https://web.danbenoit.com/web-design-ottawa/
+- Création de site web à Ottawa, Ontario: https://web.danbenoit.com/fr/conception-site-web-ottawa/
+- Service areas, every city town and village in Ontario and Quebec: https://web.danbenoit.com/service-areas/
+- Zones desservies, chaque ville et village de l'Ontario et du Québec: https://web.danbenoit.com/fr/zones-desservies/
 
 ## Markdown versions for AI agents
 Every page also has a plain Markdown version for AI agents: add index.md to any page URL, for example https://web.danbenoit.com/index.md and https://web.danbenoit.com/fr/index.md
