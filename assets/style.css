@@ -389,3 +389,18 @@ details.faq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
  .respond-row label,.respond-row input,details.faq summary::after,.studio-form input,.studio-form textarea{transition:none}
  .respond-row label:has(input:checked),.respond-row input:checked{transform:none}
 }
+
+/* The Invisible Website (villain line, Dan approved Dec 25, 2026) */
+.callout{color:#f5f7fa}
+.callout .lead{color:#cfd6df}
+.villain{position:relative;overflow:hidden;background:radial-gradient(900px 420px at 85% -10%,rgba(242,96,60,.28),transparent 60%),linear-gradient(160deg,#0b1f3a,#071426 65%);color:#f5f7fa;padding:96px 0}
+.villain .kicker{color:#ff9a7d}
+.villain h2{font-size:clamp(2.3rem,5.6vw,4rem);max-width:15em}
+.villain .lead{color:#cfd6df;max-width:38em;font-size:1.2rem}
+.villain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+.villain-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:26px;backdrop-filter:blur(6px)}
+.villain-card .num{font-weight:900;color:#ff9a7d;letter-spacing:.18em;font-size:.78rem;margin:0 0 12px}
+.villain-card h3{color:#fff;margin-bottom:.35em}
+.villain-card p{color:#c7d3e2;margin:0}
+.villain .btn{margin-top:38px}
+@media(max-width:900px){.villain-grid{grid-template-columns:1fr}.villain{padding:72px 0}}

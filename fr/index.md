@@ -22,6 +22,10 @@ SITES WEB BILINGUES ◆ VRAIE PHOTOGRAPHIE ◆ DRONE ET VISITES VIDÉO ◆ RÉNO
 Le test honnête
 ## Est-ce que vous appelleriez votre propre entreprise après avoir vu votre site?
 Si la réponse est non, c'est aussi celle que vos clients donnent.
+
+Le vrai méchant
+## Votre travail n'est pas le problème. C'est d'être invisible en ligne.
+De bonnes entreprises perdent des appels chaque semaine au profit de concurrents simplement plus faciles à trouver sur Google et dans la recherche IA. On vous rend visible avec un site bilingue bâti pour Google et la recherche IA, appel en un toucher et formulaire direct dans votre boîte courriel. Imaginez le téléphone qui sonne et un nouveau client qui dit : « Je vous ai trouvé sur Google. » Ce soulagement et cette fierté, c'est ce que ça fait d'être visible.
 Ce que nous offrons
 ## Trois façons de vous amener des clients.
 ### Sites web

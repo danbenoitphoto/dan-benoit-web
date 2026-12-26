@@ -22,6 +22,10 @@ BILINGUAL WEBSITES ◆ REAL PHOTOGRAPHY ◆ DRONE & VIDEO TOURS ◆ VIRTUAL RENO
 The honest test
 ## Would you call your own business after seeing your website?
 If the answer is no, that's the answer your customers are giving too.
+
+The real villain
+## Your work is not the problem. Being invisible online is.
+Great businesses lose calls every week to competitors who are simply easier to find on Google and in AI search. We make you visible with a bilingual site built for Google and AI search, tap-to-call, and a form straight to your inbox. Picture the phone ringing and a new customer saying, "I found you on Google." That relief and pride is what being visible feels like.
 What we offer
 ## Three ways we bring you customers.
 ### Websites
