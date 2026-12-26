@@ -1,6 +1,6 @@
-# Free Website Audit | Dan Benoit Web
+# Free Website Audit | Dan Benoit Web Solutions
 
-> Get a free one-page audit of how your business shows up on Google and in AI search, plus SEO built into every website. Dan Benoit Web, Embrun, Ontario.
+> Get a free one-page audit of how your business shows up on Google and in AI search, plus SEO built into every website. Dan Benoit Web Solutions, Embrun, Ontario.
 
 Canonical page: https://web.danbenoit.com/website-audits-seo/
 

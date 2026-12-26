@@ -1,12 +1,12 @@
-# Max Athletics, Embrun, Case Study | Dan Benoit Web
+# Max Athletics, Embrun, Case Study | Dan Benoit Web Solutions
 
-> In build now: the new bilingual website for Max Athletics, a private training gym in Embrun, Ontario, by Dan Benoit Web. Programs, coaches and booking.
+> In build now: the new bilingual website for Max Athletics, a private training gym in Embrun, Ontario, by Dan Benoit Web Solutions. Programs, coaches and booking.
 
 Canonical page: https://web.danbenoit.com/clients/max-athletics/
 
 Client case study · In build now
 # Max Athletics, Embrun
-Max Athletics is a private training gym in Embrun, Ontario, where athletes train as teams and one on one, on the gym floor and on the ice. Dan Benoit Web is building its bilingual website now: team training, the coaches, on-ice development, programs, and booking. This page will link to the live site the day it launches.
+Max Athletics is a private training gym in Embrun, Ontario, where athletes train as teams and one on one, on the gym floor and on the ice. Dan Benoit Web Solutions is building its bilingual website now: team training, the coaches, on-ice development, programs, and booking. This page will link to the live site the day it launches.
 What is being built
 ## A gym site with the energy of the place
 A training gym sells coaching and results, not equipment. The site is being built around the coaches, the programs and the athletes who train there, with Dan's real photos and video of the gym in action.
@@ -32,7 +32,7 @@ Status: in build. When the site launches, this page gets its live link, and Max 
 Keep looking
 ## More client work
 See the sites already live, including the flagship realtor build for Chantal Benoit in Rockland, on the clients page.
-[All Dan Benoit Web clients →](../)
+[All Dan Benoit Web Solutions clients →](../)
 Start here
 ## Want a site like the one taking shape here?
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

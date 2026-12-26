@@ -1,12 +1,12 @@
-# Website Designer in Hawkesbury, Ontario | Dan Benoit Web
+# Website Designer in Hawkesbury, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Hawkesbury, Ontario: Dan Benoit Web builds bilingual EN and FR websites for local businesses. The Build $1,495 flat, Care $495/year.
+> Website designer in Hawkesbury, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for local businesses. The Build $1,495 flat, Care $495/year.
 
 Canonical page: https://web.danbenoit.com/web-design-hawkesbury/
 
 Website design · Hawkesbury, Ontario
 # Website Designer in Hawkesbury, Ontario
-Dan Benoit Web is the website designer in Hawkesbury, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Hawkesbury businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Hawkesbury business first, with no obligation.
+Dan Benoit Web Solutions is the website designer in Hawkesbury, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Hawkesbury businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Hawkesbury business first, with no obligation.
 [Start your project](/#contact)
 [See client websites](/clients/)
 The Build $1,495 flat
@@ -19,7 +19,7 @@ No templates
 Local, for real
 ## A designer who knows Hawkesbury businesses
 Hawkesbury is a bilingual town on the Ottawa River in Prescott-Russell, facing Grenville, Quebec across the bridge. Your customers live on both sides of the river and search in both languages, often for the same business on the same day. A website in only one language, or one that never says where you serve, loses half of that market before the phone even rings.
-Dan Benoit Web is based in Embrun, Ontario, and builds custom websites in English and French as two complete versions, each written for its own readers. Your services, your service area on both sides of the river, and your contact details are set up clearly for Google and for AI search answers, so a search in Hawkesbury, L'Orignal, Vankleek Hill or Grenville can land on you.
+Dan Benoit Web Solutions is based in Embrun, Ontario, and builds custom websites in English and French as two complete versions, each written for its own readers. Your services, your service area on both sides of the river, and your contact details are set up clearly for Google and for AI search answers, so a search in Hawkesbury, L'Orignal, Vankleek Hill or Grenville can land on you.
 What we offer
 ## Everything your website needs. Nothing it doesn't.
 ### Bilingual, for real

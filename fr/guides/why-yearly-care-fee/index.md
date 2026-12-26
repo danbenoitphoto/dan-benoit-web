@@ -1,4 +1,4 @@
-# Pourquoi des frais d’Entretien annuels? | Dan Benoit Web
+# Pourquoi des frais d’Entretien annuels? | Dan Benoit Web Solutions
 
 > Après le lancement, choisissez l'Entretien à 495 $ par année ou le service à la carte à 149 $ par demande, selon ce qui convient à votre entreprise.
 
@@ -13,7 +13,7 @@ La façon simple de choisir, c'est celle-ci. Si vos prix, vos heures ou vos serv
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

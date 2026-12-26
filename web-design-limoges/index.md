@@ -1,12 +1,12 @@
-# Website Designer in Limoges, Ontario | Dan Benoit Web
+# Website Designer in Limoges, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Limoges, Ontario: Dan Benoit Web builds bilingual EN and FR websites for Limoges businesses. The Build is $1,495 flat, Care $495 a year.
+> Website designer in Limoges, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for Limoges businesses. The Build is $1,495 flat, Care $495 a year.
 
 Canonical page: https://web.danbenoit.com/web-design-limoges/
 
 Website design · Limoges, Ontario
 # Website Designer in Limoges, Ontario
-Dan Benoit Web is the website designer in Limoges, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Limoges businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Limoges business first, with no obligation.
+Dan Benoit Web Solutions is the website designer in Limoges, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Limoges businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Limoges business first, with no obligation.
 [Start your project](/#contact)
 [See client websites](/clients/)
 The Build $1,495 flat
@@ -19,7 +19,7 @@ No templates
 Local, for real
 ## A designer who knows Limoges businesses
 Limoges is one of the fastest growing communities in Russell Township, with new subdivisions filling in around the village and Highway 417 putting Ottawa within an easy drive. New residents arrive every month, and their first move is a phone search, in English or in French, for the trades, services and shops they now need close to home. If your business is not in that search, a competitor in Embrun, Russell or Ottawa is.
-Dan Benoit Web is based in Embrun, minutes from Limoges in the same township. Dan builds custom bilingual websites himself, with your real photos, your services in both languages, and the Google and AI search setup that helps new neighbours find you first instead of finding whoever paid for an ad that week.
+Dan Benoit Web Solutions is based in Embrun, minutes from Limoges in the same township. Dan builds custom bilingual websites himself, with your real photos, your services in both languages, and the Google and AI search setup that helps new neighbours find you first instead of finding whoever paid for an ad that week.
 What we offer
 ## Everything your website needs. Nothing it doesn't.
 ### Bilingual, for real

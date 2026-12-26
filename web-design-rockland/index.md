@@ -1,12 +1,12 @@
-# Website Designer in Rockland, Ontario | Dan Benoit Web
+# Website Designer in Rockland, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Rockland, Ontario: Dan Benoit Web builds bilingual EN and FR websites for Rockland businesses. The Build is $1,495 flat, Care $495 a year.
+> Website designer in Rockland, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for Rockland businesses. The Build is $1,495 flat, Care $495 a year.
 
 Canonical page: https://web.danbenoit.com/web-design-rockland/
 
 Web design · Clarence-Rockland
 # Website Designer in Rockland, Ontario
-For web design in Rockland, businesses across Clarence-Rockland turn to Dan Benoit Web, based just down Highway 417 in Embrun. Your site is built custom around your business, in French and English, then looked after once it launches. See a free sample homepage for your Rockland business first, with no obligation.
+For web design in Rockland, businesses across Clarence-Rockland turn to Dan Benoit Web Solutions, based just down Highway 417 in Embrun. Your site is built custom around your business, in French and English, then looked after once it launches. See a free sample homepage for your Rockland business first, with no obligation.
 [Start your project](/#contact)
 [See ready-made designs](/#samples)
 Built in Prescott-Russell
@@ -19,7 +19,7 @@ No templates
 One city, one local builder
 ## A fast-growing city that searches in French first
 Clarence-Rockland is one of the most francophone cities in Ontario, stretching along the Ottawa River and Highway 17 from Rockland to Bourget, Clarence Creek, Hammond and Saint-Pascal-Baylon. It keeps growing with families moving east out of Ottawa, and those families look for local businesses on their phones, very often in French first. A website built by someone from the county understands that mix, because he lives in it too.
-Dan Benoit Web already works in Rockland: we built and look after the bilingual website of Lapensée Moving, a Rockland moving company in business since 2008. Dan is based in Embrun, about 20 minutes away. He designs and builds every site himself, photographs local businesses and properties as a separate service, and handles the hosting and updates after launch. No agency, no account manager, no ticket queue. Just one person who knows your market and answers his own phone.
+Dan Benoit Web Solutions already works in Rockland: we built and look after the bilingual website of Lapensée Moving, a Rockland moving company in business since 2008. Dan is based in Embrun, about 20 minutes away. He designs and builds every site himself, photographs local businesses and properties as a separate service, and handles the hosting and updates after launch. No agency, no account manager, no ticket queue. Just one person who knows your market and answers his own phone.
 What you get
 ## Everything your site needs. Nothing it doesn't.
 🌐
@@ -76,9 +76,9 @@ Questions
 ## Answered straight.
 How much does a website cost in Rockland, Ontario? The Build is $1,495 flat, half to start and half at launch, for a complete bilingual website in English and French, live in 10 to 14 days. After launch, Care is $495/year for hosting, security, backups, a monthly Google and AI search check-up, Google profile upkeep and small updates. The full price is confirmed in writing before anything starts.
 Do you work with businesses in Rockland and Clarence-Rockland?
-Yes. Dan Benoit Web is based in Embrun, about 20 minutes from Rockland, and builds websites for businesses across Clarence-Rockland, including Rockland itself, Bourget, Clarence Creek, Hammond and Saint-Pascal-Baylon, as well as the rest of Prescott-Russell and east Ottawa.
+Yes. Dan Benoit Web Solutions is based in Embrun, about 20 minutes from Rockland, and builds websites for businesses across Clarence-Rockland, including Rockland itself, Bourget, Clarence Creek, Hammond and Saint-Pascal-Baylon, as well as the rest of Prescott-Russell and east Ottawa.
 Do you already have clients in Rockland?
-Yes. Dan Benoit Web built and looks after the bilingual website of Lapensée Moving, a Rockland moving company in business since 2008. Rockland is not new territory for us, it is part of the home market.
+Yes. Dan Benoit Web Solutions built and looks after the bilingual website of Lapensée Moving, a Rockland moving company in business since 2008. Rockland is not new territory for us, it is part of the home market.
 Can my website lead in French?
 Yes. Clarence-Rockland is one of the most francophone cities in Ontario, so every site is built in complete French and English versions, and for French-first businesses the French version can lead. Each version is written for its readers, never run through a translation button.
 How long will my website take?

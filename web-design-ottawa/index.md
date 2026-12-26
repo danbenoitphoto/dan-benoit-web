@@ -1,4 +1,4 @@
-# Website Designer in Ottawa, Ontario | Dan Benoit Web
+# Website Designer in Ottawa, Ontario | Dan Benoit Web Solutions
 
 > Website designer in Ottawa, Ontario: bilingual EN and FR websites built in Embrun, made to be found on Google and in AI search. The Build $1,495 flat, Care $495/year.
 
@@ -94,7 +94,7 @@ The Build is $1,495 flat, half to start and half at launch, for a complete bilin
 
 Are you actually in Ottawa?
 
-Dan Benoit Web is based in Embrun, about 30 minutes east of downtown Ottawa, and works with Ottawa businesses every week, in person in the east end and by phone and video across the city. The address on the business is Embrun, Ontario, and that is stated plainly. No fake Ottawa office, no rented mailbox pretending to be a storefront.
+Dan Benoit Web Solutions is based in Embrun, about 30 minutes east of downtown Ottawa, and works with Ottawa businesses every week, in person in the east end and by phone and video across the city. The address on the business is Embrun, Ontario, and that is stated plainly. No fake Ottawa office, no rented mailbox pretending to be a storefront.
 
 Do Ottawa businesses need a French website?
 

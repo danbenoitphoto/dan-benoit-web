@@ -1,6 +1,6 @@
-# Website Pricing, Plain and Simple | Dan Benoit Web
+# Website Pricing, Plain and Simple | Dan Benoit Web Solutions
 
-> Every Dan Benoit Web price on one page: Build $1,495, Build Plus $2,495, Care $495 a year, Pay As You Go $149 a request, and what you actually sign.
+> Every Dan Benoit Web Solutions price on one page: Build $1,495, Build Plus $2,495, Care $495 a year, Pay As You Go $149 a request, and what you actually sign.
 
 Canonical page: https://web.danbenoit.com/guides/website-pricing-plain/
 
@@ -15,7 +15,7 @@ That is the whole picture. If you want it in writing before you decide, ask me a
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

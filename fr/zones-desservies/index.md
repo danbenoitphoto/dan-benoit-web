@@ -1,6 +1,6 @@
-# Zones desservies : Ontario et Québec | Dan Benoit Web
+# Zones desservies : Ontario et Québec | Dan Benoit Web Solutions
 
-> Dan Benoit Web dessert chaque ville et chaque village de l'Ontario et du Québec : sites bilingues depuis Embrun, Ottawa et Gatineau en personne, partout ailleurs par téléphone et vidéo. Création 1 495 $.
+> Dan Benoit Web Solutions dessert chaque ville et chaque village de l'Ontario et du Québec : sites bilingues depuis Embrun, Ottawa et Gatineau en personne, partout ailleurs par téléphone et vidéo. Création 1 495 $.
 
 Canonical page: https://web.danbenoit.com/fr/zones-desservies/
 

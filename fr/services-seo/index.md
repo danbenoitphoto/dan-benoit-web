@@ -1,4 +1,4 @@
-# Référencement web et services SEO à Embrun | Dan Benoit Web
+# Référencement web et services SEO à Embrun | Dan Benoit Web Solutions
 
 > Référencement web pour petites entreprises à Embrun, dans Prescott-Russell et l'est d'Ottawa : fiche Google, suivi mensuel et rapports en langage simple.
 
@@ -6,7 +6,7 @@ Canonical page: https://web.danbenoit.com/fr/services-seo/
 
 Services SEO · Embrun, Ontario
 # Référencement web et services SEO à Embrun
-Les services de référencement de Dan Benoit Web aident les petites entreprises d'Embrun, de Prescott-Russell et de l'est d'Ottawa à être trouvées sur Google, sur les cartes et dans les réponses des outils d'intelligence artificielle, en français et en anglais. La mise en place est intégrée à chaque site web que nous construisons, et les suivis mensuels qui la maintiennent font partie du plan Entretien. Il n'y a aucun abonnement mensuel de référencement et aucun contrat. Vous travaillez avec Dan, la personne qui a construit votre site.
+Les services de référencement de Dan Benoit Web Solutions aident les petites entreprises d'Embrun, de Prescott-Russell et de l'est d'Ottawa à être trouvées sur Google, sur les cartes et dans les réponses des outils d'intelligence artificielle, en français et en anglais. La mise en place est intégrée à chaque site web que nous construisons, et les suivis mensuels qui la maintiennent font partie du plan Entretien. Il n'y a aucun abonnement mensuel de référencement et aucun contrat. Vous travaillez avec Dan, la personne qui a construit votre site.
 La plupart des entreprises locales n'ont pas un problème de visiteurs. Elles ont un problème de visibilité. Un client tape ce que vous faites et le nom de sa municipalité, et c'est le nom de quelqu'un d'autre qui apparaît. Le travail décrit ci-dessous, c'est ce qui change ça.
 [Demander mon évaluation gratuite](../evaluations-seo/)
 [Voir ce qui est inclus](#inclus)

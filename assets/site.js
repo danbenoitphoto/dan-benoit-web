@@ -1,4 +1,4 @@
-/* Dan Benoit Web — v2 interactions: before/after sliders, GSAP motion, form.
+/* Dan Benoit Web Solutions — v2 interactions: before/after sliders, GSAP motion, form.
    Everything degrades gracefully: no GSAP or reduced motion = fully visible, static page. */
 (function () {
   "use strict";

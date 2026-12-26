@@ -1,12 +1,12 @@
-# Création de site web à Embrun, Ontario | Dan Benoit Web
+# Création de site web à Embrun, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Embrun, Ontario : Dan Benoit Web crée des sites bilingues FR et EN pour vous ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Embrun, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN pour vous ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-embrun/
 
 Conception web · Embrun, Ontario
 # Création de site web à Embrun, Ontario
-La conception de sites web à Embrun, c'est le métier de Dan Benoit Web : des sites sur mesure, entièrement bilingues, créés ici même à Embrun pour les entreprises de Prescott-Russell et de l'est d'Ottawa. Chaque site est pensé autour de votre entreprise, écrit en français et en anglais, puis entretenu après la mise en ligne. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Embrun, sans obligation.
+La conception de sites web à Embrun, c'est le métier de Dan Benoit Web Solutions : des sites sur mesure, entièrement bilingues, créés ici même à Embrun pour les entreprises de Prescott-Russell et de l'est d'Ottawa. Chaque site est pensé autour de votre entreprise, écrit en français et en anglais, puis entretenu après la mise en ligne. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Embrun, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les designs prêts à lancer](/fr/#samples)
 Basé à Embrun

@@ -1,4 +1,4 @@
-# Found on Google and in AI Search | Dan Benoit Web
+# Found on Google and in AI Search | Dan Benoit Web Solutions
 
 > Will Google and ChatGPT find your website? No guarantees, from anyone. What we do instead: clear answers, accurate facts, and a monthly Care check-up.
 
@@ -16,7 +16,7 @@ Want this done for you? See our [SEO services](../../seo-services/).
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

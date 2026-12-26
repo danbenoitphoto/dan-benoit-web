@@ -1,12 +1,12 @@
-# Max Athletics, Embrun, étude de cas | Dan Benoit Web
+# Max Athletics, Embrun, étude de cas | Dan Benoit Web Solutions
 
-> En construction : le nouveau site bilingue de Max Athletics, un gym d'entraînement privé à Embrun, en Ontario, par Dan Benoit Web. Programmes et réservation.
+> En construction : le nouveau site bilingue de Max Athletics, un gym d'entraînement privé à Embrun, en Ontario, par Dan Benoit Web Solutions. Programmes et réservation.
 
 Canonical page: https://web.danbenoit.com/fr/clients/max-athletics/
 
 Étude de cas client · En construction
 # Max Athletics, Embrun
-Max Athletics est un gym d'entraînement privé à Embrun, en Ontario, où les athlètes s'entraînent en équipe et en individuel, au gym et sur la glace. Dan Benoit Web construit présentement son site web bilingue : l'entraînement d'équipe, les entraîneurs, le développement sur glace, les programmes, et la réservation. Cette page mènera au site en ligne le jour de son lancement.
+Max Athletics est un gym d'entraînement privé à Embrun, en Ontario, où les athlètes s'entraînent en équipe et en individuel, au gym et sur la glace. Dan Benoit Web Solutions construit présentement son site web bilingue : l'entraînement d'équipe, les entraîneurs, le développement sur glace, les programmes, et la réservation. Cette page mènera au site en ligne le jour de son lancement.
 Ce qui se construit
 ## Un site de gym avec l'énergie de la place
 Un gym d'entraînement vend du coaching et des résultats, pas des machines. Le site se construit autour des entraîneurs, des programmes et des athlètes qui s'y entraînent, avec les vraies photos et vidéos de Dan, prises au gym même.
@@ -32,7 +32,7 @@ Statut : en construction. Au lancement du site, cette page recevra son lien vers
 À voir aussi
 ## D'autres clients
 Voyez les sites déjà en ligne, dont le site vedette de la courtière Chantal Benoit à Rockland, sur la page des clients.
-[Tous les clients de Dan Benoit Web →](../)
+[Tous les clients de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Vous voulez un site comme celui qui prend forme ici?
 La première étape la plus simple, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on parle de ce que votre site doit faire, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

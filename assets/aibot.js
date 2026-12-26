@@ -1,4 +1,4 @@
-/* Dan Benoit Web: bilingual AI front desk widget.
+/* Dan Benoit Web Solutions: bilingual AI front desk widget.
    Self-contained front-end assistant. No external APIs, no keys.
    The only network request it ever makes is the leave-a-message form,
    posted to Dan's central form endpoint (dbw-forms Worker). */
@@ -11,11 +11,11 @@
 
   var T = {
     en: {
-      openLabel: "Chat with the Dan Benoit Web front desk",
+      openLabel: "Chat with the Dan Benoit Web Solutions front desk",
       closeLabel: "Close chat",
-      title: "Dan Benoit Web",
+      title: "Dan Benoit Web Solutions",
       subtitle: "AI front desk, here 24/7",
-      greeting: "Hi, I am the AI front desk for Dan Benoit Web. Ask me about prices, packages, or how it works, or leave Dan a message right here and he will get back to you.",
+      greeting: "Hi, I am the AI front desk for Dan Benoit Web Solutions. Ask me about prices, packages, or how it works, or leave Dan a message right here and he will get back to you.",
       placeholder: "Type your question...",
       sendLabel: "Send",
       chipsLabel: "Quick questions",
@@ -36,11 +36,11 @@
       botLabel: "Front desk"
     },
     fr: {
-      openLabel: "Clavarder avec la réception de Dan Benoit Web",
+      openLabel: "Clavarder avec la réception de Dan Benoit Web Solutions",
       closeLabel: "Fermer le clavardage",
-      title: "Dan Benoit Web",
+      title: "Dan Benoit Web Solutions",
       subtitle: "Réception IA, ici 24/7",
-      greeting: "Bonjour, je suis la réception IA de Dan Benoit Web. Posez-moi vos questions sur les prix, les forfaits ou le fonctionnement, ou laissez un message à Dan ici même et il vous répondra.",
+      greeting: "Bonjour, je suis la réception IA de Dan Benoit Web Solutions. Posez-moi vos questions sur les prix, les forfaits ou le fonctionnement, ou laissez un message à Dan ici même et il vous répondra.",
       placeholder: "Écrivez votre question...",
       sendLabel: "Envoyer",
       chipsLabel: "Questions rapides",
@@ -151,8 +151,8 @@
     {
       id: "services",
       keys: ["service", "services", "offer", "do you do", "what do you", "que faites", "offrez", "proposez"],
-      en: "Dan Benoit Web builds bilingual websites for local businesses. The Build is $1,495 flat, Build Plus at $2,495 adds this AI front desk plus a photo and drone session, and Care at $495 a year looks after the site after launch. Ask me about any of those, or leave Dan a message here.",
-      fr: "Dan Benoit Web construit des sites web bilingues pour les entreprises locales. Le Site est à 1 495 $, prix fixe, le Site Plus à 2 495 $ ajoute cette réception IA plus une séance photo et drone, et l’Entretien à 495 $ par année s’occupe du site après le lancement. Posez-moi vos questions sur l’un ou l’autre, ou laissez un message à Dan ici."
+      en: "Dan Benoit Web Solutions builds bilingual websites for local businesses. The Build is $1,495 flat, Build Plus at $2,495 adds this AI front desk plus a photo and drone session, and Care at $495 a year looks after the site after launch. Ask me about any of those, or leave Dan a message here.",
+      fr: "Dan Benoit Web Solutions construit des sites web bilingues pour les entreprises locales. Le Site est à 1 495 $, prix fixe, le Site Plus à 2 495 $ ajoute cette réception IA plus une séance photo et drone, et l’Entretien à 495 $ par année s’occupe du site après le lancement. Posez-moi vos questions sur l’un ou l’autre, ou laissez un message à Dan ici."
     },
     {
       id: "bot",

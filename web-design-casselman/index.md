@@ -1,12 +1,12 @@
-# Website Designer in Casselman, Ontario | Dan Benoit Web
+# Website Designer in Casselman, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Casselman, Ontario: Dan Benoit Web builds bilingual EN and FR websites for Casselman businesses. The Build is $1,495 flat, Care $495 a year.
+> Website designer in Casselman, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for Casselman businesses. The Build is $1,495 flat, Care $495 a year.
 
 Canonical page: https://web.danbenoit.com/web-design-casselman/
 
 Website design · Casselman, Ontario
 # Website Designer in Casselman, Ontario
-Dan Benoit Web is the website designer in Casselman, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Casselman businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Casselman business first, with no obligation.
+Dan Benoit Web Solutions is the website designer in Casselman, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Casselman businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Casselman business first, with no obligation.
 [Start your project](/#contact)
 [See client websites](/clients/)
 The Build $1,495 flat
@@ -19,7 +19,7 @@ No templates
 Local, for real
 ## A designer who knows Casselman businesses
 Casselman sits on the South Nation River along Highway 417, close enough to Ottawa that your customers compare you with city businesses, and rooted enough that they would rather buy from someone local. It is a strongly francophone village in Prescott-Russell, so a website that speaks only English quietly leaves part of Casselman out, and a French page that reads like a machine translation does the same in reverse.
-Dan Benoit Web is based in nearby Embrun, in the same county and the same bilingual reality. Dan builds the site himself, writes it in English and French as two real versions, and sets it up so people searching in Casselman, St-Albert, Moose Creek and along the 417 corridor can actually find you on Google and in AI search answers.
+Dan Benoit Web Solutions is based in nearby Embrun, in the same county and the same bilingual reality. Dan builds the site himself, writes it in English and French as two real versions, and sets it up so people searching in Casselman, St-Albert, Moose Creek and along the 417 corridor can actually find you on Google and in AI search answers.
 What we offer
 ## Everything your website needs. Nothing it doesn't.
 ### Bilingual, for real

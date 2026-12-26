@@ -1,4 +1,4 @@
-# Faut-il un site web en français? | Dan Benoit Web
+# Faut-il un site web en français? | Dan Benoit Web Solutions
 
 > Dans Prescott-Russell et l'est d'Ottawa, vos clients cherchent en français comme en anglais. Un site bilingue est inclus dans le prix de base à 1 495 $.
 
@@ -16,7 +16,7 @@ Vous n'avez pas besoin de décider quelle langue vos clients préfèrent. Dans l
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

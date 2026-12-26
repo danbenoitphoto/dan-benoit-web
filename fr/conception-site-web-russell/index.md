@@ -1,12 +1,12 @@
-# Création de site web à Russell, Ontario | Dan Benoit Web
+# Création de site web à Russell, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Russell, Ontario : Dan Benoit Web crée des sites bilingues FR et EN pour vous ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Russell, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN pour vous ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-russell/
 
 Conception web · Canton de Russell
 # Création de site web à Russell, Ontario
-Pour la conception de sites web à Russell, les entreprises du canton font affaire avec Dan Benoit Web, installé à Embrun, au cœur même du canton de Russell. Votre site est créé sur mesure autour de votre entreprise, en français et en anglais, puis entretenu après sa mise en ligne. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Russell, sans obligation.
+Pour la conception de sites web à Russell, les entreprises du canton font affaire avec Dan Benoit Web Solutions, installé à Embrun, au cœur même du canton de Russell. Votre site est créé sur mesure autour de votre entreprise, en français et en anglais, puis entretenu après sa mise en ligne. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Russell, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les designs prêts à lancer](/fr/#samples)
 Créé dans le canton de Russell
@@ -76,7 +76,7 @@ Questions
 ## Répondues franchement.
 Combien coûte un site web à Russell, en Ontario? Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, pour un site bilingue complet en français et en anglais, en ligne en 10 à 14 jours. Après le lancement, l'Entretien coûte 495 $ par année pour l'hébergement, la sécurité, les sauvegardes, un bilan mensuel Google et recherche IA, l'entretien du profil Google et les petites mises à jour. Le prix complet est confirmé par écrit avant que quoi que ce soit commence.
 Travaillez-vous avec les entreprises de tout le canton de Russell?
-Oui. Dan Benoit Web est installé à Embrun, dans le canton de Russell, et crée des sites pour les entreprises du village de Russell, d'Embrun, de Limoges et de Marionville, ainsi que pour le reste de Prescott-Russell et l'est d'Ottawa. Si vos clients sont ici, votre concepteur web l'est aussi.
+Oui. Dan Benoit Web Solutions est installé à Embrun, dans le canton de Russell, et crée des sites pour les entreprises du village de Russell, d'Embrun, de Limoges et de Marionville, ainsi que pour le reste de Prescott-Russell et l'est d'Ottawa. Si vos clients sont ici, votre concepteur web l'est aussi.
 Combien de temps prendra la création de mon site?
 La plupart des sites sont en ligne de 10 à 14 jours après notre premier appel, une fois votre contenu et vos commentaires reçus. Vous examinez un lien d'aperçu privé avant la mise en ligne, et si on attend du matériel de votre côté, le lancement se déplace avec vous au lieu d'être précipité.
 Mon site apparaîtra-t-il quand les gens des environs cherchent?

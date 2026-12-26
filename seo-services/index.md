@@ -1,4 +1,4 @@
-# SEO Services in Embrun & Prescott-Russell | Dan Benoit Web
+# SEO Services in Embrun & Prescott-Russell | Dan Benoit Web Solutions
 
 > SEO services for small businesses in Embrun, Prescott-Russell and east Ottawa: Google profile help, monthly check-ups and plain-language reports.
 
@@ -6,7 +6,7 @@ Canonical page: https://web.danbenoit.com/seo-services/
 
 SEO services · Embrun, Ontario
 # SEO Services in Embrun and Prescott-Russell
-SEO services from Dan Benoit Web help small businesses in Embrun, Prescott-Russell and east Ottawa get found on Google, on maps and in AI answers, in English and in French. The setup is built into every website we make, and the monthly check-ups that keep it working are part of Care. There is no monthly SEO retainer and no contract. You work with Dan, the person who built your site.
+SEO services from Dan Benoit Web Solutions help small businesses in Embrun, Prescott-Russell and east Ottawa get found on Google, on maps and in AI answers, in English and in French. The setup is built into every website we make, and the monthly check-ups that keep it working are part of Care. There is no monthly SEO retainer and no contract. You work with Dan, the person who built your site.
 Most local businesses do not have a traffic problem. They have a being-found problem. A customer types what you do and the town they live in, and somebody else's name comes up. The work below is how that changes.
 [Get my free evaluation](../website-audits-seo/)
 [See what is included](#included)

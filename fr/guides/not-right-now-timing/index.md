@@ -1,4 +1,4 @@
-# Pas maintenant, c’est valide | Dan Benoit Web
+# Pas maintenant, c’est valide | Dan Benoit Web Solutions
 
 > Vous nous avez demandé d'attendre? Nous attendons, sans pression ni relances. Votre aperçu reste à vous et les prix ne changent pas pendant que vous décidez.
 
@@ -14,7 +14,7 @@ Quand vous serez prêt, appelez Dan au 613-889-2215. D'ici là, merci d'avoir re
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

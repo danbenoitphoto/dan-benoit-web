@@ -1,4 +1,4 @@
-# Sites web pour cliniques dentaires et cliniques de santé | Dan Benoit Web
+# Sites web pour cliniques dentaires et cliniques de santé | Dan Benoit Web Solutions
 
 > Un sourire qu'on ne cache plus. Une clinique que les patients trouvent. Des sites bilingues pour cliniques, réservation branchée.
 

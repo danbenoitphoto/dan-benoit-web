@@ -26,8 +26,8 @@ var CLIENTS = [
 
  { name:"Max Athletics", img:"max-athletics.jpg", url:"https://max-athletics-embrun.pages.dev/",
    tag:{en:"Sponsored client · Embrun", fr:"Client commandité · Embrun"},
-   blurb:{en:"Private training gym site, sponsored by Dan Benoit Web: programs, coaches and booking.",
-          fr:"Site de gym d'entraînement privé, commandité par Dan Benoit Web : programmes, entraîneurs et réservations."} },
+   blurb:{en:"Private training gym site, sponsored by Dan Benoit Web Solutions: programs, coaches and booking.",
+          fr:"Site de gym d'entraînement privé, commandité par Dan Benoit Web Solutions : programmes, entraîneurs et réservations."} },
 
  { name:"Construction Signé Asselin", img:"signeasselin.jpg", url:"https://signeasselin.ca/",
    tag:{en:"Client · French-first · Québec", fr:"Client · Français d'abord · Québec"},

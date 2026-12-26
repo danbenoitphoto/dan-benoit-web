@@ -1,4 +1,4 @@
-# Do You Need a French Website? | Dan Benoit Web
+# Do You Need a French Website? | Dan Benoit Web Solutions
 
 > Do you need your website in French? In Embrun, Rockland, Casselman, Hawkesbury and Cornwall, customers search in both languages. Bilingual is included.
 
@@ -16,7 +16,7 @@ You do not need to decide which language your customers prefer. Around here, the
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

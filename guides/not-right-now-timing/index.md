@@ -1,6 +1,6 @@
-# Not Right Now Is a Fine Answer | Dan Benoit Web
+# Not Right Now Is a Fine Answer | Dan Benoit Web Solutions
 
-> Not right now is a fine answer. With Dan Benoit Web your preview stays yours, no countdown, no nudges, and the price does not change while you think.
+> Not right now is a fine answer. With Dan Benoit Web Solutions your preview stays yours, no countdown, no nudges, and the price does not change while you think.
 
 Canonical page: https://web.danbenoit.com/guides/not-right-now-timing/
 
@@ -14,7 +14,7 @@ Whenever you are ready, call Dan at 613-889-2215. Until then, thanks for looking
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

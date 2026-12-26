@@ -1,4 +1,4 @@
-# L’Entretien, expliqué simplement | Dan Benoit Web
+# L’Entretien, expliqué simplement | Dan Benoit Web Solutions
 
 > Qui s'occupe de votre site dans deux ans? L'Entretien à 495 $ par année comprend hébergement, mises à jour et vérification mensuelle Google et IA.
 
@@ -13,7 +13,7 @@ Et si l'inquiétude derrière votre question nous concerne, voici la réponse st
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

@@ -1,6 +1,6 @@
-# Care, Explained Plainly | Dan Benoit Web
+# Care, Explained Plainly | Dan Benoit Web Solutions
 
-> What if your web designer disappears? How Care works at Dan Benoit Web: hosting looked after, updates, monthly Google and AI check-up, a site you own.
+> What if your web designer disappears? How Care works at Dan Benoit Web Solutions: hosting looked after, updates, monthly Google and AI check-up, a site you own.
 
 Canonical page: https://web.danbenoit.com/guides/what-if-you-disappear/
 
@@ -13,7 +13,7 @@ And if the worry behind your question is about us, here is the structural answer
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

@@ -1,6 +1,6 @@
-# Too Busy for a Website? | Dan Benoit Web
+# Too Busy for a Website? | Dan Benoit Web Solutions
 
-> Too busy to build a website? Give Dan Benoit Web one conversation. We write, build, translate and set up the site, you approve a preview that looks like you.
+> Too busy to build a website? Give Dan Benoit Web Solutions one conversation. We write, build, translate and set up the site, you approve a preview that looks like you.
 
 Canonical page: https://web.danbenoit.com/guides/too-busy-for-a-website/
 
@@ -15,7 +15,7 @@ If you have been putting this off because you pictured weeks of homework, that p
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

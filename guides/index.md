@@ -1,13 +1,13 @@
-# Guides: Plain Answers on Websites | Dan Benoit Web
+# Guides: Plain Answers on Websites | Dan Benoit Web Solutions
 
-> Plain answers from Dan Benoit Web in Embrun, Ontario: website costs, bilingual EN and FR sites, Google and AI search, builders, booking and care plans.
+> Plain answers from Dan Benoit Web Solutions in Embrun, Ontario: website costs, bilingual EN and FR sites, Google and AI search, builders, booking and care plans.
 
 Canonical page: https://web.danbenoit.com/guides/
 
 Guides · Plain answers
 # Questions about websites, answered straight
 These guides answer the questions business owners in Prescott-Russell and east Ottawa actually ask before they build a website. What does a website cost, and what do you sign? Do you need your site in French as well as English? Will Google, and AI tools like ChatGPT, actually find you? What happens if you already have a site, a Facebook page, a builder account, or a booking system you like? And who looks after the site after it launches?
-Every answer here is the same one you would get across a table in Embrun: plain language, real prices, and no promises nobody can keep. Dan Benoit Web builds bilingual websites for local businesses, with hosting and care handled, and these guides are how we explain the work before anyone spends a dollar.
+Every answer here is the same one you would get across a table in Embrun: plain language, real prices, and no promises nobody can keep. Dan Benoit Web Solutions builds bilingual websites for local businesses, with hosting and care handled, and these guides are how we explain the work before anyone spends a dollar.
 Quick answers
 ## The short version, with prices
 Updated December 2026.
@@ -18,7 +18,7 @@ Building in a specific town? Start with [Casselman](../web-design-casselman/), [
 All guides
 ## Start with your question
 ### 5 Ways to Get a Business Website, Compared Straight
-Dan Benoit Web vs Wix vs Squarespace vs Facebook-only vs an agency, with real Canada prices and full disclosure.
+Dan Benoit Web Solutions vs Wix vs Squarespace vs Facebook-only vs an agency, with real Canada prices and full disclosure.
 [Read the comparison →](../compare-website-options/)
 ### DIY Builder vs. a Site Built for You: What You Actually Get for the Difference
 What the difference between a template and a built-for-you site actually buys you.

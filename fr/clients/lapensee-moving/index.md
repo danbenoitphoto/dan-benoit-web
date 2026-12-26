@@ -1,12 +1,12 @@
-# Déménagement Lapensée, Rockland | Dan Benoit Web
+# Déménagement Lapensée, Rockland | Dan Benoit Web Solutions
 
-> Comment Dan Benoit Web a bâti lapenseemoving.ca : un site bilingue pour Déménagement Lapensée à Rockland, avec pages de villes et formulaire de soumission.
+> Comment Dan Benoit Web Solutions a bâti lapenseemoving.ca : un site bilingue pour Déménagement Lapensée à Rockland, avec pages de villes et formulaire de soumission.
 
 Canonical page: https://web.danbenoit.com/fr/clients/lapensee-moving/
 
 Étude de cas client · En ligne depuis le 25 novembre 2026
 # Déménagement Lapensée, Rockland
-Déménagement Lapensée est une entreprise familiale de déménagement à Rockland, en Ontario. Depuis 2008, elle déménage maisons, appartements et bureaux partout dans Prescott-Russell et l'Est ontarien. Dan Benoit Web a créé et héberge lapenseemoving.ca, le site bilingue lancé le 25 novembre 2026 : une page pour chacune des huit villes desservies, un planificateur de déménagement de 20 secondes, et un formulaire de soumission qui arrive directement dans leur boîte courriel, en français et en anglais.
+Déménagement Lapensée est une entreprise familiale de déménagement à Rockland, en Ontario. Depuis 2008, elle déménage maisons, appartements et bureaux partout dans Prescott-Russell et l'Est ontarien. Dan Benoit Web Solutions a créé et héberge lapenseemoving.ca, le site bilingue lancé le 25 novembre 2026 : une page pour chacune des huit villes desservies, un planificateur de déménagement de 20 secondes, et un formulaire de soumission qui arrive directement dans leur boîte courriel, en français et en anglais.
 [Visiter lapenseemoving.ca ↗](https://lapenseemoving.ca/fr/)
 L'entreprise
 ## Une équipe d'ici, en affaires depuis 2008
@@ -38,7 +38,7 @@ Les pages par ville, les réponses claires et la structure bilingue aident les c
 À voir aussi
 ## D'autres clients
 Le site vedette, celui de Chantal Benoit à Rockland avec ses 32 guides, et les sites présentement en construction sont tous sur la page des clients.
-[Tous les clients de Dan Benoit Web →](../)
+[Tous les clients de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Vous voulez un site qui travaille comme celui-ci?
 La première étape la plus simple, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on parle de ce que votre site doit faire, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

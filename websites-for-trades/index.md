@@ -1,4 +1,4 @@
-# Websites for Trades and Home Services | Dan Benoit Web
+# Websites for Trades and Home Services | Dan Benoit Web Solutions
 
 > Your work is not the problem. Being invisible online is. Bilingual websites for trades, built around the call.
 

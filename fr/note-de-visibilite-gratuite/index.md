@@ -1,4 +1,4 @@
-# Note de visibilité gratuite | Dan Benoit Web
+# Note de visibilité gratuite | Dan Benoit Web Solutions
 
 > Votre travail n'est pas le problème. C'est d'être invisible en ligne. Recevez une note de visibilité gratuite sur 100, vérifiée par une vraie personne, livrée par courriel en un jour ouvrable.
 

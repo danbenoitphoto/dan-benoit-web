@@ -1,4 +1,4 @@
-# Sites web pour les métiers et services à domicile | Dan Benoit Web
+# Sites web pour les métiers et services à domicile | Dan Benoit Web Solutions
 
 > Votre travail n'est pas le problème. C'est d'être invisible en ligne. Des sites bilingues pour les métiers, pensés pour l'appel.
 

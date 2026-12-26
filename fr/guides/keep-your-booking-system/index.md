@@ -1,4 +1,4 @@
-# Gardez votre système de réservation | Dan Benoit Web
+# Gardez votre système de réservation | Dan Benoit Web Solutions
 
 > Votre clinique réserve déjà avec un système comme Jane App? Un nouveau site web s'y branche ou l'intègre, sans rien changer pour votre équipe.
 
@@ -15,7 +15,7 @@ Mes sites coûtent 1 495 $, un prix fixe, bilingues, bâtis d'abord pour le tél
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

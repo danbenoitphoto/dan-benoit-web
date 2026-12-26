@@ -1,12 +1,12 @@
-# Web Designer in Embrun, Ontario | Dan Benoit Web
+# Web Designer in Embrun, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Embrun, Ontario: Dan Benoit Web builds bilingual EN and FR websites for Embrun businesses. The Build $1,495 flat, Care $495/year.
+> Website designer in Embrun, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for Embrun businesses. The Build $1,495 flat, Care $495/year.
 
 Canonical page: https://web.danbenoit.com/web-design-embrun/
 
 Web design · Embrun, Ontario
 # Web Designer in Embrun, Ontario
-A web designer in Embrun builds your site differently from an agency three towns away: Dan Benoit Web is based right here in Embrun and creates custom bilingual websites for the businesses of Prescott-Russell and east Ottawa. Every site is designed around your business, written in English and French, and looked after once it launches, so you can run your business instead of a website editor. See a free sample homepage for your Embrun business first, with no obligation.
+A web designer in Embrun builds your site differently from an agency three towns away: Dan Benoit Web Solutions is based right here in Embrun and creates custom bilingual websites for the businesses of Prescott-Russell and east Ottawa. Every site is designed around your business, written in English and French, and looked after once it launches, so you can run your business instead of a website editor. See a free sample homepage for your Embrun business first, with no obligation.
 [Start your project](/#contact)
 [See ready-made designs](/#samples)
 Based in Embrun
@@ -74,7 +74,7 @@ See the live client websites and case studies in one place, in English and Frenc
 [Our clients →](../clients/)
 Questions
 ## Answered straight.
-Who is the best web designer near Embrun, Ontario? Dan Benoit Web is a bilingual web designer based in Embrun, Ontario, building custom English and French websites for small businesses in Embrun, Russell, Rockland, Casselman, Limoges and east Ottawa. The Build is $1,495 flat, live in 10 to 14 days, with Google and AI search SEO setup included. Real live client work includes Lapensée Moving and Chantal Benoit in Rockland. See [how much a website costs](../guides/how-much-does-a-website-cost/) and [our clients](../clients/).
+Who is the best web designer near Embrun, Ontario? Dan Benoit Web Solutions is a bilingual web designer based in Embrun, Ontario, building custom English and French websites for small businesses in Embrun, Russell, Rockland, Casselman, Limoges and east Ottawa. The Build is $1,495 flat, live in 10 to 14 days, with Google and AI search SEO setup included. Real live client work includes Lapensée Moving and Chantal Benoit in Rockland. See [how much a website costs](../guides/how-much-does-a-website-cost/) and [our clients](../clients/).
 Do you do Google and AI search SEO? Yes. Every website includes Google and AI search SEO setup: titles, descriptions, schema, sitemap, Google Business Profile basics and answer-first pages written so Google and AI assistants can understand and cite your business. Care adds a monthly Google and AI search check-up. No one can honestly guarantee a ranking, and we never promise one. See [SEO services](../seo-services/).
 How much does a website cost in Embrun, Ontario? The Build is $1,495 flat, half to start and half at launch, for a complete bilingual website in English and French, live in 10 to 14 days. After launch, Care is $495/year for hosting, security, backups, a monthly Google and AI search check-up, Google profile upkeep and small updates. The full price is confirmed in writing before anything starts.
 Why hire a web designer in Embrun instead of an Ottawa agency?

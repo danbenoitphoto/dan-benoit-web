@@ -1,4 +1,4 @@
-# Concepteur de site web à Embrun et Ottawa | Dan Benoit Web
+# Concepteur de site web à Embrun et Ottawa | Dan Benoit Web Solutions
 
 > Vous avez bâti l'entreprise. Je vous aide à être trouvé. Concepteur web à Embrun et Ottawa : sites bilingues FR/EN pour Google et la recherche IA. Site 1 495 $, Entretien 495 $/an.
 
@@ -57,7 +57,7 @@ Construction Signé Asselin
 ](https://www.signeasselin.ca/)
 [
 Max Athletics · Embrun
-Aperçu commandité par Dan Benoit Web
+Aperçu commandité par Dan Benoit Web Solutions
 ](https://max-athletics-embrun.pages.dev/)
 [Découvrir nos clients →](clients/)
 Témoignage

@@ -1,4 +1,4 @@
-# Websites for Movers and Storage Companies | Dan Benoit Web
+# Websites for Movers and Storage Companies | Dan Benoit Web Solutions
 
 > Moving day, handled with care. Found before moving day. Bilingual mover and storage websites built around the quote request.
 

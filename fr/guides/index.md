@@ -1,13 +1,13 @@
-# Guides : réponses simples sur les sites | Dan Benoit Web
+# Guides : réponses simples sur les sites | Dan Benoit Web Solutions
 
-> Des réponses simples de Dan Benoit Web à Embrun, Ontario : prix des sites web, sites bilingues FR et EN, Google et recherche IA, constructeurs et entretien.
+> Des réponses simples de Dan Benoit Web Solutions à Embrun, Ontario : prix des sites web, sites bilingues FR et EN, Google et recherche IA, constructeurs et entretien.
 
 Canonical page: https://web.danbenoit.com/fr/guides/
 
 Guides · Réponses simples
 # Vos questions sur les sites web, répondues franchement
 Ces guides répondent aux questions que les propriétaires d'entreprises de Prescott-Russell et de l'est d'Ottawa posent vraiment avant de bâtir un site web. Combien coûte un site web, et qu'est-ce que vous signez? Avez-vous besoin de votre site en français et en anglais? Est-ce que Google, et les outils d'IA comme ChatGPT, vont vraiment vous trouver? Qu'est-ce qui arrive si vous avez déjà un site, une page Facebook, un compte de constructeur de site, ou un système de réservation que vous aimez? Et qui s'occupe du site après son lancement?
-Chaque réponse ici est la même que celle que vous auriez autour d'une table à Embrun : en langage simple, avec les vrais prix, et sans promesses que personne ne peut tenir. Dan Benoit Web bâtit des sites web bilingues pour les entreprises locales, avec l'hébergement et l'entretien pris en charge, et ces guides expliquent le travail avant que quiconque dépense un sou.
+Chaque réponse ici est la même que celle que vous auriez autour d'une table à Embrun : en langage simple, avec les vrais prix, et sans promesses que personne ne peut tenir. Dan Benoit Web Solutions bâtit des sites web bilingues pour les entreprises locales, avec l'hébergement et l'entretien pris en charge, et ces guides expliquent le travail avant que quiconque dépense un sou.
 Réponses rapides
 ## La version courte, avec les prix
 Mis à jour en décembre 2026.
@@ -18,7 +18,7 @@ Vous bâtissez dans une ville en particulier? Commencez par [Casselman](../conce
 Tous les guides
 ## Commencez par votre question
 ### 5 façons d'obtenir un site web d'entreprise, comparées franchement
-Dan Benoit Web, Wix, Squarespace, Facebook seulement ou une agence, avec les vrais prix au Canada et transparence complète.
+Dan Benoit Web Solutions, Wix, Squarespace, Facebook seulement ou une agence, avec les vrais prix au Canada et transparence complète.
 [Lire la comparaison →](../comparer-options-site-web/)
 ### Constructeur de site à faire soi-même ou site bâti pour vous : ce que la différence vous donne vraiment
 Ce que la différence entre un modèle et un site bâti pour vous vous donne vraiment.

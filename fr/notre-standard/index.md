@@ -1,12 +1,12 @@
-# Notre standard: ce que chaque site comprend | Dan Benoit Web
+# Notre standard: ce que chaque site comprend | Dan Benoit Web Solutions
 
-> Chaque site de Dan Benoit Web suit un seul standard : design sur mesure, versions bilingues FR et EN, configuration Google et recherche IA, fiches en règle.
+> Chaque site de Dan Benoit Web Solutions suit un seul standard : design sur mesure, versions bilingues FR et EN, configuration Google et recherche IA, fiches en règle.
 
 Canonical page: https://web.danbenoit.com/fr/notre-standard/
 
-Notre standard · Dan Benoit Web
+Notre standard · Dan Benoit Web Solutions
 # Notre standard. Chaque site, chaque fois.
-Un site de Dan Benoit Web n'est pas un forfait qu'on améliore à coups d'extras. Il y a un seul standard, il s'applique à chaque site, et cette page le décrit au complet. Vous pouvez comparer n'importe quelle soumission, y compris la nôtre, à cette liste.
+Un site de Dan Benoit Web Solutions n'est pas un forfait qu'on améliore à coups d'extras. Il y a un seul standard, il s'applique à chaque site, et cette page le décrit au complet. Vous pouvez comparer n'importe quelle soumission, y compris la nôtre, à cette liste.
 Le standard du design
 ## Conçu autour de votre entreprise
 🎨

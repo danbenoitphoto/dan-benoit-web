@@ -1,4 +1,4 @@
-# Nos prix, sans détour | Dan Benoit Web
+# Nos prix, sans détour | Dan Benoit Web Solutions
 
 > Tous nos prix en un seul endroit : Site 1 495 $, Site Plus 2 495 $, Entretien 495 $ par année, à la carte 149 $ par demande, et aucune signature liée aux prix.
 
@@ -15,7 +15,7 @@ Voilà le portrait complet. Si vous voulez l'avoir par écrit avant de décider,
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

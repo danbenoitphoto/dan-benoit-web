@@ -1,4 +1,4 @@
-# 5 Signs Your Site Is Costing You Calls | Dan Benoit Web
+# 5 Signs Your Site Is Costing You Calls | Dan Benoit Web Solutions
 
 > Already have a website? Run this two minute check on your phone: loading, tap-to-call, French, AI search, and whether pages still match your business.
 
@@ -15,7 +15,7 @@ If your site passed all five checks, keep it, honestly. If it failed two or thre
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

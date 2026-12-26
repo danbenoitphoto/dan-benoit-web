@@ -1,12 +1,12 @@
-# Lapensée Moving, Rockland, Client Case Study | Dan Benoit Web
+# Lapensée Moving, Rockland, Client Case Study | Dan Benoit Web Solutions
 
-> How Dan Benoit Web built lapenseemoving.ca: a bilingual moving company website for Lapensée Moving in Rockland, with town pages and a quote form.
+> How Dan Benoit Web Solutions built lapenseemoving.ca: a bilingual moving company website for Lapensée Moving in Rockland, with town pages and a quote form.
 
 Canonical page: https://web.danbenoit.com/clients/lapensee-moving/
 
 Client case study · Live since November 25, 2026
 # Lapensée Moving, Rockland
-Lapensée Moving is a family moving company in Rockland, Ontario, moving homes, apartments and offices across Prescott-Russell and Eastern Ontario since 2008. Dan Benoit Web built and hosts lapenseemoving.ca, the bilingual website they launched on November 25, 2026: a page for each of the eight towns they serve, a 20-second move planner, and a quote form that lands in their inbox, in English and French.
+Lapensée Moving is a family moving company in Rockland, Ontario, moving homes, apartments and offices across Prescott-Russell and Eastern Ontario since 2008. Dan Benoit Web Solutions built and hosts lapenseemoving.ca, the bilingual website they launched on November 25, 2026: a page for each of the eight towns they serve, a 20-second move planner, and a quote form that lands in their inbox, in English and French.
 [Visit lapenseemoving.ca ↗](https://lapenseemoving.ca/)
 The business
 ## A hometown crew, in business since 2008
@@ -38,7 +38,7 @@ Town pages, plain answers and bilingual structure help customers find Lapensée 
 Keep looking
 ## More client work
 The flagship build, a 32-guide realtor site for Chantal Benoit in Rockland, and the sites now in build are all on the clients page.
-[All Dan Benoit Web clients →](../)
+[All Dan Benoit Web Solutions clients →](../)
 Start here
 ## Want a site that works like this one?
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

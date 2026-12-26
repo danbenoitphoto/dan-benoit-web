@@ -1,12 +1,12 @@
-# Chantal Benoit, REALTOR® Rockland | Dan Benoit Web
+# Chantal Benoit, REALTOR® Rockland | Dan Benoit Web Solutions
 
-> How Dan Benoit Web built chantalbenoit.ca: a bilingual realtor website for Chantal Benoit in Rockland, with live MLS search and 32 community guides.
+> How Dan Benoit Web Solutions built chantalbenoit.ca: a bilingual realtor website for Chantal Benoit in Rockland, with live MLS search and 32 community guides.
 
 Canonical page: https://web.danbenoit.com/clients/chantal-benoit/
 
 Client case study · Live since December 2, 2026
 # Chantal Benoit, REALTOR® in Rockland
-Chantal Benoit is a bilingual REALTOR® with RE/MAX Delta Realty in Rockland, Ontario, helping buyers and sellers across Prescott-Russell and the greater Ottawa area. Dan Benoit Web built and hosts chantalbenoit.ca, the bilingual website she launched on December 2, 2026: a live MLS® search across the region with her own listings pinned first, a guide to each of the 32 communities she serves, home calculators, her own journal, and a free relocation kit, in English and French.
+Chantal Benoit is a bilingual REALTOR® with RE/MAX Delta Realty in Rockland, Ontario, helping buyers and sellers across Prescott-Russell and the greater Ottawa area. Dan Benoit Web Solutions built and hosts chantalbenoit.ca, the bilingual website she launched on December 2, 2026: a live MLS® search across the region with her own listings pinned first, a guide to each of the 32 communities she serves, home calculators, her own journal, and a free relocation kit, in English and French.
 [Visit chantalbenoit.ca ↗](https://www.chantalbenoit.ca/)
 The business
 ## A Rockland realtor with two languages and a long memory for this county
@@ -50,7 +50,7 @@ A bilingual lease website for the 4,005 sq ft commercial space at 179–181 Old 
 Keep looking
 ## More client work
 Chantal's is the biggest build we have shipped so far. The rest of the roster, live and in build, is on the clients page.
-[All Dan Benoit Web clients →](../)
+[All Dan Benoit Web Solutions clients →](../)
 Start here
 ## Want a site that works like this one?
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

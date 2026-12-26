@@ -1,4 +1,4 @@
-# Web Designer in Embrun and Ottawa | Dan Benoit Web
+# Web Designer in Embrun and Ottawa | Dan Benoit Web Solutions
 
 > You built the business. I help customers find it. Website designer in Embrun and Ottawa: custom bilingual EN/FR websites for Google and AI search. Build $1,495 flat, Care $495/year.
 
@@ -57,7 +57,7 @@ Construction Signé Asselin
 ](https://www.signeasselin.ca/)
 [
 Max Athletics · Embrun
-Sponsored preview by Dan Benoit Web
+Sponsored preview by Dan Benoit Web Solutions
 ](https://max-athletics-embrun.pages.dev/)
 [Meet our clients →](clients/)
 Client words

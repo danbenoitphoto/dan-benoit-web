@@ -1,6 +1,6 @@
-# Évaluation de site web gratuite | Dan Benoit Web
+# Évaluation de site web gratuite | Dan Benoit Web Solutions
 
-> Recevez une évaluation gratuite d'une page de votre présence sur Google et dans la recherche IA, plus le SEO intégré à chaque site. Dan Benoit Web, Embrun.
+> Recevez une évaluation gratuite d'une page de votre présence sur Google et dans la recherche IA, plus le SEO intégré à chaque site. Dan Benoit Web Solutions, Embrun.
 
 Canonical page: https://web.danbenoit.com/fr/evaluations-seo/
 

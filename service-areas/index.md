@@ -1,6 +1,6 @@
-# Service Areas: Ontario and Quebec | Dan Benoit Web
+# Service Areas: Ontario and Quebec | Dan Benoit Web Solutions
 
-> Dan Benoit Web serves every city, town and village in Ontario and Quebec: bilingual websites from Embrun, Ottawa and Gatineau in person, everywhere else by phone and video. Build $1,495 flat.
+> Dan Benoit Web Solutions serves every city, town and village in Ontario and Quebec: bilingual websites from Embrun, Ottawa and Gatineau in person, everywhere else by phone and video. Build $1,495 flat.
 
 Canonical page: https://web.danbenoit.com/service-areas/
 

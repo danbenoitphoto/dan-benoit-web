@@ -1,12 +1,12 @@
-# Website Designer in Cornwall, Ontario | Dan Benoit Web
+# Website Designer in Cornwall, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Cornwall, Ontario: Dan Benoit Web builds bilingual EN and FR websites for Cornwall businesses. The Build is $1,495 flat, Care $495 a year.
+> Website designer in Cornwall, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for Cornwall businesses. The Build is $1,495 flat, Care $495 a year.
 
 Canonical page: https://web.danbenoit.com/web-design-cornwall/
 
 Website design · Cornwall, Ontario
 # Website Designer in Cornwall, Ontario
-Dan Benoit Web is the website designer in Cornwall, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Cornwall businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Cornwall business first, with no obligation.
+Dan Benoit Web Solutions is the website designer in Cornwall, Ontario for businesses that want one bilingual person, not an agency. Based in Embrun in Prescott-Russell, Dan builds custom websites in English and French for Cornwall businesses, at a flat $1,495, half to start and half at launch, then looks after the site so you can run your business instead of a website editor. See a free sample homepage for your Cornwall business first, with no obligation.
 [Start your project](/#contact)
 [See client websites](/clients/)
 The Build $1,495 flat
@@ -19,7 +19,7 @@ No templates
 Local, for real
 ## A designer who knows Cornwall businesses
 Cornwall is a city on the St. Lawrence River with a real bilingual market, a busy Highway 401 corridor, and customers who also come from South Stormont, South Glengarry and across the river. People here search in English and in French, compare several businesses on their phone, and call the one that looks established, clear and easy to reach. A dated site, or no site at all, reads as closed.
-Dan Benoit Web is based in Embrun, Ontario, and builds custom bilingual websites for businesses across Prescott-Russell and the Cornwall area. Dan builds the site himself, writes the English and French versions as real text, and sets up your pages, titles and Google presence so searches in Cornwall and the surrounding townships can find you on Google and in AI search answers.
+Dan Benoit Web Solutions is based in Embrun, Ontario, and builds custom bilingual websites for businesses across Prescott-Russell and the Cornwall area. Dan builds the site himself, writes the English and French versions as real text, and sets up your pages, titles and Google presence so searches in Cornwall and the surrounding townships can find you on Google and in AI search answers.
 What we offer
 ## Everything your website needs. Nothing it doesn't.
 ### Bilingual, for real

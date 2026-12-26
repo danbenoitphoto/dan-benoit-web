@@ -1,12 +1,12 @@
-# Création de site web à Limoges, Ontario | Dan Benoit Web
+# Création de site web à Limoges, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Limoges, Ontario : Dan Benoit Web crée des sites bilingues FR et EN pour vous ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Limoges, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN pour vous ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-limoges/
 
 Création de site web · Limoges, Ontario
 # Création de site web à Limoges, Ontario
-La création de site web à Limoges, en Ontario, c'est le métier de Dan Benoit Web : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Limoges. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Limoges, sans obligation.
+La création de site web à Limoges, en Ontario, c'est le métier de Dan Benoit Web Solutions : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Limoges. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Limoges, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les sites clients](/fr/clients/)
 Le Site 1 495 $ prix fixe
@@ -19,7 +19,7 @@ Aucun modèle tout fait
 D'ici, pour vrai
 ## Un concepteur qui connaît les entreprises de Limoges
 Limoges, en Ontario, est une des communautés qui grandissent le plus vite dans le canton de Russell. De nouveaux quartiers se remplissent autour du village, et l'autoroute 417 met Ottawa à courte distance. De nouveaux résidents arrivent chaque mois, et leur premier réflexe est une recherche sur leur téléphone, en français ou en anglais, pour les services et les commerces dont ils ont maintenant besoin près de chez eux. Si votre entreprise n'apparaît pas dans cette recherche, un concurrent d'Embrun, de Russell ou d'Ottawa y apparaît à votre place.
-Dan Benoit Web est basé à Embrun, à quelques minutes de Limoges, dans le même canton de Prescott-Russell, en Ontario. Dan construit lui-même des sites bilingues sur mesure, avec vos vraies photos, vos services dans les deux langues, et la configuration Google et recherche IA qui aide vos nouveaux voisins à vous trouver en premier.
+Dan Benoit Web Solutions est basé à Embrun, à quelques minutes de Limoges, dans le même canton de Prescott-Russell, en Ontario. Dan construit lui-même des sites bilingues sur mesure, avec vos vraies photos, vos services dans les deux langues, et la configuration Google et recherche IA qui aide vos nouveaux voisins à vous trouver en premier.
 Ce qu'on offre
 ## Tout ce que votre site a besoin. Rien de superflu.
 ### Bilingue, pour vrai

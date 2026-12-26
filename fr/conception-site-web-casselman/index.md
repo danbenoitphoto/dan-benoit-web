@@ -1,12 +1,12 @@
-# Création de site web à Casselman, Ontario | Dan Benoit Web
+# Création de site web à Casselman, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Casselman, Ontario : Dan Benoit Web crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Casselman, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-casselman/
 
 Création de site web · Casselman, Ontario
 # Création de site web à Casselman, Ontario
-La création de site web à Casselman, en Ontario, c'est le métier de Dan Benoit Web : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Casselman. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Casselman, sans obligation.
+La création de site web à Casselman, en Ontario, c'est le métier de Dan Benoit Web Solutions : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Casselman. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Casselman, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les sites clients](/fr/clients/)
 Le Site 1 495 $ prix fixe
@@ -19,7 +19,7 @@ Aucun modèle tout fait
 D'ici, pour vrai
 ## Un concepteur qui connaît les entreprises de Casselman
 Casselman est un village de Prescott-Russell, en Ontario, traversé par la rivière Nation Sud et desservi par l'autoroute 417. Vos clients vous comparent aux entreprises d'Ottawa, mais ils préfèrent acheter d'ici quand le choix est clair. Dans un village à forte majorité francophone, un site seulement en anglais laisse une partie de Casselman de côté, et une page française qui sonne comme une traduction automatique fait la même chose dans l'autre sens.
-Dan Benoit Web est basé à Embrun, tout près, dans le même comté et la même réalité bilingue de l'Ontario. Dan construit le site lui-même, l'écrit en français et en anglais comme deux vraies versions, et le configure pour que les gens qui cherchent à Casselman, à St-Albert, à Moose Creek et le long du corridor de la 417 vous trouvent sur Google et dans les réponses des moteurs IA.
+Dan Benoit Web Solutions est basé à Embrun, tout près, dans le même comté et la même réalité bilingue de l'Ontario. Dan construit le site lui-même, l'écrit en français et en anglais comme deux vraies versions, et le configure pour que les gens qui cherchent à Casselman, à St-Albert, à Moose Creek et le long du corridor de la 417 vous trouvent sur Google et dans les réponses des moteurs IA.
 Ce qu'on offre
 ## Tout ce que votre site a besoin. Rien de superflu.
 ### Bilingue, pour vrai

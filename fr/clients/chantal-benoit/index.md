@@ -1,12 +1,12 @@
-# Chantal Benoit, courtière à Rockland | Dan Benoit Web
+# Chantal Benoit, courtière à Rockland | Dan Benoit Web Solutions
 
-> Comment Dan Benoit Web a bâti chantalbenoit.ca : un site immobilier bilingue pour Chantal Benoit à Rockland, avec recherche MLS en direct et 32 guides.
+> Comment Dan Benoit Web Solutions a bâti chantalbenoit.ca : un site immobilier bilingue pour Chantal Benoit à Rockland, avec recherche MLS en direct et 32 guides.
 
 Canonical page: https://web.danbenoit.com/fr/clients/chantal-benoit/
 
 Étude de cas client · En ligne depuis le 2 décembre 2026
 # Chantal Benoit, courtière immobilière à Rockland
-Chantal Benoit est courtière immobilière bilingue chez RE/MAX Delta Realty à Rockland, en Ontario. Elle accompagne acheteurs et vendeurs partout dans Prescott-Russell et la grande région d'Ottawa. Dan Benoit Web a créé et héberge chantalbenoit.ca, le site bilingue qu'elle a lancé le 2 décembre 2026 : une recherche MLS® en direct dans toute la région, ses propres inscriptions épinglées en premier, un guide pour chacune des 32 communautés qu'elle dessert, des calculatrices immobilières, son journal, et une trousse de déménagement gratuite, en français et en anglais.
+Chantal Benoit est courtière immobilière bilingue chez RE/MAX Delta Realty à Rockland, en Ontario. Elle accompagne acheteurs et vendeurs partout dans Prescott-Russell et la grande région d'Ottawa. Dan Benoit Web Solutions a créé et héberge chantalbenoit.ca, le site bilingue qu'elle a lancé le 2 décembre 2026 : une recherche MLS® en direct dans toute la région, ses propres inscriptions épinglées en premier, un guide pour chacune des 32 communautés qu'elle dessert, des calculatrices immobilières, son journal, et une trousse de déménagement gratuite, en français et en anglais.
 [Visiter chantalbenoit.ca ↗](https://www.chantalbenoit.ca/fr/)
 L'entreprise
 ## Une courtière de Rockland, deux langues, et une connaissance du comté qui ne s'invente pas
@@ -50,7 +50,7 @@ Un site de location commerciale bilingue pour l'espace de 4 005 pi² aux 179–1
 À voir aussi
 ## D'autres clients
 Celui de Chantal est le plus gros site que nous ayons livré jusqu'ici. Le reste de la liste, en ligne et en construction, est sur la page des clients.
-[Tous les clients de Dan Benoit Web →](../)
+[Tous les clients de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Vous voulez un site qui travaille comme celui-ci?
 La première étape la plus simple, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on parle de ce que votre site doit faire, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

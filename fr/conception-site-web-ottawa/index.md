@@ -1,4 +1,4 @@
-# Création de site web à Ottawa, Ontario | Dan Benoit Web
+# Création de site web à Ottawa, Ontario | Dan Benoit Web Solutions
 
 > Création de site web à Ottawa, Ontario : sites bilingues FR et EN créés à Embrun, pensés pour Google et la recherche IA. La Création 1 495 $, Entretien 495 $/an.
 
@@ -94,7 +94,7 @@ La Création est 1 495 $, moitié au départ et moitié au lancement, pour un si
 
 Êtes-vous vraiment à Ottawa?
 
-Dan Benoit Web est basé à Embrun, à environ 30 minutes à l&#x27;est du centre-ville d&#x27;Ottawa, et travaille chaque semaine avec des entreprises d&#x27;Ottawa, en personne dans l&#x27;est et par téléphone et vidéo partout en ville. L&#x27;adresse de l&#x27;entreprise est Embrun, Ontario, et c&#x27;est dit clairement. Aucun faux bureau à Ottawa.
+Dan Benoit Web Solutions est basé à Embrun, à environ 30 minutes à l&#x27;est du centre-ville d&#x27;Ottawa, et travaille chaque semaine avec des entreprises d&#x27;Ottawa, en personne dans l&#x27;est et par téléphone et vidéo partout en ville. L&#x27;adresse de l&#x27;entreprise est Embrun, Ontario, et c&#x27;est dit clairement. Aucun faux bureau à Ottawa.
 
 Une entreprise d&#x27;Ottawa a-t-elle besoin d&#x27;un site en français?
 

@@ -6,7 +6,7 @@ Canonical page: https://web.danbenoit.com/fr/sites-web-bilingues/
 
 Sites web bilingues · Français + anglais
 # Sites web bilingues (FR/EN) dans l'Est ontarien
-Les sites web bilingues de Dan Benoit Web donnent à votre entreprise deux sites complets en un seul : une version française et une version anglaise, chacune écrite pour les gens qui la liront, partout dans l'Est ontarien et Prescott-Russell. Aucun bouton de traduction, aucun logiciel qui devine vos phrases. Les deux versions sont écrites dès le départ, pour que vos clients francophones et anglophones aient chacun l'impression que le site a été fait pour eux.
+Les sites web bilingues de Dan Benoit Web Solutions donnent à votre entreprise deux sites complets en un seul : une version française et une version anglaise, chacune écrite pour les gens qui la liront, partout dans l'Est ontarien et Prescott-Russell. Aucun bouton de traduction, aucun logiciel qui devine vos phrases. Les deux versions sont écrites dès le départ, pour que vos clients francophones et anglophones aient chacun l'impression que le site a été fait pour eux.
 [Démarrer votre projet](/fr/#contact)
 [See the English version](../../bilingual-websites/)
 Deux versions complètes

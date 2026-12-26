@@ -1,12 +1,12 @@
-# Baseline Dental, Ottawa, étude de cas | Dan Benoit Web
+# Baseline Dental, Ottawa, étude de cas | Dan Benoit Web Solutions
 
-> En construction : le nouveau site bilingue de Baseline Dental Centre à Ottawa, par Dan Benoit Web, avec une page par traitement et rendez-vous en ligne.
+> En construction : le nouveau site bilingue de Baseline Dental Centre à Ottawa, par Dan Benoit Web Solutions, avec une page par traitement et rendez-vous en ligne.
 
 Canonical page: https://web.danbenoit.com/fr/clients/baseline-dental/
 
 Étude de cas client · En construction
 # Baseline Dental Centre, Ottawa
-Baseline Dental Centre est une clinique dentaire à Ottawa. Dan Benoit Web construit présentement son nouveau site web bilingue : une page pour chaque traitement offert par la clinique, la prise de rendez-vous en ligne bien branchée, et de l'information en langage simple sur le Régime canadien de soins dentaires. Cette page mènera au site en ligne le jour de son lancement.
+Baseline Dental Centre est une clinique dentaire à Ottawa. Dan Benoit Web Solutions construit présentement son nouveau site web bilingue : une page pour chaque traitement offert par la clinique, la prise de rendez-vous en ligne bien branchée, et de l'information en langage simple sur le Régime canadien de soins dentaires. Cette page mènera au site en ligne le jour de son lancement.
 Le nouveau site de Baseline Dental Centre, en construction. Des captures comme celle-ci sont envoyées à la cliente à mesure que le travail prend forme.
 Ce qui se construit
 ## Un site de clinique que les patients peuvent vraiment utiliser
@@ -33,7 +33,7 @@ Statut : en construction. Au lancement du site, cette page recevra son lien vers
 À voir aussi
 ## D'autres clients
 Voyez les sites déjà en ligne, dont le site vedette de la courtière Chantal Benoit à Rockland, sur la page des clients.
-[Tous les clients de Dan Benoit Web →](../)
+[Tous les clients de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Vous voulez un site comme celui qui prend forme ici?
 La première étape la plus simple, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on parle de ce que votre site doit faire, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

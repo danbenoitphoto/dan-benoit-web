@@ -1,12 +1,12 @@
-# Baseline Dental, Ottawa, Case Study | Dan Benoit Web
+# Baseline Dental, Ottawa, Case Study | Dan Benoit Web Solutions
 
-> In build now: the new bilingual website for Baseline Dental Centre in Ottawa, by Dan Benoit Web, with a page per treatment and online booking.
+> In build now: the new bilingual website for Baseline Dental Centre in Ottawa, by Dan Benoit Web Solutions, with a page per treatment and online booking.
 
 Canonical page: https://web.danbenoit.com/clients/baseline-dental/
 
 Client case study · In build now
 # Baseline Dental Centre, Ottawa
-Baseline Dental Centre is a dental clinic in Ottawa. Dan Benoit Web is building its new bilingual website now: a page for each treatment the clinic offers, online booking wired in, and plain-language information about the Canadian Dental Care Plan. This page will link to the live site the day it launches.
+Baseline Dental Centre is a dental clinic in Ottawa. Dan Benoit Web Solutions is building its new bilingual website now: a page for each treatment the clinic offers, online booking wired in, and plain-language information about the Canadian Dental Care Plan. This page will link to the live site the day it launches.
 The new Baseline Dental Centre site, in build. Screenshots like this one go to the client as the work takes shape.
 What is being built
 ## A clinic site patients can actually use
@@ -33,7 +33,7 @@ Status: in build. When the site launches, this page gets its live link, and Base
 Keep looking
 ## More client work
 See the sites already live, including the flagship realtor build for Chantal Benoit in Rockland, on the clients page.
-[All Dan Benoit Web clients →](../)
+[All Dan Benoit Web Solutions clients →](../)
 Start here
 ## Want a site like the one taking shape here?
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

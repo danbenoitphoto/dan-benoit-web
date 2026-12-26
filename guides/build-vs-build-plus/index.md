@@ -1,4 +1,4 @@
-# The Build vs Build Plus | Dan Benoit Web
+# The Build vs Build Plus | Dan Benoit Web Solutions
 
 > The Build is $1,495 and Build Plus is $2,495. What Plus adds: a bilingual AI front desk, photo and drone session, booking wired in, priority build.
 
@@ -14,7 +14,7 @@ So the honest way to choose is this. If you mostly need a strong, clear site tha
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

@@ -1,12 +1,12 @@
-# Création de site web à Hawkesbury, Ontario | Dan Benoit Web
+# Création de site web à Hawkesbury, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Hawkesbury, Ontario : Dan Benoit Web crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Hawkesbury, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-hawkesbury/
 
 Création de site web · Hawkesbury, Ontario
 # Création de site web à Hawkesbury, Ontario
-La création de site web à Hawkesbury, en Ontario, c'est le métier de Dan Benoit Web : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Hawkesbury. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Hawkesbury, sans obligation.
+La création de site web à Hawkesbury, en Ontario, c'est le métier de Dan Benoit Web Solutions : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Hawkesbury. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Hawkesbury, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les sites clients](/fr/clients/)
 Le Site 1 495 $ prix fixe
@@ -19,7 +19,7 @@ Aucun modèle tout fait
 D'ici, pour vrai
 ## Un concepteur qui connaît les entreprises de Hawkesbury
 Hawkesbury, en Ontario, est une ville bilingue de Prescott-Russell, sur la rivière des Outaouais, face à Grenville, au Québec, de l'autre côté du pont. Vos clients vivent des deux côtés de la rivière et cherchent dans les deux langues, souvent la même entreprise le même jour. Un site dans une seule langue, ou qui ne dit jamais où vous servez, perd la moitié de ce marché avant même que le téléphone sonne.
-Dan Benoit Web est basé à Embrun, en Ontario, et crée des sites sur mesure en français et en anglais, deux versions complètes écrites chacune pour ses lecteurs. Vos services, votre territoire des deux côtés de la rivière et vos coordonnées sont présentés clairement pour Google et pour les réponses des moteurs IA, pour qu'une recherche à Hawkesbury, à L'Orignal, à Vankleek Hill ou à Grenville puisse aboutir chez vous.
+Dan Benoit Web Solutions est basé à Embrun, en Ontario, et crée des sites sur mesure en français et en anglais, deux versions complètes écrites chacune pour ses lecteurs. Vos services, votre territoire des deux côtés de la rivière et vos coordonnées sont présentés clairement pour Google et pour les réponses des moteurs IA, pour qu'une recherche à Hawkesbury, à L'Orignal, à Vankleek Hill ou à Grenville puisse aboutir chez vous.
 Ce qu'on offre
 ## Tout ce que votre site a besoin. Rien de superflu.
 ### Bilingue, pour vrai

@@ -6,7 +6,7 @@ Canonical page: https://web.danbenoit.com/bilingual-websites/
 
 Bilingual websites · English + French
 # Bilingual Website Design (EN/FR) in Eastern Ontario
-Bilingual website design means your business gets two complete websites in one: a full English version and a full French version, each written for the people who will read it, for businesses across Eastern Ontario and Prescott-Russell. No translate button, no plugin guessing at your sentences. Dan Benoit Web writes both versions from the start, so your French-speaking and English-speaking clients each get a site that sounds like it was made for them.
+Bilingual website design means your business gets two complete websites in one: a full English version and a full French version, each written for the people who will read it, for businesses across Eastern Ontario and Prescott-Russell. No translate button, no plugin guessing at your sentences. Dan Benoit Web Solutions writes both versions from the start, so your French-speaking and English-speaking clients each get a site that sounds like it was made for them.
 [Start your project](/#contact)
 [Voir la version française](../fr/sites-web-bilingues/)
 Two full versions

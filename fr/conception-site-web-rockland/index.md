@@ -1,12 +1,12 @@
-# Création de site web à Rockland, Ontario | Dan Benoit Web
+# Création de site web à Rockland, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Rockland, Ontario : Dan Benoit Web crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Rockland, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-rockland/
 
 Conception web · Clarence-Rockland
 # Création de site web à Rockland, Ontario
-Pour la conception de sites web à Rockland, les entreprises de Clarence-Rockland font affaire avec Dan Benoit Web, installé à Embrun, juste à côté par l'autoroute 417. Votre site est créé sur mesure autour de votre entreprise, en français et en anglais, puis entretenu après sa mise en ligne. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Rockland, sans obligation.
+Pour la conception de sites web à Rockland, les entreprises de Clarence-Rockland font affaire avec Dan Benoit Web Solutions, installé à Embrun, juste à côté par l'autoroute 417. Votre site est créé sur mesure autour de votre entreprise, en français et en anglais, puis entretenu après sa mise en ligne. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Rockland, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les designs prêts à lancer](/fr/#samples)
 Créé dans Prescott-Russell
@@ -19,7 +19,7 @@ Aucun modèle tout fait
 Une ville, un concepteur d'ici
 ## Une ville qui grandit vite et qui cherche en français d'abord
 Clarence-Rockland est l'une des villes les plus francophones de l'Ontario. Elle s'étend le long de la rivière des Outaouais et de la route 17, de Rockland jusqu'à Bourget, Clarence Creek, Hammond et Saint-Pascal-Baylon. Les familles continuent d'arriver de l'est d'Ottawa, et elles cherchent les entreprises d'ici sur leur téléphone, très souvent en français d'abord. Un site construit par quelqu'un du comté comprend ce mélange, parce qu'il le vit lui aussi.
-Dan Benoit Web travaille déjà à Rockland : nous avons créé et nous entretenons le site web bilingue de Lapensée Moving, une entreprise de déménagement de Rockland en affaires depuis 2008. Dan est installé à Embrun, à une vingtaine de minutes. Il conçoit et construit chaque site lui-même, photographie les entreprises et les propriétés du coin comme service distinct, et s'occupe de l'hébergement et des mises à jour après le lancement. Pas d'agence, pas de chargé de compte, pas de file de billets. Juste une personne qui connaît votre marché et qui répond elle-même au téléphone.
+Dan Benoit Web Solutions travaille déjà à Rockland : nous avons créé et nous entretenons le site web bilingue de Lapensée Moving, une entreprise de déménagement de Rockland en affaires depuis 2008. Dan est installé à Embrun, à une vingtaine de minutes. Il conçoit et construit chaque site lui-même, photographie les entreprises et les propriétés du coin comme service distinct, et s'occupe de l'hébergement et des mises à jour après le lancement. Pas d'agence, pas de chargé de compte, pas de file de billets. Juste une personne qui connaît votre marché et qui répond elle-même au téléphone.
 Ce qu'on offre
 ## Tout ce que votre site a besoin. Rien de superflu.
 🌐
@@ -76,9 +76,9 @@ Questions
 ## Répondues franchement.
 Combien coûte un site web à Rockland, en Ontario? Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, pour un site bilingue complet en français et en anglais, en ligne en 10 à 14 jours. Après le lancement, l'Entretien coûte 495 $ par année pour l'hébergement, la sécurité, les sauvegardes, un bilan mensuel Google et recherche IA, l'entretien du profil Google et les petites mises à jour. Le prix complet est confirmé par écrit avant que quoi que ce soit commence.
 Travaillez-vous avec les entreprises de Rockland et de Clarence-Rockland?
-Oui. Dan Benoit Web est installé à Embrun, à une vingtaine de minutes de Rockland, et crée des sites pour les entreprises de tout Clarence-Rockland, dont Rockland même, Bourget, Clarence Creek, Hammond et Saint-Pascal-Baylon, ainsi que pour le reste de Prescott-Russell et l'est d'Ottawa.
+Oui. Dan Benoit Web Solutions est installé à Embrun, à une vingtaine de minutes de Rockland, et crée des sites pour les entreprises de tout Clarence-Rockland, dont Rockland même, Bourget, Clarence Creek, Hammond et Saint-Pascal-Baylon, ainsi que pour le reste de Prescott-Russell et l'est d'Ottawa.
 Avez-vous déjà des clients à Rockland?
-Oui. Dan Benoit Web a créé et entretient le site web bilingue de Lapensée Moving, une entreprise de déménagement de Rockland en affaires depuis 2008. Rockland n'est pas un nouveau territoire pour nous, c'est notre marché d'ici.
+Oui. Dan Benoit Web Solutions a créé et entretient le site web bilingue de Lapensée Moving, une entreprise de déménagement de Rockland en affaires depuis 2008. Rockland n'est pas un nouveau territoire pour nous, c'est notre marché d'ici.
 Mon site peut-il mettre le français en avant?
 Oui. Clarence-Rockland est l'une des villes les plus francophones de l'Ontario, alors chaque site est construit en versions française et anglaise complètes, et pour les entreprises francophones d'abord, la version française peut mener. Chaque version est écrite pour ses lecteurs, jamais passée par un bouton de traduction.
 Combien de temps prendra la création de mon site?

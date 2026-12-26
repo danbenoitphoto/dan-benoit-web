@@ -1,4 +1,4 @@
-# Free Visibility Score | Dan Benoit Web
+# Free Visibility Score | Dan Benoit Web Solutions
 
 > Your work is not the problem. Being invisible online is. Get a free Visibility Score out of 100, checked by a real person, delivered by email within one business day.
 

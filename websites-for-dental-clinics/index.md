@@ -1,4 +1,4 @@
-# Websites for Dental Clinics and Health Clinics | Dan Benoit Web
+# Websites for Dental Clinics and Health Clinics | Dan Benoit Web Solutions
 
 > A smile you stop hiding. A clinic patients can find. Bilingual clinic websites with booking wired in.
 

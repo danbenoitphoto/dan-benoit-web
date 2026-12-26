@@ -1,4 +1,4 @@
-# Moving Off Wix or a Builder | Dan Benoit Web
+# Moving Off Wix or a Builder | Dan Benoit Web Solutions
 
 > On Wix or another builder and worried about moving? Your domain and contact details stay yours, we handle the move, same address, new site.
 
@@ -14,7 +14,7 @@ Plenty of businesses around Prescott-Russell and east Ottawa started on a builde
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

@@ -1,13 +1,13 @@
-# How Much Does a Website Cost in Ontario? | Dan Benoit Web
+# How Much Does a Website Cost in Ontario? | Dan Benoit Web Solutions
 
-> How much does a website cost in Embrun and Eastern Ontario? Dan Benoit Web: The Build $1,495 flat bilingual EN/FR, Care $495/year, half to start, half at launch.
+> How much does a website cost in Embrun and Eastern Ontario? Dan Benoit Web Solutions: The Build $1,495 flat bilingual EN/FR, Care $495/year, half to start, half at launch.
 
 Canonical page: https://web.danbenoit.com/guides/how-much-does-a-website-cost/
 
 Guides · Plain answers
 # How Much Does a Website Cost in Ontario?
 ## Short answer
-A complete bilingual website from Dan Benoit Web in Embrun, Ontario costs $1,495 flat , half to start and half at launch, live in 10 to 14 days. It includes English and French versions, real photos and logo placed, a contact form, and full Google and AI search SEO setup. After launch, Care is $495/year for hosting, security, backups, monthly Google and AI search check-ups and small updates. Build Plus is $2,495. Custom work is quoted after a scoping call, with no listed price.
+A complete bilingual website from Dan Benoit Web Solutions in Embrun, Ontario costs $1,495 flat , half to start and half at launch, live in 10 to 14 days. It includes English and French versions, real photos and logo placed, a contact form, and full Google and AI search SEO setup. After launch, Care is $495/year for hosting, security, backups, monthly Google and AI search check-ups and small updates. Build Plus is $2,495. Custom work is quoted after a scoping call, with no listed price.
 [Web designer in Embrun](../../web-design-embrun/) · [Google and AI search SEO services](../../seo-services/) · [Real client websites](../../clients/)
 Small business owners have been burned by website pricing before, so this is the piece where I put everything on the table in one place. If a number is not written here, we are not charging it.
 The builds come first. The Build is $1,495 flat: a bilingual website, English and French included, built around your services and the towns you serve, with hosting handled for you. Build Plus is $2,495, and adds a bilingual AI front desk answering 24/7, a photo and drone session, your booking or shop wired in, and priority build. If neither fits and your project is bigger or unusual, that is Custom, and it is quoted after a call, once we both understand what you actually need. I would rather quote honestly after a conversation than guess a number at you now.
@@ -18,7 +18,7 @@ That is the whole picture. If you want it in writing before you decide, ask me a
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

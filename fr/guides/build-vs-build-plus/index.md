@@ -1,4 +1,4 @@
-# Le Site vs le Site Plus | Dan Benoit Web
+# Le Site vs le Site Plus | Dan Benoit Web Solutions
 
 > Le Site à 1 495 $ est votre brochure bilingue en ligne; le Site Plus à 2 495 $ ajoute une réception IA bilingue, photo et drone, réservations intégrées.
 
@@ -14,7 +14,7 @@ Alors, la façon honnête de choisir, c'est celle-ci. Si vous avez surtout besoi
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

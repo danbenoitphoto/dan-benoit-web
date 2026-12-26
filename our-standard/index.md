@@ -1,12 +1,12 @@
-# Our Standard: What Every Website Includes | Dan Benoit Web
+# Our Standard: What Every Website Includes | Dan Benoit Web Solutions
 
-> Every Dan Benoit Web build ships to one standard: custom design, real bilingual EN and FR versions, Google and AI search setup, and listings done right.
+> Every Dan Benoit Web Solutions build ships to one standard: custom design, real bilingual EN and FR versions, Google and AI search setup, and listings done right.
 
 Canonical page: https://web.danbenoit.com/our-standard/
 
-Our standard · Dan Benoit Web
+Our standard · Dan Benoit Web Solutions
 # Our standard. Every build, every time.
-A website from Dan Benoit Web is not a package you upgrade your way into. There is one standard, it applies to every build, and this page lists it in full, so you can hold any quote, including ours, up against it.
+A website from Dan Benoit Web Solutions is not a package you upgrade your way into. There is one standard, it applies to every build, and this page lists it in full, so you can hold any quote, including ours, up against it.
 The design standard
 ## Designed around your business
 🎨

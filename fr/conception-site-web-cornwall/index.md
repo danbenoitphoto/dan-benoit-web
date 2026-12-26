@@ -1,12 +1,12 @@
-# Création de site web à Cornwall, Ontario | Dan Benoit Web
+# Création de site web à Cornwall, Ontario | Dan Benoit Web Solutions
 
-> Création de site web à Cornwall, Ontario : Dan Benoit Web crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
+> Création de site web à Cornwall, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.
 
 Canonical page: https://web.danbenoit.com/fr/conception-site-web-cornwall/
 
 Création de site web · Cornwall, Ontario
 # Création de site web à Cornwall, Ontario
-La création de site web à Cornwall, en Ontario, c'est le métier de Dan Benoit Web : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Cornwall. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Cornwall, sans obligation.
+La création de site web à Cornwall, en Ontario, c'est le métier de Dan Benoit Web Solutions : des sites bilingues sur mesure, en français et en anglais, créés à Embrun dans Prescott-Russell pour les entreprises de Cornwall. Le Site coûte 1 495 $ en un seul prix fixe, moitié au départ et moitié au lancement, puis le site est entretenu pour que vous vous occupiez de vos clients, pas d'un éditeur de site web. Voyez d'abord un exemple gratuit de page d'accueil pour votre entreprise à Cornwall, sans obligation.
 [Démarrer votre projet](/fr/#contact)
 [Voir les sites clients](/fr/clients/)
 Le Site 1 495 $ prix fixe
@@ -19,7 +19,7 @@ Aucun modèle tout fait
 D'ici, pour vrai
 ## Un concepteur qui connaît les entreprises de Cornwall
 Cornwall, en Ontario, est une ville sur le fleuve Saint-Laurent avec un vrai marché bilingue, le corridor achalandé de l'autoroute 401, et des clients qui viennent aussi de South Stormont, de South Glengarry et de l'autre côté du fleuve. Les gens cherchent en français et en anglais, comparent plusieurs entreprises sur leur téléphone, et appellent celle qui a l'air établie, claire et facile à joindre. Un site dépassé, ou pas de site du tout, donne l'impression que vous êtes fermé.
-Dan Benoit Web est basé à Embrun, en Ontario, et crée des sites bilingues sur mesure pour les entreprises de Prescott-Russell et de la région de Cornwall. Dan construit le site lui-même, écrit les versions française et anglaise comme de vrais textes, et configure vos pages, vos titres et votre présence Google pour que les recherches à Cornwall et dans les cantons voisins vous trouvent sur Google et dans les réponses des moteurs IA.
+Dan Benoit Web Solutions est basé à Embrun, en Ontario, et crée des sites bilingues sur mesure pour les entreprises de Prescott-Russell et de la région de Cornwall. Dan construit le site lui-même, écrit les versions française et anglaise comme de vrais textes, et configure vos pages, vos titres et votre présence Google pour que les recherches à Cornwall et dans les cantons voisins vous trouvent sur Google et dans les réponses des moteurs IA.
 Ce qu'on offre
 ## Tout ce que votre site a besoin. Rien de superflu.
 ### Bilingue, pour vrai

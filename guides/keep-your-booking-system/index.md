@@ -1,4 +1,4 @@
-# Keep Your Booking System | Dan Benoit Web
+# Keep Your Booking System | Dan Benoit Web Solutions
 
 > Already book and bill through Jane App or similar? A new website links to it or embeds it. Your booking system stays as it is, no switch needed.
 
@@ -15,7 +15,7 @@ My builds are $1,495 flat, bilingual, phone-first with tap-to-call, hosting hand
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.

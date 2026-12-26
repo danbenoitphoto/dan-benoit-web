@@ -1,12 +1,12 @@
-# Website Designer in Russell, Ontario | Dan Benoit Web
+# Website Designer in Russell, Ontario | Dan Benoit Web Solutions
 
-> Website designer in Russell, Ontario: Dan Benoit Web builds bilingual EN and FR websites for Russell businesses. The Build $1,495 flat, Care $495/year.
+> Website designer in Russell, Ontario: Dan Benoit Web Solutions builds bilingual EN and FR websites for Russell businesses. The Build $1,495 flat, Care $495/year.
 
 Canonical page: https://web.danbenoit.com/web-design-russell/
 
 Web design · Russell Township
 # Website Designer in Russell, Ontario
-Web design in Russell, Ontario starts close to home: Dan Benoit Web, based in Embrun inside Russell Township itself, builds custom bilingual websites for businesses in Russell, Embrun, Limoges and Marionville. Your site is designed around your business, written in English and French, and cared for after launch. See a free sample homepage for your Russell business first, with no obligation.
+Web design in Russell, Ontario starts close to home: Dan Benoit Web Solutions, based in Embrun inside Russell Township itself, builds custom bilingual websites for businesses in Russell, Embrun, Limoges and Marionville. Your site is designed around your business, written in English and French, and cared for after launch. See a free sample homepage for your Russell business first, with no obligation.
 [Start your project](/#contact)
 [See ready-made designs](/#samples)
 Built in Russell Township
@@ -76,7 +76,7 @@ Questions
 ## Answered straight.
 How much does a website cost in Russell, Ontario? The Build is $1,495 flat, half to start and half at launch, for a complete bilingual website in English and French, live in 10 to 14 days. After launch, Care is $495/year for hosting, security, backups, a monthly Google and AI search check-up, Google profile upkeep and small updates. The full price is confirmed in writing before anything starts.
 Do you work with businesses across Russell Township?
-Yes. Dan Benoit Web is based in Embrun, inside Russell Township, and builds sites for businesses in Russell village, Embrun, Limoges and Marionville, as well as the rest of Prescott-Russell and east Ottawa. If your customers are here, your web designer is too.
+Yes. Dan Benoit Web Solutions is based in Embrun, inside Russell Township, and builds sites for businesses in Russell village, Embrun, Limoges and Marionville, as well as the rest of Prescott-Russell and east Ottawa. If your customers are here, your web designer is too.
 How long will my website take?
 Most builds launch 10 to 14 days after our first call, once your content and feedback are in. You review a private preview link before anything goes live, and if we are waiting on material from you, the launch moves with you instead of being rushed.
 Will my site show up when people nearby search?

@@ -1,4 +1,4 @@
-# Quitter un constructeur de site | Dan Benoit Web
+# Quitter un constructeur de site | Dan Benoit Web Solutions
 
 > Vous êtes sur Wix ou un autre constructeur et vous pensez avoir dépassé l'outil? Votre domaine reste à vous, nous nous occupons du déménagement.
 
@@ -14,7 +14,7 @@ Beaucoup d'entreprises dans Prescott-Russell et l'est d'Ottawa ont commencé sur
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

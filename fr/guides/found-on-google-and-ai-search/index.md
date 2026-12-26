@@ -1,4 +1,4 @@
-# Trouvé sur Google et dans les réponses IA | Dan Benoit Web
+# Trouvé sur Google et dans les réponses IA | Dan Benoit Web Solutions
 
 > Personne ne peut garantir un classement Google ou une place dans une réponse IA. Voici ce que nous faisons à la place, vérifié chaque mois.
 
@@ -16,7 +16,7 @@ Vous voulez que ce soit fait pour vous? Voyez nos [services SEO](../../services-
 Continuez votre lecture
 ## Plus de guides
 Des réponses simples aux questions que les propriétaires d'entreprises locales posent avant de bâtir un site web, avec les vrais prix et sans promesses que personne ne peut tenir.
-[Tous les guides de Dan Benoit Web →](../)
+[Tous les guides de Dan Benoit Web Solutions →](../)
 Commencez ici
 ## Parlez-moi de votre entreprise.
 La première étape la plus facile, c'est un appel gratuit de 15 minutes. On regarde ce que vous avez, on discute de ce que votre site doit accomplir, et vous recevez le prix complet par écrit avant que quoi que ce soit commence.

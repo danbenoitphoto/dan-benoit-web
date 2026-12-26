@@ -1,4 +1,4 @@
-# Why a Yearly Care Fee? | Dan Benoit Web
+# Why a Yearly Care Fee? | Dan Benoit Web Solutions
 
 > Can you just pay once for a website? Yes. The honest difference between the one-time build, Care at $495 a year and Pay As You Go at $149 a request.
 
@@ -13,7 +13,7 @@ The simple way to choose is this. If your prices, hours or services change a few
 Keep reading
 ## More guides
 Plain answers to the questions local business owners ask before they build a website, with the real prices and no promises nobody can keep.
-[All guides from Dan Benoit Web →](../)
+[All guides from Dan Benoit Web Solutions →](../)
 Start here
 ## Tell me about your business.
 The easiest first step is a free 15-minute call. We will look at what you have, talk through what your site needs to do, and you will get the full price in writing before anything starts.
