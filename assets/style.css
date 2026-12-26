@@ -404,3 +404,5 @@ details.faq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
 .villain-card p{color:#c7d3e2;margin:0}
 .villain .btn{margin-top:38px}
 @media(max-width:900px){.villain-grid{grid-template-columns:1fr}.villain{padding:72px 0}}
+html[data-theme="light"] .villain .lead,html[data-theme="light"] .callout .lead{color:#cfd6df}
+html[data-theme="light"] .villain .kicker{color:#ff9a7d}
