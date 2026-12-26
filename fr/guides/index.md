@@ -17,6 +17,9 @@ Qu'est-ce que Rendez-vous, et combien ça coûte? Rendez-vous coûte 199 $ par m
 Vous bâtissez dans une ville en particulier? Commencez par [Casselman](../conception-site-web-casselman/), [Limoges](../conception-site-web-limoges/), [Hawkesbury](../conception-site-web-hawkesbury/) ou [Cornwall](../conception-site-web-cornwall/), puis [voyez les sites clients en ligne](../clients/) et [comment Rendez-vous fait revenir vos anciens clients](../rendez-vous/).
 Tous les guides
 ## Commencez par votre question
+### 5 façons d'obtenir un site web d'entreprise, comparées franchement
+Dan Benoit Web, Wix, Squarespace, Facebook seulement ou une agence, avec les vrais prix au Canada et transparence complète.
+[Lire la comparaison →](../comparer-options-site-web/)
 ### Constructeur de site à faire soi-même ou site bâti pour vous : ce que la différence vous donne vraiment
 Ce que la différence entre un modèle et un site bâti pour vous vous donne vraiment.
 [Lire le guide →](./diy-builder-vs-built-for-you/)

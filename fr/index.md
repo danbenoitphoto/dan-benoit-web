@@ -1,12 +1,12 @@
 # Concepteur de site web à Embrun et Ottawa | Dan Benoit Web
 
-> Concepteur web à Embrun et Ottawa : sites bilingues FR/EN conçus pour Google et la recherche IA. Site 1 495 $, Entretien 495 $/an.
+> Vous avez bâti l'entreprise. Je vous aide à être trouvé. Concepteur web à Embrun et Ottawa : sites bilingues FR/EN pour Google et la recherche IA. Site 1 495 $, Entretien 495 $/an.
 
 Canonical page: https://web.danbenoit.com/fr/
 
 Conception web · Photographie · Vidéo, une seule personne, à Embrun
 # Un site web qui vous donne l'air des meilleurs dans votre domaine.
-Des sites web bilingues pour les entreprises d'ici, faits par une seule personne à Embrun. Aucun modèle générique, aucune agence. Vous appelez, Dan répond.
+Vous avez bâti l'entreprise. Je vous aide à être trouvé. Des sites web bilingues pour les entreprises d'ici, faits par une seule personne à Embrun. Aucun modèle générique, aucune agence. Vous appelez, Dan répond.
 [Démarrer votre projet](#contact)
 [Voir les sites prêts](#samples)
 Le Site 1 495 $ forfaitaire . Moitié au départ, moitié au lancement. Entretien 495 $ par année . Le Site + première année d’Entretien : 1 990 $ . Les taxes applicables, s’il y en a, sont indiquées avant le paiement. Facture d’abord, paiement par virement Interac, reçu à chaque paiement.

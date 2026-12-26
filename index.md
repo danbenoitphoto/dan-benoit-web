@@ -1,12 +1,12 @@
 # Web Designer in Embrun and Ottawa | Dan Benoit Web
 
-> Website designer in Embrun and Ottawa: custom bilingual EN/FR websites built to be found on Google and in AI search. Build $1,495 flat, Care $495/year.
+> You built the business. I help customers find it. Website designer in Embrun and Ottawa: custom bilingual EN/FR websites for Google and AI search. Build $1,495 flat, Care $495/year.
 
 Canonical page: https://web.danbenoit.com/
 
 Web design · Photography · Video, one person, in Embrun
 # A website that makes you look like the best in the business.
-Bilingual websites for local businesses, built by one person in Embrun. No templates, no agency. You call, Dan answers.
+You built the business. I help customers find it. Bilingual websites for local businesses, built by one person in Embrun. No templates, no agency. You call, Dan answers.
 [Start your project](#contact)
 [See ready-made sites](#samples)
 The Build $1,495 flat . Half to start, half at launch. Care $495/year . Build + first year of Care: $1,990 . Any taxes that apply are shown before you pay. Invoice first, paid by Interac e-transfer, receipt with every payment.

@@ -17,6 +17,9 @@ What is Rendez-vous, and what does it cost? Rendez-vous costs $199/month, month 
 Building in a specific town? Start with [Casselman](../web-design-casselman/), [Limoges](../web-design-limoges/), [Hawkesbury](../web-design-hawkesbury/) or [Cornwall](../web-design-cornwall/), then [see live client websites](../clients/) and [how Rendez-vous brings past customers back](../rendez-vous/).
 All guides
 ## Start with your question
+### 5 Ways to Get a Business Website, Compared Straight
+Dan Benoit Web vs Wix vs Squarespace vs Facebook-only vs an agency, with real Canada prices and full disclosure.
+[Read the comparison →](../compare-website-options/)
 ### DIY Builder vs. a Site Built for You: What You Actually Get for the Difference
 What the difference between a template and a built-for-you site actually buys you.
 [Read the guide →](./diy-builder-vs-built-for-you/)
