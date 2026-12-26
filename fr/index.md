@@ -25,7 +25,7 @@ Si la réponse est non, c'est aussi celle que vos clients donnent.
 
 Le vrai méchant
 ## Votre travail n'est pas le problème. C'est d'être invisible en ligne.
-De bonnes entreprises perdent des appels chaque semaine au profit de concurrents simplement plus faciles à trouver sur Google et dans la recherche IA. On vous rend visible avec un site bilingue bâti pour Google et la recherche IA, appel en un toucher et formulaire direct dans votre boîte courriel. Imaginez le téléphone qui sonne et un nouveau client qui dit : « Je vous ai trouvé sur Google. » Ce soulagement et cette fierté, c'est ce que ça fait d'être visible.
+Imaginez votre téléphone qui sonne, et le client qui dit : « Je vous ai trouvé sur Google. » De bonnes entreprises perdent des appels chaque semaine au profit de concurrents simplement plus faciles à trouver. Le problème : les clients ne vous trouvent pas, ou ne font pas confiance à ce qu'ils trouvent. La solution : un site bilingue rapide, pensé pour les appels, avec référencement Google et recherche IA. Le résultat : votre image en ligne reflète enfin la qualité de votre travail, et les clients vous joignent en un toucher. Vous avez bâti l'entreprise. Je vous aide à être trouvé.
 Ce que nous offrons
 ## Trois façons de vous amener des clients.
 ### Sites web

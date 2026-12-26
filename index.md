@@ -25,7 +25,7 @@ If the answer is no, that's the answer your customers are giving too.
 
 The real villain
 ## Your work is not the problem. Being invisible online is.
-Great businesses lose calls every week to competitors who are simply easier to find on Google and in AI search. We make you visible with a bilingual site built for Google and AI search, tap-to-call, and a form straight to your inbox. Picture the phone ringing and a new customer saying, "I found you on Google." That relief and pride is what being visible feels like.
+Imagine your phone ringing, and the customer says, "I found you on Google." Great businesses lose calls every week to competitors who are simply easier to find. The problem: customers cannot find you, or do not trust what they find. The fix: a fast bilingual site built around calls, with Google and AI search SEO setup. The result: you look like the business you already are, and customers can reach you in one tap. You built the business. I help customers find it.
 What we offer
 ## Three ways we bring you customers.
 ### Websites
