@@ -53,6 +53,9 @@ $199 CAD / month
 Any taxes that apply are shown before you pay.
 - One campaign a month, up to about 2,500 contacts
 - Reply handoff + simple monthly report
+- Human-choice contact block: call, text/email, book/request
+- Missed-lead alert + owner-approved follow-up draft
+- No forced robot. A human at your business answers.
 - Month to month. Cancel anytime. No setup fee.
 - Sent in your name, from your own domain. Replies go straight to your inbox.
 - Invoice first, paid by Interac e-transfer, receipt with every payment. First month prepaid.

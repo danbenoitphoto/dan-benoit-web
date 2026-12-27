@@ -28,6 +28,9 @@ Vous approuvez les mots exacts d’abord. Les campagnes partent au nom de votre 
 Aucune connexion, aucun logiciel. Vous approuvez les mots, on fait le reste, les réponses arrivent chez vous.
 Fait pour vous Aucun nouveau logiciel à apprendre Aucun inconnu Annulez en tout temps
 Comment ça marche
+## Accueil au choix du client
+Les clients choisissent comment vous joindre : appeler votre vrai numéro, texter ou écrire, ou réserver/demander. Si une demande attend, alerte et brouillon de suivi approuvé par le propriétaire. L’IA peut aider à rédiger, vous approuvez, un humain répond. Aucun robot forcé.
+
 ## D’une liste silencieuse à des travaux réservés.
 ▦
 ### Votre liste
