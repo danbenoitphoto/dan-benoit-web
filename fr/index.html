@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<script>(function(){try{var t=localStorage.getItem('dbw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem('dbw-theme');document.documentElement.setAttribute('data-theme',(t==='light'||t==='dark')?t:'light');}catch(e){}})();</script>
 
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -31,7 +31,7 @@
 <meta name="twitter:description" content="Concepteur web à Embrun et Ottawa : sites bilingues FR/EN conçus pour Google et la recherche IA. Site 1 495 $, Entretien 495 $/an.">
 <meta name="twitter:image" content="https://web.danbenoit.com/assets/img/realtor-hero.jpg">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-<link rel="stylesheet" href="../assets/style.css?v=20261227">
+<link rel="stylesheet" href="../assets/style.css?v=20261227v2">
 <link rel="stylesheet" href="../assets/anim.css">
 <script>/* Analytics consent: Google Analytics loads only after Accept. Default is denied. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -173,7 +173,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
         <a class="btn" href="#contact" style="padding:18px 30px;font-size:1.08rem">Démarrer votre projet</a>
         <a class="btn ghost" href="#samples">Voir les sites prêts</a>
       </div>
-      <p class="hero-price rv-hero">Le Site <b>1 495 $ forfaitaire</b>. Moitié au départ, moitié au lancement. Entretien <b>495 $ par année</b>. Le Site + première année d’Entretien : <b>1 990 $</b>. Les taxes applicables, s’il y en a, sont indiquées avant le paiement. Facture d’abord, paiement par virement Interac, reçu à chaque paiement.</p>
+      <p class="hero-price rv-hero">Le Site <b>1 495 $ forfaitaire</b>. Moitié au départ, moitié au lancement.</p>
       <p class="hero-proof rv-hero" style="margin-top:14px;font-size:.95rem">Sites clients réels, en ligne, vérifiez-les vous-même : <a href="https://lapenseemoving.ca/fr/" target="_blank" rel="noopener">Déménagement Lapensée</a> · <a href="https://www.chantalbenoit.ca/" target="_blank" rel="noopener">Chantal Benoit</a> · <a href="https://www.signeasselin.ca/" target="_blank" rel="noopener">Signé Asselin</a> · <a href="https://www.galvaco.ca/" target="_blank" rel="noopener">Galvaco</a></p>
       <p class="rv-hero" style="font-size:1.02rem;line-height:1.6;margin-top:16px"><strong>Prochaine étape simple :</strong> appelez ou envoyez le formulaire. Dan répond personnellement en un jour ouvrable. Prix confirmé par écrit avant que quoi que ce soit commence.</p>
       <div class="hero-points rv-hero">
@@ -233,6 +233,12 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
   <div class="wrap">
     <p class="kicker rv">Ce que nous offrons</p>
     <h2 class="rv">Trois façons de vous amener <span class="gold-text">des clients.</span></h2>
+      <div class="price-strip rv" aria-label="Détails des prix">
+        <div class="row"><span>Entretien, hébergement et bilans mensuels pris en charge</span><b>495 $ par année</b></div>
+        <div class="row"><span>Le Site plus votre première année d’Entretien</span><b>1 990 $</b></div>
+        <div class="row"><span>Les taxes applicables, s’il y en a, sont indiquées avant le paiement. Facture d’abord, paiement par virement Interac, reçu à chaque paiement.</span><b>Aucune surprise</b></div>
+      </div>
+      
     <div class="grid c3" style="margin-top:36px">
       <div class="card rv">
         <h3>Sites web</h3>
@@ -550,6 +556,19 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 </section>
 
 <!-- ============ FAQ ============ -->
+<section class="dan-band">
+  <div class="wrap">
+    <p class="kicker rv">Une seule personne, responsable</p>
+    <h2 class="rv">Vous appelez, <span class="gold-text">Dan répond.</span></h2>
+    <p class="lead rv">Aucune agence, aucun chargé de compte, aucune file d’attente. La personne qui bâtit votre site est celle qui répond au téléphone, à Embrun, en français ou en anglais.</p>
+    <div class="dan-facts">
+      <div class="rv"><b>Réponse en un jour ouvrable</b><span>Par courriel ou par téléphone, à votre choix.</span></div>
+      <div class="rv"><b>Prix confirmé par écrit</b><span>Avant que quoi que ce soit commence. Moitié au départ, moitié au lancement.</span></div>
+      <div class="rv"><b>De vrais sites clients à vérifier</b><span>Du travail en ligne que vous pouvez ouvrir et juger vous-même.</span></div>
+    </div>
+  </div>
+</section>
+
 <section id="faq" class="soft">
   <div class="wrap">
     <p class="kicker rv">Questions</p>
@@ -681,7 +700,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="../assets/site.js?v=20261227"></script>
+<script src="../assets/site.js?v=20261227v2"></script>
 <script src="../assets/anim.js"></script>
 <script>document.getElementById('marqueeTrack').innerHTML += document.getElementById('marqueeTrack').innerHTML;var mq2=document.getElementById('marquee2Track');if(mq2){mq2.innerHTML+=mq2.innerHTML;}</script>
 <script src="../assets/aibot.js" defer></script>

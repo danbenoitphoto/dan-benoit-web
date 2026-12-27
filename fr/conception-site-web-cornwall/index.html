@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<script>(function(){try{var t=localStorage.getItem('dbw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem('dbw-theme');document.documentElement.setAttribute('data-theme',(t==='light'||t==='dark')?t:'light');}catch(e){}})();</script>
 
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -31,7 +31,7 @@
 <meta name="twitter:description" content="Création de site web à Cornwall, Ontario : Dan Benoit Web Solutions crée des sites bilingues FR et EN ici. Le Site 1 495 $, Entretien 495 $ par année.">
 <meta name="twitter:image" content="https://web.danbenoit.com/assets/img/realtor-hero.jpg">
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
-<link rel="stylesheet" href="../../assets/style.css?v=20261227">
+<link rel="stylesheet" href="../../assets/style.css?v=20261227v2">
 <link rel="stylesheet" href="../../assets/anim.css">
 <script>/* Analytics consent: Google Analytics loads only after Accept. Default is denied. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -393,7 +393,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="../../assets/site.js?v=20261227"></script>
+<script src="../../assets/site.js?v=20261227v2"></script>
 <script src="../../assets/anim.js"></script>
 <script src="../../assets/aibot.js" defer></script>
 <script>(function(){var b=document.querySelector('.theme-switch');if(!b)return;function paint(){b.querySelector('.knob').textContent=document.documentElement.getAttribute('data-theme')==='light'?'\u2600':'\u263e';}paint();b.addEventListener('click',function(){var h=document.documentElement;var next=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',next);try{localStorage.setItem('dbw-theme',next);}catch(e){}paint();});})();</script>

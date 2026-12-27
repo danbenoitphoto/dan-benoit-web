@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<script>(function(){try{var t=localStorage.getItem('dbw-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem('dbw-theme');document.documentElement.setAttribute('data-theme',(t==='light'||t==='dark')?t:'light');}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0b1f3a"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -246,4 +246,4 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 var f=document.querySelector(".rdv-form");if(!f)return;var r=f.querySelector('input[name="rendered_at"]');if(r)r.value=String(Date.now());
 f.addEventListener("submit",function(e){e.preventDefault();var s=f.querySelector(".form-status"),b=f.querySelector('button[type="submit"]');b.disabled=true;s.hidden=false;s.textContent=document.documentElement.lang==="fr"?"Envoi en cours…":"Sending…";
 var data={};new FormData(f).forEach(function(v,k){data[k]=v;});data.site="dbw-main";data.lang=document.documentElement.lang==="fr"?"fr":"en";data.page=location.pathname;
-fetch("https://dbw-forms.dan-273.workers.dev/v1/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw 0;});}).then(function(){track("generate_lead");f.reset();s.textContent=document.documentElement.lang==="fr"?"Merci, votre message est en route.":"Thanks, your message is on its way.";}).catch(function(){b.disabled=false;s.textContent=document.documentElement.lang==="fr"?"Le formulaire ne s'envoie pas? Appelez le 613-889-2215.":"Form not sending? Call 613-889-2215.";});});})();</script><script src="../assets/site.js?v=20261227"></script></body></html>
+fetch("https://dbw-forms.dan-273.workers.dev/v1/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw 0;});}).then(function(){track("generate_lead");f.reset();s.textContent=document.documentElement.lang==="fr"?"Merci, votre message est en route.":"Thanks, your message is on its way.";}).catch(function(){b.disabled=false;s.textContent=document.documentElement.lang==="fr"?"Le formulaire ne s'envoie pas? Appelez le 613-889-2215.":"Form not sending? Call 613-889-2215.";});});})();</script><script src="../assets/site.js?v=20261227v2"></script></body></html>

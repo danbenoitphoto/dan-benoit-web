@@ -679,3 +679,128 @@ body .site-footer{content-visibility:auto;contain-intrinsic-size:auto 340px}
 /* Dec27 final: brand one/two lines phone, calm marquee */
 @media(max-width:640px){.brand{font-size:.92rem;line-height:1.05;max-width:118px}.site-switch a{padding:.35em .55em}}
 body .marquee-track{animation:none!important}
+
+/* ================================================================
+   PREMIUM V2 (Dec 27, 2026, Dan + audit): light default, 70/30
+   rhythm, dark as bookends. One primary CTA per screen. Calm
+   dynamic motion, transform/opacity only, reduced-motion off.
+   Content visible by default; JS gates only the callbar/chat.
+   ================================================================ */
+/* dark theme: elevated navy, never near-black */
+html[data-theme="dark"]{--bg:#0c203c;--bg2:#102a4c;--panel:#14335c;--panel2:#1a3f6e;--line:#2a4d7a;--mut:#b9cadc;--ink:#f2f6fb}
+html[data-theme="dark"] body{background:linear-gradient(180deg,#0c203c,#0a1c34 40%,#0c203c)}
+html[data-theme="light"] body{background:linear-gradient(180deg,#fbfcfe,#f2f6fb 45%,#fbfcfe)}
+body h1,body h2{text-wrap:balance;letter-spacing:-.022em}
+body .lead,body p{text-wrap:pretty}
+body section{position:relative}
+
+/* ---------- luminous light sections in BOTH themes (the 70) ---------- */
+body section.soft{background:radial-gradient(720px 360px at 88% -6%,rgba(255,122,89,.14),transparent 62%),radial-gradient(680px 380px at 6% 108%,rgba(56,189,248,.16),transparent 62%),linear-gradient(180deg,#eef4fb,#e2ecf7);color:#0b1e3a;border-top:1px solid #d5e2f0;border-bottom:1px solid #d5e2f0}
+body section.soft .lead{color:#33465e}
+body section.soft .kicker{color:#c23e18}
+body section.soft a:not(.btn){color:#b83a16}
+body section.soft .card,body section.soft .step,body section.soft details.faq,body section.soft .sample{background:#ffffff;border-color:#d5deea;color:#0b1e3a;box-shadow:0 14px 34px rgba(11,30,58,.09)}
+body section.soft .card p,body section.soft .step p,body section.soft details.faq p,body section.soft .sample p{color:#455a72}
+body section.soft .card ul,body section.soft .tier li,body section.soft .getlist li{color:#2c4059}
+body section.soft .price{color:#0b1e3a!important}
+body section.soft .btn.ghost{color:#0b1e3a;border-color:rgba(11,30,58,.35);background:rgba(255,255,255,.6)}
+body section.soft .btn.ghost:hover{color:#0b1e3a;border-color:#f2603c}
+body section.soft .fine,body section.soft small{color:#455a72}
+
+/* ---------- hero: truly light in light/default, brighter navy in dark ---------- */
+html[data-theme="light"] body .hero{background:radial-gradient(900px 520px at 86% 8%,rgba(255,154,125,.28),transparent 60%),radial-gradient(760px 520px at 4% 96%,rgba(56,189,248,.20),transparent 62%),linear-gradient(118deg,#fdfefe 0%,#eef4fb 52%,#e0ebf7 100%);color:#0b1e3a}
+html[data-theme="light"] body .hero::after{background:linear-gradient(to top,rgba(238,244,251,.9),rgba(238,244,251,0) 24%)}
+html[data-theme="light"] body .hero .tech-grid{display:none}
+html[data-theme="light"] body .hero .tech-aurora{opacity:.30}
+html[data-theme="light"] body .hero .tech-ring{border-color:rgba(11,30,58,.14);box-shadow:none}
+html[data-theme="light"] body .hero .tech-line{background:linear-gradient(90deg,transparent,rgba(11,30,58,.28),transparent)}
+html[data-theme="light"] body .hero h1{color:#0b1e3a}
+html[data-theme="light"] body .hero .lead{color:#2c4059}
+html[data-theme="light"] body .hero .kicker{color:#c23e18}
+html[data-theme="light"] body .hero .gold-text{background:linear-gradient(115deg,#d9481f,#f2603c 45%,#c23e18);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="light"] body .hero-price{color:#0b1e3a}
+html[data-theme="light"] body .hero-price b{color:#c23e18}
+html[data-theme="light"] body .hero-proof a{color:#b83a16;font-weight:700}
+html[data-theme="light"] body .hero-points span{background:rgba(255,255,255,.82);border-color:#c9d9ec;color:#22364f;box-shadow:0 8px 20px rgba(11,30,58,.08)}
+html[data-theme="light"] body .hero-chip{background:rgba(255,255,255,.92);border-color:rgba(242,96,60,.45);color:#b83a16;box-shadow:0 14px 30px rgba(11,30,58,.16)}
+html[data-theme="dark"] body .hero{background:linear-gradient(118deg,#0a1e38 0%,#0e2a4e 52%,#123a68 100%)}
+html[data-theme="dark"] body .hero .tech-aurora{opacity:.62}
+/* subpage heroes follow the same rule */
+html[data-theme="light"] body section.nhero{background:radial-gradient(820px 460px at 88% 6%,rgba(255,154,125,.26),transparent 60%),linear-gradient(150deg,#fdfefe,#e6eff8 72%);color:#0b1e3a}
+html[data-theme="light"] body section.nhero .lead{color:#2c4059}
+html[data-theme="light"] body section.nhero .kicker{color:#c23e18}
+html[data-theme="light"] body section.nhero .btn.ghost{color:#0b1e3a;border-color:rgba(11,30,58,.35)}
+html[data-theme="dark"] body section.nhero{background:radial-gradient(820px 460px at 85% 10%,rgba(242,96,60,.30),transparent 60%),linear-gradient(150deg,#102a4c,#0c203c 68%)}
+
+/* one primary CTA: hero secondary becomes a quiet text link */
+body .hero .cta-row{align-items:center}
+body .hero .cta-row .btn.ghost{background:transparent;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;min-height:52px;padding:.8em .6em}
+html[data-theme="light"] body .hero .cta-row .btn.ghost{color:#0b1e3a}
+html[data-theme="dark"] body .hero .cta-row .btn.ghost{color:#e8f2ff}
+body .hero .cta-row .btn.ghost:hover{background:transparent;box-shadow:none;color:#c23e18}
+html[data-theme="dark"] body .hero .cta-row .btn.ghost:hover{color:#ff9a7d}
+@media(max-width:760px){body .hero .cta-row .btn.ghost{width:auto;align-self:flex-start;min-height:48px}}
+
+/* price one line + hairline card below (in offers) */
+body .hero-price{font-size:1.06rem}
+body .price-strip{margin:34px 0 6px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:8px 26px;box-shadow:0 16px 38px rgba(11,30,58,.10)}
+body .price-strip .row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:13px 0;border-bottom:1px solid var(--line)}
+body .price-strip .row:last-child{border-bottom:0}
+body .price-strip .row b{white-space:nowrap}
+html[data-theme="light"] body .price-strip{background:#fff}
+
+/* accountability band before FAQ (existing facts only, no face asset) */
+body .dan-band{background:radial-gradient(760px 380px at 90% 0%,rgba(255,122,89,.16),transparent 60%),linear-gradient(160deg,#102a4c,#0c203c 68%);color:#f2f6fb}
+body .dan-band .lead{color:#cfdff0}
+body .dan-band .kicker{color:#ff9a7d}
+body .dan-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+body .dan-facts div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px}
+body .dan-facts b{display:block;font-size:1.05rem;margin-bottom:4px}
+body .dan-facts span{color:#c7d6e8}
+@media(max-width:760px){body .dan-facts{grid-template-columns:1fr}}
+
+/* ---------- marquee: calm movement returns ---------- */
+body .marquee{background:#ffffff;border-color:#d5e2f0}
+html[data-theme="dark"] body .marquee{background:#102a4c;border-color:#2a4d7a}
+body .marquee-track{animation:scrollX 46s linear infinite!important}
+body .marquee-track span{color:#33465e}
+html[data-theme="dark"] body .marquee-track span{color:#cfdff0}
+body .marquee:hover .marquee-track{animation-play-state:paused!important}
+
+/* ---------- living hero visual + chips (transform only) ---------- */
+body .hv-float{animation:hvFloat 7s ease-in-out infinite alternate}
+@keyframes hvFloat{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+
+/* ---------- card glow tracking (vars set by site.js, desktop) ---------- */
+body .card,body .sample,body .step{--mx:50%;--my:50%}
+@media(hover:hover) and (pointer:fine){
+  body .card:hover,body .step:hover{background-image:radial-gradient(340px 240px at var(--mx) var(--my),rgba(255,154,125,.14),transparent 65%)}
+  body section.soft .card:hover,body section.soft .step:hover{background-image:radial-gradient(340px 240px at var(--mx) var(--my),rgba(242,96,60,.10),transparent 65%)}
+  body .sample img{transition:transform .6s var(--ease-out)}
+  body .sample:hover img{transform:scale(1.045)}
+  body .sample{overflow:hidden}
+}
+
+/* ---------- callbar + chat: appear after the hero, never over price ---------- */
+@media(max-width:760px){
+  html.cb-gated body .callbar{transform:translateY(115%);opacity:0;pointer-events:none;transition:transform .45s var(--ease-out),opacity .35s ease}
+  html.cb-gated.past-hero body .callbar{transform:none;opacity:1;pointer-events:auto}
+  html.cb-gated body .dbw-aibot-btn{transition:transform .4s var(--ease-out),opacity .3s ease}
+  html.cb-gated:not(.past-hero) body .dbw-aibot-btn{opacity:0;pointer-events:none;transform:scale(.75)}
+  body .dbw-aibot-btn{bottom:calc(88px + env(safe-area-inset-bottom));right:14px}
+  body .dbw-aibot-panel{bottom:calc(150px + env(safe-area-inset-bottom))}
+}
+
+@media(prefers-reduced-motion:reduce){
+  body .marquee-track{animation:none!important}
+  body .hv-float{animation:none}
+  body .sample img{transition:none}
+  body .sample:hover img{transform:none}
+  html.cb-gated body .callbar,html.cb-gated body .dbw-aibot-btn{transition:none}
+}
+html[data-theme="light"] body .hero .hero-price b{color:#c23e18}
+body section.soft blockquote,body section.soft figcaption,body section.soft li,body section.soft td,body section.soft th{color:#2c4059}
+body section.soft .gold-text,html[data-theme="light"] body .gold-text{background:linear-gradient(115deg,#c23e18,#e04a22 55%,#b83a16);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="dark"] body .dan-band .gold-text,html[data-theme="dark"] body .villain .gold-text,html[data-theme="dark"] body .callout .gold-text{background:linear-gradient(115deg,#f2603c,#ff9a7d 55%,#ff7a59);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+body .dan-band .gold-text,body .villain .gold-text,body .callout .gold-text,body section.navy .gold-text{background:linear-gradient(115deg,#f2603c,#ff9a7d 55%,#ff7a59);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="light"] body .dan-band .gold-text,html[data-theme="light"] body .villain .gold-text,html[data-theme="light"] body .callout .gold-text,html[data-theme="light"] body section.navy .gold-text{background:linear-gradient(115deg,#f2603c,#ff9a7d 55%,#ff7a59);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}

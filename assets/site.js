@@ -342,3 +342,58 @@ else if(/#(pricing|price|offer|upgrades)$/.test(h)||/\$1,495|\$199|pricing|prix/
     document.head.appendChild(s);
   } catch (e) { /* prefetch is an enhancement, never a dependency */ }
 })();
+
+/* ================================================================
+   PREMIUM V2 (Dec 27, 2026): callbar/chat gate past the hero,
+   desktop card tilt + glow tracking, subtle magnetic primary CTA.
+   Fine pointers only for tilt/magnetic; reduced motion = none.
+   Failsafe: without IntersectionObserver nothing is gated.
+   ================================================================ */
+(function () {
+  "use strict";
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  /* callbar + chat appear once the hero (or first screen) is past,
+     so the first screen has one primary action and no overlap */
+  if ("IntersectionObserver" in window && document.querySelector(".callbar")) {
+    document.documentElement.classList.add("cb-gated");
+    var anchor = document.querySelector(".hero .cta-row") || document.querySelector("main section");
+    if (anchor) {
+      var io = new IntersectionObserver(function (en) {
+        var past = !en[0].isIntersecting && en[0].boundingClientRect.top < 0;
+        document.documentElement.classList.toggle("past-hero", past);
+      }, { threshold: 0 });
+      io.observe(anchor);
+    } else {
+      document.documentElement.classList.add("past-hero");
+    }
+  }
+
+  if (reduced || !fine) return;
+
+  /* card tilt (max 3deg) + glow position, transform only */
+  document.querySelectorAll(".card, .sample, .step").forEach(function (el) {
+    el.addEventListener("pointermove", function (e) {
+      var r = el.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      el.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+      el.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      el.style.transform = "perspective(900px) rotateX(" + ((0.5 - y) * 3).toFixed(2) +
+        "deg) rotateY(" + ((x - 0.5) * 3).toFixed(2) + "deg) translateY(-5px)";
+    }, { passive: true });
+    el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+  });
+
+  /* magnetic primary buttons, subtle (max 4px), desktop only */
+  document.querySelectorAll(".hero .btn:not(.ghost), .header-call").forEach(function (el) {
+    el.addEventListener("pointermove", function (e) {
+      var r = el.getBoundingClientRect();
+      var dx = (e.clientX - r.left - r.width / 2) / r.width;
+      var dy = (e.clientY - r.top - r.height / 2) / r.height;
+      el.style.transform = "translate(" + (dx * 8).toFixed(1) + "px," + (dy * 6 - 2).toFixed(1) + "px)";
+    }, { passive: true });
+    el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+  });
+})();
