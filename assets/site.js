@@ -192,3 +192,153 @@ else if(/#(pricing|price|offer|upgrades)$/.test(h)||/\$1,495|\$199|pricing|prix/
     el.addEventListener("animationend", function () { el.classList.remove("field-shake"); });
   });
 })();
+
+/* ================================================================
+   PREMIUM LAYER (Dec 27, 2026): scroll progress, glass header
+   shrink, hero parallax-lite, seamless marquee, reveal for blocks
+   GSAP does not already animate. Everything degrades gracefully:
+   no JS / reduced motion / no IntersectionObserver = the page is
+   fully visible and static. Reveal classes are added only to
+   below-the-fold blocks, and a sweep force-shows anything that
+   reaches the viewport, so content can never stay hidden.
+   ================================================================ */
+(function () {
+  "use strict";
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var hero = document.querySelector(".hero");
+  var hdr = document.querySelector(".site-header");
+  /* native scroll-driven animations take over where supported;
+     the JS paths below are fallback only */
+  var supportsScrollTimeline = !!(window.CSS && CSS.supports && CSS.supports("animation-timeline: scroll()"));
+  var supportsViewTimeline = !!(window.CSS && CSS.supports && CSS.supports("animation-timeline: view()"));
+
+  /* ---------- scroll progress + header shrink + hero scroll drift ---------- */
+  var bar = document.createElement("div");
+  bar.className = "scroll-progress";
+  bar.setAttribute("aria-hidden", "true");
+  document.body.appendChild(bar);
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var y = window.scrollY || window.pageYOffset || 0;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      if (!supportsScrollTimeline) {
+        bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, Math.max(0, y / max)) : 0) + ")";
+      }
+      if (hdr) hdr.classList.toggle("scrolled", y > 24);
+      if (hero && !reduced && y < window.innerHeight) {
+        hero.style.setProperty("--sy", (y * 0.055).toFixed(1) + "px");
+      }
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- marquee: duplicate the strip once for a seamless loop ---------- */
+  if (!reduced) {
+    document.querySelectorAll(".marquee-track").forEach(function (track) {
+      if (track.children.length === 1) {
+        var clone = track.children[0].cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        track.appendChild(clone);
+      }
+    });
+  }
+
+  /* ---------- hero pointer parallax (fine pointers only) ---------- */
+  if (hero && finePointer && !reduced) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      hero.style.setProperty("--px", ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
+      hero.style.setProperty("--py", ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
+    }, { passive: true });
+    hero.addEventListener("pointerleave", function () {
+      hero.style.setProperty("--px", "0");
+      hero.style.setProperty("--py", "0");
+    }, { passive: true });
+  }
+
+  /* ---------- reveal-on-scroll for non-.rv blocks ---------- */
+  if (reduced || !("IntersectionObserver" in window)) return;
+  var selector = "main section .card:not(.rv), main .sample:not(.rv), main .step:not(.rv), " +
+    "main .villain-card:not(.rv), main .logo-chip:not(.rv), main details.faq, " +
+    "main section > .wrap > h2:not(.rv)";
+  var els = Array.prototype.slice.call(document.querySelectorAll(selector)).filter(function (el) {
+    if (el.closest && (el.closest("#contact") || el.closest(".hero"))) return false;
+    return el.getBoundingClientRect().top > window.innerHeight * 0.92;
+  });
+  if (!els.length) return;
+  if (supportsViewTimeline) {
+    /* CSS view() timeline drives the reveal; no observer needed.
+       Anchor jumps land with entry complete, so blocks are visible. */
+    els.forEach(function (el) { el.classList.add("px-reveal"); });
+    return;
+  }
+  function show(el) {
+    if (el.classList.contains("px-in")) return;
+    el.classList.add("px-in");
+    /* clear the stagger delay so card hover stays instant afterwards */
+    setTimeout(function () { el.style.transitionDelay = ""; }, 950);
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        show(entry.target);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+  els.forEach(function (el, i) {
+    el.classList.add("px-reveal");
+    el.style.transitionDelay = Math.min(i % 3, 2) * 70 + "ms";
+    io.observe(el);
+  });
+  /* failsafe sweep: anything that reaches the viewport is shown,
+     even if the observer never fires (bfcache, interrupted JS) */
+  var sweeps = 0;
+  var sweepTimer = setInterval(function () {
+    sweeps++;
+    var remaining = 0;
+    els.forEach(function (el) {
+      if (!el.classList.contains("px-in")) {
+        if (el.getBoundingClientRect().top < window.innerHeight) show(el);
+        else remaining++;
+      }
+    });
+    if (!remaining || sweeps > 40) clearInterval(sweepTimer);
+  }, 1500);
+})();
+
+/* Speculation Rules (Dec 27, 2026): prefetch-only, moderate eagerness,
+   same-origin page links. No prerender, no hash/tel/mailto/external/
+   new-tab links, no Photo|Web switcher. Guarded: unsupported browsers
+   and any CSP refusal simply skip it. */
+(function () {
+  "use strict";
+  try {
+    if (!window.HTMLScriptElement || !HTMLScriptElement.supports ||
+        !HTMLScriptElement.supports("speculationrules")) return;
+    var rules = {
+      prefetch: [{
+        source: "document",
+        where: {
+          and: [
+            { href_matches: "/*" },
+            { not: { selector_matches: "a[href*=\"#\"], a[href^=\"tel:\"], a[href^=\"mailto:\"], a[target=\"_blank\"], .site-switch a, .callbar a" } }
+          ]
+        },
+        eagerness: "moderate"
+      }]
+    };
+    var s = document.createElement("script");
+    s.type = "speculationrules";
+    s.textContent = JSON.stringify(rules);
+    document.head.appendChild(s);
+  } catch (e) { /* prefetch is an enhancement, never a dependency */ }
+})();

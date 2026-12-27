@@ -417,3 +417,265 @@ details.faq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
 @media(max-width:900px){.villain-grid{grid-template-columns:1fr}.villain{padding:72px 0}}
 html[data-theme="light"] .villain .lead,html[data-theme="light"] .callout .lead{color:#cfd6df}
 html[data-theme="light"] .villain .kicker{color:#ff9a7d}
+
+/* ================================================================
+   PREMIUM LAYER (Dec 27, 2026) — dynamic, modern, cinematic.
+   Navy / coral / cyan only. Content is visible by default: every
+   hidden state below is added by site.js only after it proves
+   IntersectionObserver works, and a failsafe sweep force-shows
+   anything in view. Reduced motion turns the motion off, never
+   the content. body-prefixed selectors intentionally outrank the
+   older anim.css rules (it loads after this file).
+   ================================================================ */
+:root{--coral:#ff7a59;--coral2:#ff9a7d;--coral-deep:#f2603c;--cyan:#38bdf8;--cyan2:#7dd3fc;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --btn-grad:linear-gradient(120deg,#f2603c 0%,#ff7a59 48%,#ff9a7d 100%)}
+
+/* ---------- scroll progress (element created by site.js) ---------- */
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:200;pointer-events:none;
+  transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,var(--coral-deep),var(--coral2) 55%,var(--cyan))}
+
+/* ---------- header: glass + shrink on scroll ---------- */
+body .site-header{background:rgba(7,20,38,.82);
+  -webkit-backdrop-filter:blur(16px) saturate(1.45);backdrop-filter:blur(16px) saturate(1.45);
+  border-bottom:1px solid rgba(125,211,252,.16);
+  transition:background-color .55s ease,box-shadow .35s ease,border-color .35s ease}
+html[data-theme="light"] body .site-header{background:rgba(246,248,252,.86);border-bottom-color:rgba(11,30,58,.10)}
+body .site-header .wrap{transition:padding .35s var(--ease-out)}
+body .site-header.scrolled{box-shadow:0 14px 38px rgba(2,8,20,.45);border-bottom-color:rgba(255,154,125,.35)}
+html[data-theme="light"] body .site-header.scrolled{box-shadow:0 12px 32px rgba(11,30,58,.16)}
+body .site-header.scrolled .wrap{padding-top:7px;padding-bottom:7px}
+body .brand .db-logo{transition:width .35s var(--ease-out),height .35s var(--ease-out)}
+body .site-header.scrolled .brand .db-logo{width:32px;height:32px}
+@media(max-width:640px){body .brand{font-size:.82rem;line-height:1.12;letter-spacing:0}}
+
+/* desktop nav: gradient underline sweep */
+@media(min-width:901px){
+  body .main-nav a:not(.header-call):not(.lang-link){position:relative;padding-bottom:3px}
+  body .main-nav a:not(.header-call):not(.lang-link)::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;border-radius:2px;
+    background:linear-gradient(90deg,var(--coral-deep),var(--cyan));transition:right .32s var(--ease-out)}
+  body .main-nav a:not(.header-call):not(.lang-link):hover::after,
+  body .main-nav a:not(.header-call):not(.lang-link):focus-visible::after{right:0}
+  body .main-nav .lang-link{transition:border-color .2s ease,background .2s ease,color .2s ease}
+  body .main-nav .lang-link:hover{border-color:var(--cyan);background:rgba(56,189,248,.12)}
+}
+/* mobile menu: roomy rows, soft highlight, existing origin animation kept */
+@media(max-width:900px){
+  body .site-header.open .main-nav a{border-radius:12px;padding-left:12px;padding-right:12px;
+    transition:background .2s ease,color .2s ease,padding-left .25s var(--ease-out)}
+  body .site-header.open .main-nav a:hover,body .site-header.open .main-nav a:focus-visible{
+    background:rgba(56,189,248,.12);padding-left:18px}
+  body .site-header.open .main-nav .header-call{margin:12px 0 6px;padding:14px 12px}
+}
+body .menu-btn{transition:transform .25s ease,border-color .2s ease,background .2s ease}
+body .menu-btn:hover{border-color:var(--cyan);background:rgba(56,189,248,.10)}
+
+/* ---------- Photo | Web switcher: segmented pill ---------- */
+body .site-switch{gap:2px;padding:3px;border-radius:999px;
+  background:rgba(10,28,51,.55);border:1px solid rgba(125,211,252,.30);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 6px 18px rgba(2,8,20,.30)}
+html[data-theme="light"] body .site-switch{background:rgba(255,255,255,.70);border-color:rgba(11,30,58,.16);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 18px rgba(11,30,58,.12)}
+body .site-switch span{display:none}
+body .site-switch a{display:inline-flex;align-items:center;min-height:36px;padding:5px 13px;border-radius:999px;
+  opacity:.78;text-decoration:none;
+  transition:background .25s ease,color .25s ease,opacity .2s ease,transform .18s var(--ease-out)}
+body .site-switch a:not(.active):hover,body .site-switch a:not(.active):focus-visible{
+  opacity:1;background:rgba(125,211,252,.16);text-decoration:none}
+body .site-switch a.active{background:var(--btn-grad);color:#1a0e06;opacity:1;
+  box-shadow:0 4px 14px rgba(242,96,60,.45),inset 0 1px 0 rgba(255,255,255,.45)}
+body .site-switch a:active{transform:scale(.96)}
+@media(max-width:640px){body .site-switch a{min-height:34px;padding:4px 10px;font-size:.82rem}}
+
+/* ---------- buttons: gradient, sheen, arrow, real touch targets ---------- */
+body .btn{position:relative;isolation:isolate;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  min-height:52px;padding:.85em 1.7em;border-radius:999px;
+  background:var(--btn-grad);color:#1a0e06;font-weight:800;letter-spacing:.01em;text-align:center;
+  box-shadow:0 10px 28px rgba(242,96,60,.35),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.14);
+  transition:transform .18s var(--ease-out),box-shadow .28s ease,border-color .22s ease,color .22s ease,background .28s ease}
+body .btn:hover{transform:translateY(-2px);
+  box-shadow:0 16px 38px rgba(242,96,60,.48),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(0,0,0,.14)}
+body .btn:active{transform:translateY(0) scale(.97);transition-duration:.06s}
+body .btn:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+/* sheen sweep on hover AND keyboard focus */
+body .btn::after{content:"";position:absolute;top:-10%;bottom:-10%;left:0;width:45%;pointer-events:none;z-index:1;
+  background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 100%);
+  transform:translateX(-240%) skewX(-18deg);transition:transform .7s ease}
+body .btn:hover::after,body .btn:focus-visible::after{transform:translateX(340%) skewX(-18deg)}
+/* arrow affordance (never on tap-to-call buttons) */
+body a.btn:not([href^="tel:"])::before,body button.btn::before{content:"\2192";order:2;font-weight:900;line-height:1;
+  transition:transform .28s var(--ease-out)}
+body a.btn:not([href^="tel:"]):hover::before,body button.btn:hover::before,
+body a.btn:not([href^="tel:"]):focus-visible::before,body button.btn:focus-visible::before{transform:translateX(4px)}
+/* ghost: glass with cyan edge */
+body .btn.ghost{background:rgba(56,189,248,.07);color:var(--ink);border:1px solid rgba(125,211,252,.48);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+body .btn.ghost:hover{background:rgba(56,189,248,.15);border-color:var(--cyan2);color:var(--ink);
+  box-shadow:0 14px 32px rgba(56,189,248,.22),inset 0 1px 0 rgba(255,255,255,.14)}
+body .hero .btn.ghost,html[data-theme="light"] body .hero .btn.ghost{color:#f5f7fa;border-color:rgba(186,230,253,.55)}
+body .hero .btn.ghost:hover{color:#fff;border-color:#bae6fd}
+/* light: clean white gradient (callbar Call Dan) */
+body .btn.light{background:linear-gradient(180deg,#ffffff,#e6edf7);color:#0b1e3a;
+  box-shadow:0 10px 26px rgba(2,8,20,.35),inset 0 1px 0 #fff}
+body .btn.light:hover{box-shadow:0 16px 34px rgba(2,8,20,.42),inset 0 1px 0 #fff}
+/* header phone pill gets the same treatment */
+body .header-call{position:relative;overflow:hidden;display:inline-flex;align-items:center;min-height:44px;
+  background:var(--btn-grad);color:#1a0e06!important;
+  box-shadow:0 8px 22px rgba(242,96,60,.38),inset 0 1px 0 rgba(255,255,255,.45);
+  transition:transform .18s var(--ease-out),box-shadow .28s ease}
+body .header-call:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(242,96,60,.5),inset 0 1px 0 rgba(255,255,255,.5)}
+body .header-call:active{transform:scale(.97)}
+
+/* hero CTA row: the main-page buttons Dan screenshotted */
+body .hero .cta-row{gap:14px}
+@media(max-width:760px){
+  body .hero .cta-row{flex-direction:column;align-items:stretch;gap:12px;margin-top:24px}
+  body .hero .cta-row .btn{width:100%;min-height:58px;font-size:1.06rem;white-space:normal;padding:.8em 1.2em}
+  body .hero .cta-row .btn.ghost{min-height:54px;font-size:1rem}
+  body .cta-row .btn{min-height:54px}
+}
+/* light theme hero price: keep coral readable on the navy hero */
+html[data-theme="light"] body .hero .hero-price b{color:var(--coral2)}
+
+/* ---------- hero: parallax-lite (vars set by site.js) ---------- */
+body .hero{--px:0;--py:0;--sy:0px}
+body .hero-bg{transform:translate3d(calc(var(--px)*-14px),calc(var(--py)*-10px + var(--sy)),0) scale(1.06);
+  transition:transform .45s ease-out}
+body .hv-tilt{transform:perspective(950px) rotateY(calc(var(--px)*4deg)) rotateX(calc(var(--py)*-3deg))
+  translate3d(calc(var(--px)*8px),calc(var(--py)*6px),0);transition:transform .4s ease-out}
+body .hero-chip{transform:translate3d(calc(var(--px)*-10px),calc(var(--py)*-8px),0);transition:transform .45s ease-out}
+body .hero h1{letter-spacing:-.02em}
+/* slow living gradient on accent words */
+body .gold-text{background:linear-gradient(115deg,#f2603c,#ff9a7d 38%,#ff7a59 62%,#f2603c);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:goldShift 7s ease-in-out infinite alternate}
+@keyframes goldShift{from{background-position:0% 50%}to{background-position:100% 50%}}
+/* kicker rule */
+body .kicker{display:flex;align-items:center;gap:11px}
+body .kicker::before{content:"";flex:none;width:26px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--coral-deep),var(--cyan))}
+body .callout .kicker{justify-content:center}
+
+/* ---------- marquee: moves again, pauses on hover/focus ---------- */
+body .marquee-track{animation:none}
+body .marquee:hover .marquee-track,body .marquee:focus-within .marquee-track{animation-play-state:paused}
+
+/* ---------- cards: lift, coral top edge, border glow ---------- */
+body .card,body .step,body .villain-card,body .sample{
+  transition:transform .32s var(--ease-out),border-color .3s ease,box-shadow .38s ease}
+body .card:hover,body .step:hover,body .villain-card:hover{
+  transform:translateY(-5px);border-color:rgba(255,154,125,.55);
+  box-shadow:0 24px 48px rgba(2,8,20,.45),0 10px 30px rgba(242,96,60,.14),inset 0 2px 0 rgba(255,154,125,.75)}
+html[data-theme="light"] body .card:hover,html[data-theme="light"] body .step:hover{
+  border-color:rgba(242,96,60,.45);
+  box-shadow:0 22px 44px rgba(11,30,58,.16),0 10px 28px rgba(242,96,60,.14),inset 0 2px 0 rgba(242,96,60,.8)}
+body .sample:hover{transform:translateY(-5px);border-color:rgba(125,211,252,.55);
+  box-shadow:0 24px 48px rgba(2,8,20,.5),0 10px 30px rgba(56,189,248,.16)}
+body .logo-chip{transition:transform .32s var(--ease-out),box-shadow .38s ease}
+body .logo-chip:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(2,8,20,.42),0 8px 24px rgba(56,189,248,.18)}
+body details.faq{transition:border-color .3s ease,box-shadow .38s ease}
+body details.faq:hover{border-color:rgba(125,211,252,.45)}
+body details.faq[open]{border-color:rgba(255,154,125,.5);box-shadow:0 16px 36px rgba(2,8,20,.35)}
+
+/* ---------- reveal for blocks GSAP does not already handle ----------
+   .px-reveal is added by JS only, only below the fold, only with IO. */
+body .px-reveal{opacity:0;transform:translateY(26px)}
+body .px-reveal.px-in{opacity:1;transform:none;
+  transition:opacity .7s ease,transform .7s var(--ease-out),border-color .3s ease,box-shadow .38s ease}
+
+/* ---------- callbar: floating glass thumb bar ---------- */
+body .callbar{gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(7,20,38,.88);border-top:1px solid rgba(125,211,252,.28);
+  -webkit-backdrop-filter:blur(16px) saturate(1.45);backdrop-filter:blur(16px) saturate(1.45);
+  box-shadow:0 -14px 36px rgba(2,8,20,.45)}
+body .callbar .btn{flex:1;min-height:52px;padding:.7em .6em;font-size:1rem;white-space:nowrap}
+@media(max-width:380px){body .callbar .btn{font-size:.93rem;padding:.7em .4em}}
+
+/* ---------- finishing touches ---------- */
+body ::selection{background:var(--coral);color:#071426}
+@media(min-width:901px){
+  ::-webkit-scrollbar{width:11px}
+  ::-webkit-scrollbar-track{background:#071426}
+  ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#f2603c,#173a63);border-radius:8px;border:2px solid #071426}
+}
+
+/* ---------- reduced motion: motion off, content untouched ---------- */
+@media(prefers-reduced-motion:reduce){
+  body .btn,body .header-call,body .site-switch a,body .menu-btn,
+  body .card,body .step,body .villain-card,body .sample,body .logo-chip,body details.faq,
+  body .site-header,body .site-header .wrap,body .brand .db-logo{transition:none}
+  body .btn:hover,body .btn:active,body .header-call:hover,body .header-call:active,
+  body .card:hover,body .step:hover,body .villain-card:hover,body .sample:hover,body .logo-chip:hover{transform:none}
+  body .btn::after{display:none}
+  body a.btn::before,body button.btn::before{transition:none}
+  body .gold-text{animation:none}
+  body .marquee-track{animation:none}
+  body .hero-bg,body .hv-tilt,body .hero-chip{transform:none;transition:none}
+  body .px-reveal{opacity:1!important;transform:none!important}
+  body .main-nav a::after{transition:none}
+}
+@media(hover:none){
+  body .hero-bg,body .hv-tilt,body .hero-chip{transition:none}
+}
+
+/* ================================================================
+   NATIVE PREMIUM PATTERNS (Dec 27, 2026 addendum) — zero new libs.
+   Cross-document view transitions, CSS scroll-driven progress +
+   reveals with the JS IntersectionObserver path as fallback only.
+   Transform/opacity animations only. Visible by default: nothing
+   here hides content without JS adding .px-reveal first.
+   ================================================================ */
+
+/* phone header compaction: brand on two lines, not four */
+@media(max-width:640px){
+  body .site-header .wrap{padding-left:14px;padding-right:14px;gap:6px}
+  body .brand{gap:7px}
+  body .brand>span:last-child{max-width:98px}
+  body .theme-switch{width:56px}
+  html[data-theme="light"] body .theme-switch .knob{transform:translateX(24px) rotate(360deg)}
+  body .site-switch a{padding:4px 9px}
+}
+/* kicker rule aligns with the first line, phone kicker breathes */
+body .kicker{align-items:flex-start}
+body .kicker::before{margin-top:.58em}
+@media(max-width:640px){body .kicker{font-size:.7rem;letter-spacing:.16em}}
+/* callbar: French label + arrow must fit one line */
+body .callbar .btn{flex:1 1 0;min-width:0;font-size:clamp(.88rem,4vw,1rem);gap:.4em}
+body .callbar .btn:not(.light){flex-grow:1.3}
+
+/* 1) cross-document page transitions, same-origin, subtle */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vtOut .22s ease both}
+::view-transition-new(root){animation:vtIn .22s ease both}
+@keyframes vtOut{to{opacity:0;transform:translateY(-8px)}}
+@keyframes vtIn{from{opacity:0;transform:translateY(10px)}}
+
+/* 2) scroll-driven progress + reveals where supported */
+@supports (animation-timeline: scroll()){
+  body .scroll-progress{animation:progressGrow linear both;animation-timeline:scroll(root block)}
+  @keyframes progressGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+@supports (animation-timeline: view()){
+  body .px-reveal{animation:pxReveal linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  @keyframes pxReveal{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+}
+
+/* below-fold rendering skip where it cannot shift layout:
+   footer only. Sections stay rendered because GSAP ScrollTrigger
+   positions and #anchor jumps would mis-measure skipped content. */
+body .site-footer{content-visibility:auto;contain-intrinsic-size:auto 340px}
+
+@media(prefers-reduced-motion:reduce){
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  body .scroll-progress{animation:none}
+  body .px-reveal{animation:none}
+}
+@media(max-width:900px){body .site-header.open .main-nav .header-call{justify-content:center}}
+
+/* Dec27 final: brand one/two lines phone, calm marquee */
+@media(max-width:640px){.brand{font-size:.92rem;line-height:1.05;max-width:118px}.site-switch a{padding:.35em .55em}}
+body .marquee-track{animation:none!important}
