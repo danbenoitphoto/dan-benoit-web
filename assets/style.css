@@ -945,3 +945,40 @@ footer a{display:inline-block;padding:6px 2px}
 @media (pointer:coarse){
   .vsec-cta a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* Collapsible service areas footer Dec 28 2026: visible control,
+   links stay in HTML and crawlable, no hidden SEO trick. */
+.site-footer .wrap{align-items:flex-start}
+.foot-areas{flex:1 1 100%;order:5;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.02));overflow:hidden}
+.foot-areas summary{min-height:56px;display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;list-style:none;color:#fff}
+.foot-areas summary::-webkit-details-marker{display:none}
+.foot-areas summary strong{font-size:1rem;letter-spacing:.01em}
+.foot-areas summary small{color:#b9c7d8;font-size:.85rem}
+.foot-areas summary i{margin-left:auto;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#ff7a59;color:#0b1f3a;display:grid;place-items:center;font-style:normal;font-weight:800;transition:transform .25s ease}
+.foot-areas summary i::before{content:"+";font-size:1.25rem;line-height:1}
+.foot-areas[open] summary i{transform:rotate(45deg)}
+.foot-areas nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:4px 12px 14px}
+body .foot-areas nav a{display:flex;align-items:center;min-height:44px;padding:9px 12px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.05);color:#e8eff7;font-size:.88rem;line-height:1.25}
+body .foot-areas nav a:hover,body .foot-areas nav a:focus-visible{border-color:#ff7a59;color:#fff}
+body .foot-areas nav a.foot-areas-all{background:#ff7a59;color:#0b1f3a;font-weight:800;justify-content:center}
+.foot-nav{flex:1 1 100%;order:4}
+@media(min-width:761px){.foot-areas nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.foot-areas summary i{transition:none}}
+.foot-nav{order:5}.foot-areas{order:6}.foot-credit{order:7}
+.foot-areas summary strong{white-space:nowrap}
+.foot-areas summary small{line-height:1.3}
+
+/* Fast find + progressive disclosure Dec 28 2026 */
+.fast-find{display:flex;gap:8px;overflow-x:auto;padding:14px 20px;scrollbar-width:none;background:var(--bg)}
+.fast-find::-webkit-scrollbar{display:none}
+.fast-find span{flex:0 0 auto;align-self:center;font-weight:800;color:var(--mut);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+body .fast-find a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card,#fff)}
+body .fast-find a:last-child{background:#ff7a59;color:#0b1f3a;border-color:#ff7a59}
+.deep-dive{max-width:1120px;margin:28px auto;padding:0 20px}
+.deep-dive>summary{min-height:64px;display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--line);border-radius:20px;cursor:pointer;list-style:none;font-weight:850;font-size:1.05rem;background:var(--card,#fff);color:var(--ink)}
+.deep-dive>summary::-webkit-details-marker{display:none}
+.deep-dive>summary small{font-weight:600;color:var(--mut)}
+.deep-dive>summary i{margin-left:auto;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#ff7a59;color:#0b1f3a;display:grid;place-items:center;font-style:normal;transition:transform .25s ease}
+.deep-dive>summary i::before{content:"+";font-size:1.3rem}
+.deep-dive[open]>summary i{transform:rotate(45deg)}
+@media(prefers-reduced-motion:reduce){.deep-dive>summary i{transition:none}}
