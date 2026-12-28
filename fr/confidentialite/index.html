@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script>/* Open at top unless an anchor was requested. */try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}if(!location.hash){window.scrollTo(0,0);window.addEventListener('pageshow',function(){if(!location.hash)window.scrollTo(0,0);});}</script>
+
 <script>(function(){try{var t=localStorage.getItem('dbw-theme');document.documentElement.setAttribute('data-theme',(t==='light'||t==='dark')?t:'light');}catch(e){}})();</script>
 
 <meta charset="utf-8">
@@ -42,7 +44,7 @@
 <script>/* Analytics consent: Google Analytics loads only after Accept. Default is denied. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
-(function(){var KEY='db-consent',choice=null;try{choice=localStorage.getItem(KEY);}catch(e){}
+(function(){var KEY='db-consent',choice=null;try{var m=document.cookie.match(/(?:^|; )db-consent=(granted|denied)/);choice=m?m[1]:localStorage.getItem(KEY);}catch(e){}function save(v){try{localStorage.setItem(KEY,v);}catch(e){}try{document.cookie=KEY+'='+v+'; Max-Age=31536000; Path=/; Domain=.danbenoit.com; SameSite=Lax; Secure';}catch(e){}}if(choice==='granted'||choice==='denied'){save(choice);}
 function loadGA(){gtag('consent','update',{'analytics_storage':'granted','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-WXXFNQGC8L';document.head.appendChild(s);
 gtag('js',new Date());gtag('config','G-WXXFNQGC8L');}
@@ -60,8 +62,8 @@ var row=document.createElement('div');row.style.cssText='display:flex;gap:10px;f
 function btn(label,primary,fn){var b=document.createElement('button');b.type='button';b.textContent=label;
 b.style.cssText='flex:1;min-height:44px;border-radius:10px;border:1px solid #fff;cursor:pointer;font:600 15px system-ui,sans-serif;'+(primary?'background:#fff;color:#0b1f3a':'background:transparent;color:#fff');
 b.addEventListener('click',fn);return b;}
-row.appendChild(btn(fr?'Accepter':'Accept',true,function(){try{localStorage.setItem(KEY,'granted');}catch(e){}bar.remove();loadGA();}));
-row.appendChild(btn(fr?'Refuser':'Decline',false,function(){try{localStorage.setItem(KEY,'denied');}catch(e){}bar.remove();}));
+row.appendChild(btn(fr?'Accepter':'Accept',true,function(){save('granted');bar.remove();loadGA();}));
+row.appendChild(btn(fr?'Refuser':'Decline',false,function(){save('denied');bar.remove();}));
 bar.appendChild(p);bar.appendChild(row);document.body.appendChild(bar);}
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',show);}else{show();}
 })();
@@ -109,9 +111,9 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
       <p>Quand vous utilisez un formulaire de contact ou de soumission sur ce site, ou l'assistant sur le site quand il est offert, vous envoyez ce que vous écrivez, par exemple votre nom, votre courriel, votre téléphone, le nom de votre entreprise et votre message au sujet de votre projet de site web. Le formulaire est transmis au courriel de Dan par un service de formulaires hébergé sur Cloudflare (dbw-forms). Dan s'en sert seulement pour vous répondre et, si nous travaillons ensemble, pour faire ce travail. C'est la même chose si vous écrivez ou appelez plutôt.</p>
       <h2>Statistiques, seulement avec votre accord</h2>
       <p>Ce site utilise Google Analytics pour compter les visites et voir quelles pages aident les gens. Il se charge seulement si vous touchez Accepter sur la bannière de confidentialité. Si vous touchez Refuser, ou ne faites rien, Google Analytics ne se charge pas et aucun témoin de statistiques n'est installé. Si vous acceptez, Google recueille par exemple les pages consultées, le type d'appareil et de navigateur, et votre secteur approximatif, et installe des témoins comme _ga. Nous n'utilisons pas de témoins publicitaires et nous ne vendons pas de renseignements personnels. Jamais.</p>
-      <p><button type="button" onclick="try{localStorage.removeItem('db-consent');}catch(e){}location.reload();" style="min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font:600 15px system-ui,sans-serif">Changer mon choix pour les statistiques</button></p>
+      <p><button type="button" onclick="try{localStorage.removeItem('db-consent');document.cookie='db-consent=; Max-Age=0; Path=/; Domain=.danbenoit.com; SameSite=Lax; Secure';}catch(e){}location.reload();" style="min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;font:600 15px system-ui,sans-serif">Changer mon choix pour les statistiques</button></p>
       <h2>Petits réglages sur votre appareil</h2>
-      <p>Votre choix de thème clair ou foncé, votre choix pour les statistiques et, sur le site photo, le fait d'avoir vu l'intro, sont gardés dans votre propre navigateur (localStorage et sessionStorage). Ils restent sur votre appareil et ne nous sont pas envoyés.</p>
+      <p>Votre choix de thème clair ou foncé et le fait d'avoir vu l'intro sont gardés dans votre propre navigateur. Votre choix pour les statistiques est retenu 12 mois dans un témoin partagé par danbenoit.com et web.danbenoit.com, pour vous le demander une seule fois, pas à chaque page. Il note seulement Accepter ou Refuser.</p>
       <h2>Qui d'autre traite des données</h2>
       <ul>
         <li>Google, seulement pour les statistiques que vous avez acceptées, selon sa propre politique de confidentialité.</li>

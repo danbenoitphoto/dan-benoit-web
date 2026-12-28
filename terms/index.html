@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/* Open at top unless an anchor was requested. */try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}if(!location.hash){window.scrollTo(0,0);window.addEventListener('pageshow',function(){if(!location.hash)window.scrollTo(0,0);});}</script>
+
 <script>(function(){try{var t=localStorage.getItem('dbw-theme');document.documentElement.setAttribute('data-theme',(t==='light'||t==='dark')?t:'light');}catch(e){}})();</script>
 
 <meta charset="utf-8">
@@ -42,7 +44,7 @@
 <script>/* Analytics consent: Google Analytics loads only after Accept. Default is denied. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
-(function(){var KEY='db-consent',choice=null;try{choice=localStorage.getItem(KEY);}catch(e){}
+(function(){var KEY='db-consent',choice=null;try{var m=document.cookie.match(/(?:^|; )db-consent=(granted|denied)/);choice=m?m[1]:localStorage.getItem(KEY);}catch(e){}function save(v){try{localStorage.setItem(KEY,v);}catch(e){}try{document.cookie=KEY+'='+v+'; Max-Age=31536000; Path=/; Domain=.danbenoit.com; SameSite=Lax; Secure';}catch(e){}}if(choice==='granted'||choice==='denied'){save(choice);}
 function loadGA(){gtag('consent','update',{'analytics_storage':'granted','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-WXXFNQGC8L';document.head.appendChild(s);
 gtag('js',new Date());gtag('config','G-WXXFNQGC8L');}
@@ -60,8 +62,8 @@ var row=document.createElement('div');row.style.cssText='display:flex;gap:10px;f
 function btn(label,primary,fn){var b=document.createElement('button');b.type='button';b.textContent=label;
 b.style.cssText='flex:1;min-height:44px;border-radius:10px;border:1px solid #fff;cursor:pointer;font:600 15px system-ui,sans-serif;'+(primary?'background:#fff;color:#0b1f3a':'background:transparent;color:#fff');
 b.addEventListener('click',fn);return b;}
-row.appendChild(btn(fr?'Accepter':'Accept',true,function(){try{localStorage.setItem(KEY,'granted');}catch(e){}bar.remove();loadGA();}));
-row.appendChild(btn(fr?'Refuser':'Decline',false,function(){try{localStorage.setItem(KEY,'denied');}catch(e){}bar.remove();}));
+row.appendChild(btn(fr?'Accepter':'Accept',true,function(){save('granted');bar.remove();loadGA();}));
+row.appendChild(btn(fr?'Refuser':'Decline',false,function(){save('denied');bar.remove();}));
 bar.appendChild(p);bar.appendChild(row);document.body.appendChild(bar);}
 if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',show);}else{show();}
 })();
