@@ -935,3 +935,13 @@ body .site-footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
   body .hero-points{margin-top:18px;gap:8px}
   body .hero-points span{font-size:.85rem;padding:.35em .8em}
 }
+
+/* House 100 pass Dec 27 2026: thumb-size standalone targets (Fitts law).
+   Inline links inside sentences keep their flow; card, FAQ and footer
+   links get a real 44px tap height. */
+details.faq summary{min-height:44px;display:flex;align-items:center}
+.sample .pad a{display:inline-flex;align-items:center;min-height:44px;padding-right:14px}
+footer a{display:inline-block;padding:6px 2px}
+@media (pointer:coarse){
+  .vsec-cta a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+}
