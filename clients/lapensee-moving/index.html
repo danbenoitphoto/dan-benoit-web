@@ -31,7 +31,7 @@
 <meta name="twitter:description" content="How Dan Benoit Web Solutions built lapenseemoving.ca: a bilingual moving company website for Lapensée Moving in Rockland, with town pages and a quote form.">
 <meta name="twitter:image" content="https://web.danbenoit.com/assets/img/client-lapensee.jpg">
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
-<link rel="stylesheet" href="../../assets/style.css?v=20261227v2">
+<link rel="stylesheet" href="../../assets/style.css?v=20261227v3">
 <link rel="stylesheet" href="../../assets/anim.css">
 <script>/* Analytics consent: Google Analytics loads only after Accept. Default is denied. */
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -48,8 +48,8 @@ var bar=document.createElement('div');bar.id='db-consent-banner';bar.setAttribut
 bar.setAttribute('aria-label',fr?'Choix de confidentialite':'Privacy choice');
 bar.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#0b1f3a;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:16px 18px;font:15px/1.5 system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.45)';
 var p=document.createElement('p');p.style.cssText='margin:0 0 12px';
-p.innerHTML=fr?'Nous utilisons Google Analytics seulement si vous acceptez. Aucune publicite, rien n\'est vendu. <a style="color:#ffd9a8" href="/fr/confidentialite/">Confidentialite</a>'
-:'We use Google Analytics only if you accept. No ads, nothing sold. <a style="color:#ffd9a8" href="/privacy/">Privacy</a>';
+p.innerHTML=fr?'Nous utilisons Google Analytics seulement si vous acceptez. Aucune publicite, rien n\'est vendu. <a style="color:#ff9a7d" href="/fr/confidentialite/">Confidentialite</a>'
+:'We use Google Analytics only if you accept. No ads, nothing sold. <a style="color:#ff9a7d" href="/privacy/">Privacy</a>';
 var row=document.createElement('div');row.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
 function btn(label,primary,fn){var b=document.createElement('button');b.type='button';b.textContent=label;
 b.style.cssText='flex:1;min-height:44px;border-radius:10px;border:1px solid #fff;cursor:pointer;font:600 15px system-ui,sans-serif;'+(primary?'background:#fff;color:#0b1f3a':'background:transparent;color:#fff');
@@ -179,32 +179,32 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
     <p class="rv" style="margin-bottom:26px">Nobody shops for a mover the way they shop for shoes. They search their own town, check the company is real, and ask for a price. The site is shaped around exactly that.</p>
     <div class="grid c3">
       <article class="card rv">
-        <div class="icon" aria-hidden="true">🗺️</div>
+        
         <h3>A page for every town they serve</h3>
         <p>Rockland, Embrun, Russell, Casselman, Bourget, Plantagenet, Hawkesbury and Limoges each get their own page, so a family searching for movers in their town lands on a page about their town.</p>
       </article>
       <article class="card rv">
-        <div class="icon" aria-hidden="true">📦</div>
+        
         <h3>A move planner, not just a form</h3>
         <p>Visitors pick their kind of move and the size of their home, and the site turns it into a plain summary that drops straight into the quote request. Twenty seconds, no homework.</p>
       </article>
       <article class="card rv">
-        <div class="icon" aria-hidden="true">✉️</div>
+        
         <h3>Quote requests to their inbox</h3>
         <p>The quote form goes to the Lapensée team directly, with the move details organized. No middleman, no lead-selling, no per-lead fees.</p>
       </article>
       <article class="card rv">
-        <div class="icon" aria-hidden="true">🇫🇷</div>
+        
         <h3>Fully bilingual</h3>
         <p>Every page in English and French, written for this county, where a moving crew that answers in your language is not a small thing.</p>
       </article>
       <article class="card rv">
-        <div class="icon" aria-hidden="true">🚚</div>
+        
         <h3>Their truck, their crew, their photos</h3>
         <p>The photography shows Lapensée's own truck and team at real houses. No stock photos of strangers in another country pretending to be a Rockland crew.</p>
       </article>
       <article class="card rv">
-        <div class="icon" aria-hidden="true">❓</div>
+        
         <h3>Answers before the phone call</h3>
         <p>A full page of the questions people ask before booking a move: cost, packing, pianos, closing-day timing, how far ahead to book. Answered in plain language, in both languages.</p>
       </article>
@@ -263,10 +263,8 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
   <a class="btn" href="/#contact">Start a project</a>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script src="../../assets/site.js?v=20261227v2"></script>
-<script src="../../assets/anim.js"></script>
+<script defer src="../../assets/site.js?v=20261227v3"></script>
+<script defer src="../../assets/anim.js"></script>
 <script src="../../assets/aibot.js" defer></script>
 <script>(function(){var b=document.querySelector('.theme-switch');if(!b)return;function paint(){b.querySelector('.knob').textContent=document.documentElement.getAttribute('data-theme')==='light'?'\u2600':'\u263e';}paint();b.addEventListener('click',function(){var h=document.documentElement;var next=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',next);try{localStorage.setItem('dbw-theme',next);}catch(e){}paint();});})();</script>
 </body>

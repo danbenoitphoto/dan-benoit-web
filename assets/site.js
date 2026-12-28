@@ -1,5 +1,5 @@
-/* Dan Benoit Web Solutions — v2 interactions: before/after sliders, GSAP motion, form.
-   Everything degrades gracefully: no GSAP or reduced motion = fully visible, static page. */
+/* Dan Benoit Web Solutions: before/after sliders, native motion, form.
+   Everything degrades gracefully: no JS or reduced motion = fully visible, static page. */
 (function () {
   "use strict";
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -52,45 +52,67 @@
     }
   });
 
-  /* ---------- GSAP motion ---------- */
-  if (!reduced && window.gsap) {
-    if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
-    /* hero entrance — bigger travel + settle */
-    gsap.from(".hero .rv-hero", { y: 60, scale: 0.95, opacity: 0, duration: 1.1, ease: "power3.out", stagger: 0.1, delay: 0.1 });
-    if (window.ScrollTrigger) {
-      /* section blocks: long travel, scale from .93, slight rotate-settle,
-         and siblings cascade with an index-based stagger */
-      gsap.utils.toArray("section .rv").forEach(function (el) {
-        /* The closing contact/CTA block is never reveal-gated: its heading,
-           phone number and buttons must stay visible even when a scroll
-           trigger never fires (no-scroll captures, interrupted JS, bfcache). */
-        if (el.closest && el.closest("#contact")) return;
-        var sibs = Array.prototype.filter.call(el.parentNode.children, function (c) {
-          return c.classList && c.classList.contains("rv");
+  /* ---------- Native motion (Dec 27, 2026: GSAP CDN removed).
+     Content is visible by default. Hero blocks animate in with the
+     Web Animations API; below-fold .rv blocks get .px-reveal only
+     after IntersectionObserver is proven, with a failsafe sweep
+     that force-shows anything reaching the viewport. Reduced
+     motion or no IO = fully visible, static page. ---------- */
+  if (!reduced && document.querySelector(".hero .rv-hero") && Element.prototype.animate) {
+    document.querySelectorAll(".hero .rv-hero").forEach(function (el, i) {
+      el.animate(
+        [{ opacity: 0, transform: "translateY(34px) scale(.98)" },
+         { opacity: 1, transform: "none" }],
+        { duration: 850, delay: 80 + Math.min(i, 6) * 90, easing: "cubic-bezier(.22,1,.36,1)", fill: "backwards" }
+      );
+    });
+  }
+  if (!reduced && "IntersectionObserver" in window) {
+    var rvEls = Array.prototype.slice.call(
+      document.querySelectorAll("section .rv, .ba")
+    ).filter(function (el) {
+      if (el.closest && (el.closest("#contact") || el.closest(".hero"))) return false;
+      return el.getBoundingClientRect().top > window.innerHeight * 0.92;
+    });
+    if (rvEls.length) {
+      var rvShow = function (el) {
+        if (el.classList.contains("px-in")) return;
+        el.classList.add("px-in");
+        setTimeout(function () { el.style.transitionDelay = ""; }, 950);
+      };
+      var rvIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { rvShow(entry.target); rvIo.unobserve(entry.target); }
         });
-        var idx = Math.max(0, sibs.indexOf(el));
-        gsap.from(el, {
-          y: 64, scale: 0.93, rotation: idx % 2 ? 1.1 : -1.1, opacity: 0,
-          duration: 1.05, ease: "back.out(1.35)", delay: Math.min(idx, 5) * 0.09,
-          scrollTrigger: { trigger: el, start: "top 90%", once: true }
-        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+      rvEls.forEach(function (el, i) {
+        el.classList.add("px-reveal");
+        el.style.transitionDelay = Math.min(i % 3, 2) * 70 + "ms";
+        rvIo.observe(el);
       });
-      gsap.utils.toArray(".ba").forEach(function (el) {
-        gsap.from(el, {
-          y: 30, scale: 0.94, opacity: 0, duration: 1.0, ease: "back.out(1.2)",
-          scrollTrigger: { trigger: el, start: "top 85%", once: true }
+      var rvSweeps = 0;
+      var rvTimer = setInterval(function () {
+        rvSweeps++;
+        var remaining = 0;
+        rvEls.forEach(function (el) {
+          if (!el.classList.contains("px-in")) {
+            if (el.getBoundingClientRect().top < window.innerHeight) rvShow(el);
+            else remaining++;
+          }
         });
-      });
+        if (!remaining || rvSweeps > 40) clearInterval(rvTimer);
+      }, 1500);
     }
-    /* FAQ: springy reveal when an item opens (clip + settle, no layout anim) */
+    /* FAQ: gentle settle when an item opens (transform/opacity only) */
     document.querySelectorAll("details.faq").forEach(function (d) {
       var p = d.querySelector("p");
-      if (!p) return;
+      if (!p || !p.animate) return;
       d.addEventListener("toggle", function () {
         if (!d.open) return;
-        gsap.fromTo(p,
-          { y: -10, opacity: 0, clipPath: "inset(0 0 100% 0)" },
-          { y: 0, opacity: 1, clipPath: "inset(0 0 0% 0)", duration: 0.55, ease: "back.out(1.8)" });
+        p.animate(
+          [{ opacity: 0, transform: "translateY(-8px)" }, { opacity: 1, transform: "none" }],
+          { duration: 420, easing: "cubic-bezier(.22,1,.36,1)" }
+        );
       });
     });
   }
@@ -196,7 +218,7 @@ else if(/#(pricing|price|offer|upgrades)$/.test(h)||/\$1,495|\$199|pricing|prix/
 /* ================================================================
    PREMIUM LAYER (Dec 27, 2026): scroll progress, glass header
    shrink, hero parallax-lite, seamless marquee, reveal for blocks
-   GSAP does not already animate. Everything degrades gracefully:
+   the .rv pass does not already animate. Everything degrades gracefully:
    no JS / reduced motion / no IntersectionObserver = the page is
    fully visible and static. Reveal classes are added only to
    below-the-fold blocks, and a sweep force-shows anything that

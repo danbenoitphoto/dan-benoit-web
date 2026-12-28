@@ -893,3 +893,45 @@ body .offer-note{margin-top:16px;color:var(--mut);font-size:.94rem}
   body .offer-panel.is-active{animation:none}
   body .proof-row figure:hover img{transform:none}
 }
+
+/* ================================================================
+   HOUSE 95 (Dec 27, 2026): contrast, tap targets, compare hero.
+   Navy / coral / cyan only. Motion unchanged, reduced-motion off.
+   ================================================================ */
+/* kicker coral passes 4.5:1 on pearl (was #d9481f at 4.29:1) */
+html[data-theme="light"]{--gold:#c23e18}
+body .kicker{font-size:.78rem}
+/* compare hero stays navy in both themes: its text stays light */
+body .cmp-hero .lead{color:#d7e3f0}
+body .cmp-hero .kicker{color:#ff9a7d}
+body .cmp-hero .gold-text{background:linear-gradient(115deg,#f2603c,#ff9a7d 55%,#ff7a59);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* dark text on coral buttons passes where white did not */
+body .vbtn{color:#1a0e06!important;min-height:44px}
+body .offer-tabs button[aria-selected="true"]{color:#1a0e06}
+body .offer-tabs button{min-height:48px}
+/* 44px tap targets: theme switch, Photo|Web switch, niche pills */
+body .theme-switch{width:72px;height:44px}
+body .theme-switch .knob{width:34px;height:34px;top:4px;left:4px;font-size:16px}
+html[data-theme="light"] body .theme-switch .knob{transform:translateX(30px) rotate(360deg)}
+body .site-switch a{min-height:44px;padding:8px 14px}
+@media(max-width:640px){body .site-switch a{min-height:44px;padding:8px 11px}}
+body .niche-row a{display:inline-flex;align-items:center;min-height:44px}
+body .site-footer a{display:inline-block;padding:6px 2px}
+/* visible focus in both themes */
+html[data-theme="light"] a:focus-visible,html[data-theme="light"] button:focus-visible,
+html[data-theme="light"] input:focus-visible,html[data-theme="light"] textarea:focus-visible,
+html[data-theme="light"] select:focus-visible,html[data-theme="light"] summary:focus-visible{outline-color:#c23e18}
+/* footer renders offscreen-cheap; content still in the DOM */
+body .site-footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
+/* tighter phone rhythm: same content, less empty scroll */
+@media(max-width:760px){
+  body section{padding:52px 0}
+  body .hero{padding:40px 0 48px}
+  body .villain,body .callout{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){body .theme-switch .knob{transition:none}}
+@media(max-width:760px){
+  body .hero{padding-top:26px}
+  body .hero-points{margin-top:18px;gap:8px}
+  body .hero-points span{font-size:.85rem;padding:.35em .8em}
+}

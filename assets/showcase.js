@@ -79,8 +79,8 @@ function buildRow(rowEl, sites){
       var b = document.createElement("button");
       b.className = "scx-card"; b.type = "button";
       b.setAttribute("aria-label", s.name);
-      if (copy === 1) b.setAttribute("aria-hidden", "true");
-      b.innerHTML = '<img src="' + BASE + s.img + '" alt="" loading="lazy">' +
+      if (copy === 1) { b.setAttribute("aria-hidden", "true"); b.tabIndex = -1; }
+      b.innerHTML = '<img src="' + BASE + s.img + '" alt="' + s.name + '" loading="lazy" width="880" height="550">' +
         '<span class="scx-body"><h3>' + s.name + '</h3><p' + (s.tag === SALE ? ' class="sale"' : '') + '>' + s.tag[lang] + '</p></span>';
       b.addEventListener("click", function(){
         show(s);
