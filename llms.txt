@@ -89,6 +89,8 @@ Plain answers for business owners, in English and French. / Des réponses simple
 - Service areas, every city town and village in Ontario and Quebec: https://web.danbenoit.com/service-areas/
 - Zones desservies, chaque ville et village de l'Ontario et du Québec: https://web.danbenoit.com/fr/zones-desservies/
 
+- Referral program / Programme de référence: introduce a business, they see a free sample first; after their Build ($1,495) launches and is paid in full, referrer and new client each get a $150 credit (credit, not cash). Partners get a $150 credit per closed Build on the same terms. / Présentez une entreprise, elle voit un exemple gratuit; après le lancement et le paiement complet, chacun reçoit 150 $ de crédit. https://web.danbenoit.com/referral/ (FR : https://web.danbenoit.com/fr/parrainage/)
+
 ## Markdown versions for AI agents
 Every page also has a plain Markdown version for AI agents: add index.md to any page URL, for example https://web.danbenoit.com/index.md and https://web.danbenoit.com/fr/index.md
 

@@ -520,4 +520,16 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/confidentialite/"/>
   </url>
+  <url>
+    <loc>https://web.danbenoit.com/referral/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/referral/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/parrainage/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/parrainage/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/referral/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/parrainage/"/>
+  </url>
 </urlset>
