@@ -27,6 +27,14 @@ Le vrai méchant
 ## Votre travail n'est pas le problème. C'est d'être invisible en ligne.
 Imaginez votre téléphone qui sonne, et le client qui dit : « Je vous ai trouvé sur Google. » De bonnes entreprises perdent des appels chaque semaine au profit de concurrents simplement plus faciles à trouver. Le problème : les clients ne vous trouvent pas, ou ne font pas confiance à ce qu'ils trouvent. La solution : un site bilingue rapide, pensé pour les appels, avec référencement Google et recherche IA. Le résultat : votre image en ligne reflète enfin la qualité de votre travail, et les clients vous joignent en un toucher. Vous avez bâti l'entreprise. Je vous aide à être trouvé.
 Ce que nous offrons
+## Ce que je ne ferai pas
+
+- Demander l'argent d'abord : je bâtis l'échantillon d'abord. Gratuit, sans obligation.
+- Garantir la première place sur Google : jamais. Note honnête, vraie preuve.
+- Traiter le français comme une traduction : anglais et français égaux dès le premier jour.
+- Mettre un robot au téléphone : les clients choisissent appeler, texter, courriel ou réserver.
+- Cacher le prix : site complet 1 495 $, moitié pour commencer, moitié à la mise en ligne. Care 495 $/année.
+
 ## Trois façons de vous amener des clients.
 ### Sites web
 1 495 $ forfaitaire, une fois

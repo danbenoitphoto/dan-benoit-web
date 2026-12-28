@@ -27,6 +27,14 @@ The real villain
 ## Your work is not the problem. Being invisible online is.
 Imagine your phone ringing, and the customer says, "I found you on Google." Great businesses lose calls every week to competitors who are simply easier to find. The problem: customers cannot find you, or do not trust what they find. The fix: a fast bilingual site built around calls, with Google and AI search SEO setup. The result: you look like the business you already are, and customers can reach you in one tap. You built the business. I help customers find it.
 What we offer
+## What I won't do
+
+- Ask for money first: I build the sample first. Free, no charge, no obligation.
+- Guarantee #1 on Google: never. Honest score, real proof.
+- Treat French as a translation: English and French equal from day one.
+- Put a robot on your phone: customers choose call, text, email or book. You call, Dan answers.
+- Hide the price: Build $1,495 flat, half to start, half when it goes live. Care $495/year.
+
 ## Three ways we bring you customers.
 ### Websites
 $1,495 flat, one time
