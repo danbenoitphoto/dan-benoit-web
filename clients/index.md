@@ -93,3 +93,4 @@ Client words
 ## In their words.
 « Dan a fait un excellent travail en renouvelant le site Web de Déménagement Lapensée. Il a su préserver l'identité de notre entreprise tout en lui donnant une image moderne et professionnelle. Nous sommes très satisfaits du résultat et recommandons ses services sans hésitation! »
 Christine · [Déménagement Lapensée Moving](https://www.lapenseemoving.ca/), Rockland
+In process, no testimonial yet: Max Athletics (Embrun), bilingual site built and in preview, launch pending domain access. Baseline Dental, bilingual site in progress with Care accepted for after launch, final picks and launch still ahead.
