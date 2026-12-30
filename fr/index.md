@@ -296,4 +296,4 @@ Vous préférez écrire? Utilisez le formulaire, il arrive directement chez moi,
 - [Sites web pour les métiers et services à domicile](https://web.danbenoit.com/fr/sites-web-pour-metiers/)
 - [Sites web pour cliniques dentaires et de santé](https://web.danbenoit.com/fr/sites-web-pour-cliniques-dentaires/)
 - [Sites web pour déménageurs et entreposage](https://web.danbenoit.com/fr/sites-web-demenagement-entreposage/)
-En cours, pas encore de témoignage : Max Athletics (Embrun), site bilingue bâti et en aperçu, lancement en attente de l'accès au domaine. Baseline Dental, site bilingue en cours avec entretien accepté pour après le lancement, choix finaux et lancement à venir.
+En ligne : Max Athletics (Embrun), site bilingue en ligne à maxathleticswebsite.com, Max a laissé un avis Google 5 étoiles après le lancement. Baseline Dental, site bilingue en cours avec entretien accepté pour après le lancement, choix finaux et lancement à venir.

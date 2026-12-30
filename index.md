@@ -296,4 +296,4 @@ If you are struggling to be found online, seeing your free sample first is the r
 - [Websites for trades and home services](https://web.danbenoit.com/websites-for-trades/)
 - [Websites for dental and health clinics](https://web.danbenoit.com/websites-for-dental-clinics/)
 - [Websites for movers and storage](https://web.danbenoit.com/websites-for-movers-and-storage/)
-In process, no testimonial yet: Max Athletics (Embrun), bilingual site built and in preview, launch pending domain access. Baseline Dental, bilingual site in progress with Care accepted for after launch, final picks and launch still ahead.
+Live now: Max Athletics (Embrun), bilingual site live at maxathleticswebsite.com, Max left a 5-star Google review after launch. Baseline Dental, bilingual site in progress with Care accepted for after launch, final picks and launch still ahead.
