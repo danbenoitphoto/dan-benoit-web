@@ -65,8 +65,8 @@ Construction Signé Asselin
 ](https://www.signeasselin.ca/)
 [
 Max Athletics · Embrun
-Aperçu commandité par Dan Benoit Web Solutions
-](https://max-athletics-embrun.pages.dev/)
+Commandité par Dan Benoit Web Solutions
+](https://maxathleticswebsite.com/fr/)
 [Découvrir nos clients →](clients/)
 Témoignage
 ## Dans leurs mots.
