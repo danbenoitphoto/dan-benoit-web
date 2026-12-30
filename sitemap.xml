@@ -532,4 +532,16 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/referral/"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/parrainage/"/>
   </url>
+  <url>
+    <loc>https://web.danbenoit.com/db-quotes/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/db-quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/db-quotes/"/>
+  </url>
+  <url>
+    <loc>https://web.danbenoit.com/fr/db-quotes/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://web.danbenoit.com/db-quotes/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://web.danbenoit.com/fr/db-quotes/"/>
+  </url>
 </urlset>
